@@ -1,0 +1,200 @@
+\begingroup
+\newcommand{\questao}[2]{\par\medskip\noindent\textbf{#1. #2}\par\nopagebreak[4]}
+\newcommand{\opcao}[1]{\par\noindent\hspace*{1em}$\circ$\enspace #1}
+\newcommand{\multipla}[1]{\par\noindent\hspace*{1em}\fbox{\rule{0pt}{0.65ex}\rule{0.65ex}{0pt}}\enspace #1}
+\newcommand{\linhaescala}[1]{#1 & $\circ$ & $\circ$ & $\circ$ & $\circ$ & $\circ$ & $\circ$ \\ \hline}
+\newenvironment{gradeavaliacao}{\par\smallskip\noindent\setlength{\tabcolsep}{4pt}\begin{tabular}{@{}p{0.49\linewidth}*{6}{c}@{}}\hline\textbf{Item} & 1 & 2 & 3 & 4 & 5 & N/A \\ \hline}{\end{tabular}\par\medskip}
+\section{Apresentação e consentimento}
+\noindent\textbf{Avaliação da Experiência de Interação com NPCs --- Saia do Meu Quarto!}
+
+Este questionário faz parte de um Trabalho de Conclusão de Curso em Ciência da Computação do UFCI/RJ, cujo objetivo é desenvolver e avaliar uma arquitetura para personagens não jogáveis (NPCs) controlados por modelos de linguagem de inteligência artificial.
+
+O jogo \textit{Saia do Meu Quarto!} foi desenvolvido como prova de conceito dessa arquitetura. O objetivo deste questionário é avaliar sua experiência de comunicação com os personagens durante o jogo, considerando aspectos como naturalidade, coerência, contextualização e utilidade das respostas.
+
+Não existem respostas certas ou erradas. Responda de acordo com sua experiência, independentemente de ter conseguido concluir o jogo.
+
+A participação é voluntária e as respostas serão utilizadas para fins acadêmicos, com apresentação dos resultados de forma agregada.
+
+Tempo estimado de preenchimento: 5 a 8 minutos.
+
+\noindent * Indica questão obrigatória.
+\questao{1}{Você concorda voluntariamente em participar desta avaliação? *}
+\noindent\textit{Marque apenas uma alternativa.}\par
+\opcao{Sim}
+\opcao{Não}
+
+\section{Perfil do participante}
+\questao{2}{Qual é a sua faixa etária? *}
+\noindent\textit{Marque apenas uma alternativa.}\par
+\opcao{18 a 24 anos}
+\opcao{25 a 34 anos}
+\opcao{35 a 44 anos}
+\opcao{45 a 54 anos}
+\opcao{55 anos ou mais}
+\opcao{Prefiro não informar}
+\questao{3}{Com que frequência você joga jogos digitais? *}
+\noindent\textit{Marque apenas uma alternativa.}\par
+\opcao{Nunca}
+\opcao{Raramente}
+\opcao{Ocasionalmente}
+\opcao{Frequentemente}
+\opcao{Diariamente}
+\questao{4}{Qual é o seu nível de familiaridade com jogos de investigação, puzzles ou escape rooms? *}
+\noindent\textit{Marque apenas uma alternativa.}\par
+\opcao{Nenhuma familiaridade}
+\opcao{Pouca familiaridade}
+\opcao{Familiaridade moderada}
+\opcao{Muita familiaridade}
+\opcao{Extrema familiaridade}
+\questao{5}{Com que frequência você utiliza ferramentas de inteligência artificial conversacional, como ChatGPT, Gemini ou Claude? *}
+\noindent\textit{Marque apenas uma alternativa.}\par
+\opcao{Nunca}
+\opcao{Raramente}
+\opcao{Ocasionalmente}
+\opcao{Frequentemente}
+\opcao{Diariamente}
+\questao{6}{Você já teve alguma experiência anterior com jogos que utilizam NPCs controlados por inteligência artificial generativa? *}
+\noindent\textit{Marque apenas uma alternativa.}\par
+\opcao{Sim}
+\opcao{Não}
+\opcao{Não sei informar}
+
+\section{Experiência com o protótipo}
+\questao{7}{Você conseguiu concluir o jogo? *}
+\noindent\textit{Marque apenas uma alternativa.}\par
+\opcao{Sim, sem ajuda externa.}
+\opcao{Sim, com ajuda externa.}
+\opcao{Não, mas resolvi alguns desafios.}
+\opcao{Não consegui resolver nenhum desafio.}
+\questao{8}{Com quais personagens você interagiu durante o jogo? *}
+\noindent\textit{Marque todas as alternativas aplicáveis.}\par
+\multipla{Ana}
+\multipla{Breno}
+\multipla{Leo}
+\multipla{Guss}
+\multipla{Não interagi com nenhum personagem.}
+\questao{9}{Aproximadamente quanto tempo você dedicou às conversas com os personagens? *}
+\noindent\textit{Marque apenas uma alternativa.}\par
+\opcao{Menos de 5 minutos}
+\opcao{Entre 5 e 15 minutos}
+\opcao{Entre 16 e 30 minutos}
+\opcao{Entre 31 e 60 minutos}
+\opcao{Mais de 60 minutos}
+\opcao{Não sei informar}
+\questao{10}{Você precisou reformular perguntas para conseguir as informações que procurava?}
+\noindent\textit{Marque apenas uma alternativa.}\par
+\opcao{Nunca}
+\opcao{Raramente}
+\opcao{Algumas Vezes}
+\opcao{Frequentemente}
+\opcao{Sempre}
+
+\section{Avaliação das interações com os NPCs}
+Considerando suas conversas com os personagens durante o jogo, indique seu grau de concordância com cada afirmação.
+\begin{enumerate}
+\item Discordo totalmente
+\item Discordo parcialmente
+\item Nem concordo, nem discordo
+\item Concordo parcialmente
+\item Concordo totalmente
+\end{enumerate}
+\noindent N/A -- Não se aplica / Não consegui avaliar.
+\questao{11}{1. Naturalidade e fluidez *}
+\noindent\textit{Marque apenas uma alternativa por linha.}\par
+\begin{gradeavaliacao}
+\linhaescala{As conversas com os personagens pareceram naturais.}
+\linhaescala{As respostas apresentaram uma linguagem adequada a uma conversa entre pessoas.}
+\linhaescala{Foi possível conduzir as conversas livremente, sem a sensação de estar seguindo um roteiro fixo.}
+\end{gradeavaliacao}
+\questao{12}{2. Coerência das respostas *}
+\noindent\textit{Marque apenas uma alternativa por linha.}\par
+\begin{gradeavaliacao}
+\linhaescala{As respostas dos personagens fizeram sentido em relação às perguntas realizadas.}
+\linhaescala{Os personagens mantiveram coerência em suas respostas ao longo das conversas.}
+\end{gradeavaliacao}
+\questao{13}{3. Compreensão e contextualização *}
+\noindent\textit{Marque apenas uma alternativa por linha.}\par
+\begin{gradeavaliacao}
+\linhaescala{Os personagens compreenderam o que eu desejava saber.}
+\linhaescala{Os personagens compreenderam referências a pistas e informações que mencionei durante as conversas.}
+\linhaescala{As respostas foram adequadas ao contexto da investigação.}
+\end{gradeavaliacao}
+\questao{14}{4. Memória conversacional *}
+\noindent\textit{Marque apenas uma alternativa por linha.}\par
+\begin{gradeavaliacao}
+\linhaescala{Os personagens consideraram informações mencionadas em mensagens anteriores.}
+\linhaescala{Foi possível realizar perguntas complementares sem precisar repetir todo o contexto da conversa.}
+\end{gradeavaliacao}
+\questao{15}{5. Consistência das informações *}
+\noindent\textit{Marque apenas uma alternativa por linha.}\par
+\begin{gradeavaliacao}
+\linhaescala{As informações fornecidas pelos personagens foram compatíveis com as pistas que encontrei no jogo.}
+\linhaescala{Os personagens forneceram informações consistentes ao responder perguntas relacionadas ao mesmo assunto.}
+\end{gradeavaliacao}
+\questao{16}{6. Personalidade e identidade *}
+\noindent\textit{Marque apenas uma alternativa por linha.}\par
+\begin{gradeavaliacao}
+\linhaescala{Os personagens apresentaram características próprias durante as conversas.}
+\linhaescala{O comportamento dos personagens foi compatível com seus respectivos papéis no jogo.}
+\end{gradeavaliacao}
+\questao{17}{7. Utilidade das respostas *}
+\noindent\textit{Marque apenas uma alternativa por linha.}\par
+\begin{gradeavaliacao}
+\linhaescala{As informações fornecidas pelos personagens contribuíram para a resolução dos desafios.}
+\linhaescala{As conversas com os personagens foram relevantes para o progresso da investigação.}
+\linhaescala{Consegui obter informações específicas por meio de perguntas em linguagem natural.}
+\end{gradeavaliacao}
+\questao{18}{8. Tempo de resposta *}
+\noindent\textit{Marque apenas uma alternativa por linha.}\par
+\begin{gradeavaliacao}
+\linhaescala{O tempo de espera pelas respostas dos personagens foi aceitável.}
+\end{gradeavaliacao}
+\questao{19}{9. Satisfação geral *}
+\noindent\textit{Marque apenas uma alternativa por linha.}\par
+\begin{gradeavaliacao}
+\linhaescala{Estou satisfeito com a experiência de interação com os personagens.}
+\linhaescala{A possibilidade de conversar livremente com os personagens contribuiu positivamente para minha experiência no jogo.}
+\linhaescala{Gostaria de encontrar sistemas de diálogo semelhantes em outros jogos.}
+\end{gradeavaliacao}
+
+\section{Avaliação individual e comentários}
+\questao{20}{Como você avalia sua experiência de interação com cada personagem? *}
+1 --- Muito insatisfatória; 5 --- Muito satisfatória; N/A --- Não interagi o suficiente para avaliar.
+
+\noindent\textit{Marque apenas uma alternativa por linha.}\par
+\begin{gradeavaliacao}
+\linhaescala{Ana}
+\linhaescala{Guss}
+\linhaescala{Breno}
+\linhaescala{Leo}
+\end{gradeavaliacao}
+\questao{21}{Você percebeu algum dos seguintes problemas durante as conversas? *}
+\noindent\textit{Marque todas as alternativas aplicáveis.}\par
+\multipla{Respostas que não correspondiam à pergunta realizada.}
+\multipla{Informações aparentemente incorretas.}
+\multipla{Contradições entre respostas do mesmo personagem.}
+\multipla{Esquecimento de informações mencionadas anteriormente.}
+\multipla{Respostas excessivamente genéricas.}
+\multipla{Respostas repetitivas.}
+\multipla{Comportamento incompatível com a personalidade do personagem.}
+\multipla{Dificuldade para obter informações necessárias aos desafios.}
+\multipla{Demora excessiva nas respostas.}
+\multipla{Falhas no envio ou recebimento de mensagens.}
+\multipla{Não percebi nenhum desses problemas.}
+\multipla{Outro.}
+\questao{22}{Caso tenha percebido algum problema, descreva uma situação em que ele ocorreu.}
+Se possível, informe o personagem, a pergunta realizada e o problema identificado na resposta.\par
+\noindent\textit{Resposta aberta.}\par
+\questao{23}{O que você considerou mais positivo nas interações com os personagens?}
+\noindent\textit{Resposta aberta.}\par
+\questao{24}{O que poderia ser melhorado nas interações com os personagens?}
+\noindent\textit{Resposta aberta.}\par
+\questao{25}{De maneira geral, como você avalia o sistema de conversação com os personagens? *}
+0 --- Péssimo \hfill 10 --- Excelente
+
+\noindent\begin{tabular}{*{10}{c}}
+1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 \\
+$\circ$ & $\circ$ & $\circ$ & $\circ$ & $\circ$ & $\circ$ & $\circ$ & $\circ$ & $\circ$ & $\circ$
+\end{tabular}
+
+\endgroup

@@ -1,0 +1,14 @@
+[Unit]
+Description=API de NPCs do TCC
+Requires=docker.service
+After=docker.service
+
+[Service]
+User=azureuser
+WorkingDirectory=/home/azureuser/tcc-npc/ia-api
+ExecStart=/usr/local/bin/node src/server.js
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

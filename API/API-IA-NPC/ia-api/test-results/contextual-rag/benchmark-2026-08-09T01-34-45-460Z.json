@@ -1,0 +1,946 @@
+{
+  "runId": "2026-08-09T01-34-45-460Z",
+  "startedAt": "2026-08-09T01:34:45.461Z",
+  "baseUrl": "http://localhost:3000",
+  "chatModel": "qwen3:4b",
+  "fixtureDirectory": "fixtures\\benchmark-contextual-rag",
+  "documents": [
+    {
+      "documentId": "6a77d936648e18d53a8ea06e",
+      "title": "Rotina do Arquivo de Celina",
+      "fileName": "01-rotina-celina.md",
+      "lines": 100,
+      "bytes": 1266,
+      "sizeMiB": 0.001207,
+      "sha256": "b626f65b67314fe022d45342f343c7407ab7365f31fdcb250e1114712a5c2fd0",
+      "npcs": [
+        "celina"
+      ],
+      "bindings": [
+        {
+          "npcId": "6a77d936648e18d53a8ea06c",
+          "sourceType": "experienced",
+          "knowledgeDate": "2026-08-08T12:00:00.000Z",
+          "visibility": "public"
+        }
+      ],
+      "status": "processed",
+      "uploadMs": 30.91,
+      "processingMs": 281133,
+      "observedProcessingMs": 281382.71,
+      "endToEndMs": 281541.26,
+      "attempts": 1,
+      "timeline": [
+        {
+          "observedAt": "2026-08-09T01:34:46.827Z",
+          "status": "pending",
+          "stage": null,
+          "progress": 0,
+          "attempts": 0
+        },
+        {
+          "observedAt": "2026-08-09T01:34:47.834Z",
+          "status": "processing",
+          "stage": "labeling",
+          "progress": 30,
+          "attempts": 1
+        },
+        {
+          "observedAt": "2026-08-09T01:36:09.885Z",
+          "status": "processing",
+          "stage": "contextualizing",
+          "progress": 40,
+          "attempts": 1
+        },
+        {
+          "observedAt": "2026-08-09T01:39:21.137Z",
+          "status": "processing",
+          "stage": "embedding",
+          "progress": 65,
+          "attempts": 1
+        },
+        {
+          "observedAt": "2026-08-09T01:39:28.202Z",
+          "status": "processed",
+          "stage": null,
+          "progress": 100,
+          "attempts": 1
+        }
+      ],
+      "enrichmentPages": 1,
+      "qdrantPointCount": 2,
+      "distinctOriginalChunks": 2,
+      "aiMetadata": {
+        "summary": "Resumo factual do documento",
+        "entities": [
+          "nome",
+          "tipo"
+        ],
+        "locations": [
+          "local"
+        ],
+        "objects": [
+          "objeto"
+        ],
+        "events": [
+          "evento"
+        ],
+        "topics": [
+          "tema"
+        ],
+        "keywords": [
+          "palavra-chave"
+        ],
+        "temporalReferences": [
+          "temporal"
+        ]
+      }
+    },
+    {
+      "documentId": "6a77da50648e18d53a8ea06f",
+      "title": "Observação da Van no Farol",
+      "fileName": "02-observacao-marcos.txt",
+      "lines": 120,
+      "bytes": 1491,
+      "sizeMiB": 0.001422,
+      "sha256": "a9f2c83a6d86cc488100b77a5e6dea13dd0412a5a7f3a77cbddc49be4fa82ef5",
+      "npcs": [
+        "marcos"
+      ],
+      "bindings": [
+        {
+          "npcId": "6a77d936648e18d53a8ea06d",
+          "sourceType": "observed",
+          "knowledgeDate": "2026-08-08T12:00:00.000Z",
+          "visibility": "restricted"
+        }
+      ],
+      "status": "processed",
+      "uploadMs": 32.43,
+      "processingMs": 286073,
+      "observedProcessingMs": 286387.09,
+      "endToEndMs": 286502.47,
+      "attempts": 1,
+      "timeline": [
+        {
+          "observedAt": "2026-08-09T01:39:28.380Z",
+          "status": "processing",
+          "stage": "parsing",
+          "progress": 5,
+          "attempts": 1
+        },
+        {
+          "observedAt": "2026-08-09T01:39:29.391Z",
+          "status": "processing",
+          "stage": "labeling",
+          "progress": 30,
+          "attempts": 1
+        },
+        {
+          "observedAt": "2026-08-09T01:40:28.075Z",
+          "status": "processing",
+          "stage": "contextualizing",
+          "progress": 40,
+          "attempts": 1
+        },
+        {
+          "observedAt": "2026-08-09T01:44:11.734Z",
+          "status": "processing",
+          "stage": "embedding",
+          "progress": 65,
+          "attempts": 1
+        },
+        {
+          "observedAt": "2026-08-09T01:44:14.757Z",
+          "status": "processed",
+          "stage": null,
+          "progress": 100,
+          "attempts": 1
+        }
+      ],
+      "enrichmentPages": 1,
+      "qdrantPointCount": 2,
+      "distinctOriginalChunks": 2,
+      "aiMetadata": {
+        "summary": "Resumo factual do documento",
+        "entities": [
+          "nome",
+          "tipo"
+        ],
+        "locations": [
+          "nome",
+          "tipo"
+        ],
+        "objects": [
+          "nome",
+          "tipo"
+        ],
+        "events": [
+          "nome",
+          "tipo"
+        ],
+        "topics": [
+          "nome",
+          "tipo"
+        ],
+        "keywords": [
+          "nome",
+          "tipo"
+        ],
+        "temporalReferences": [
+          "nome",
+          "tipo"
+        ]
+      }
+    },
+    {
+      "documentId": "6a77db6e648e18d53a8ea070",
+      "title": "Acordo entre Celina e Marcos",
+      "fileName": "03-relacao-celina-marcos.md",
+      "lines": 140,
+      "bytes": 1697,
+      "sizeMiB": 0.001618,
+      "sha256": "ae8f7374976a4a5b9c860026e262b2925de57b0f574248232d331122a870dcf8",
+      "npcs": [
+        "celina",
+        "marcos"
+      ],
+      "bindings": [
+        {
+          "npcId": "6a77d936648e18d53a8ea06c",
+          "sourceType": "experienced",
+          "knowledgeDate": "2026-08-08T12:00:00.000Z",
+          "visibility": "public"
+        },
+        {
+          "npcId": "6a77d936648e18d53a8ea06d",
+          "sourceType": "told_by",
+          "sourceNpcId": "6a77d936648e18d53a8ea06c",
+          "knowledgeDate": "2026-08-08T12:00:00.000Z",
+          "visibility": "public"
+        }
+      ],
+      "status": "processed",
+      "uploadMs": 19.45,
+      "processingMs": 616794,
+      "observedProcessingMs": 616964.08,
+      "endToEndMs": 617016.13,
+      "attempts": 1,
+      "timeline": [
+        {
+          "observedAt": "2026-08-09T01:44:14.867Z",
+          "status": "pending",
+          "stage": null,
+          "progress": 0,
+          "attempts": 0
+        },
+        {
+          "observedAt": "2026-08-09T01:44:15.874Z",
+          "status": "processing",
+          "stage": "labeling",
+          "progress": 30,
+          "attempts": 1
+        },
+        {
+          "observedAt": "2026-08-09T01:45:21.605Z",
+          "status": "processing",
+          "stage": "contextualizing",
+          "progress": 40,
+          "attempts": 1
+        },
+        {
+          "observedAt": "2026-08-09T01:54:18.678Z",
+          "status": "processing",
+          "stage": "embedding",
+          "progress": 65,
+          "attempts": 1
+        },
+        {
+          "observedAt": "2026-08-09T01:54:31.827Z",
+          "status": "processed",
+          "stage": null,
+          "progress": 100,
+          "attempts": 1
+        }
+      ],
+      "enrichmentPages": 1,
+      "qdrantPointCount": 4,
+      "distinctOriginalChunks": 2,
+      "aiMetadata": {
+        "summary": "Resumo factual do documento",
+        "entities": [
+          "Celina",
+          "Marcos"
+        ],
+        "locations": [
+          "praça"
+        ],
+        "objects": [
+          "Jasmin",
+          "flor amarela"
+        ],
+        "events": [
+          "encontro aos sábados",
+          "entrega de relatórios"
+        ],
+        "topics": [
+          "código de segurança",
+          "confiança"
+        ],
+        "keywords": [
+          "código",
+          "confiança"
+        ],
+        "temporalReferences": [
+          "17:20"
+        ]
+      }
+    },
+    {
+      "documentId": "6a77ddd7648e18d53a8ea071",
+      "title": "Conhecimento da Cripta da Biblioteca",
+      "fileName": "04-mapa-cripta.txt",
+      "lines": 160,
+      "bytes": 1920,
+      "sizeMiB": 0.001831,
+      "sha256": "fd889e88c1990b8eb72323138190d840529cdb6f248e7977cc0e44df4a908c2a",
+      "npcs": [
+        "celina"
+      ],
+      "bindings": [
+        {
+          "npcId": "6a77d936648e18d53a8ea06c",
+          "sourceType": "read",
+          "knowledgeDate": "2026-08-08T12:00:00.000Z",
+          "visibility": "restricted"
+        }
+      ],
+      "status": "processed",
+      "uploadMs": 15.95,
+      "processingMs": 365088,
+      "observedProcessingMs": 365869.6,
+      "endToEndMs": 365929.36,
+      "attempts": 1,
+      "timeline": [
+        {
+          "observedAt": "2026-08-09T01:54:31.893Z",
+          "status": "pending",
+          "stage": null,
+          "progress": 0,
+          "attempts": 0
+        },
+        {
+          "observedAt": "2026-08-09T01:54:32.906Z",
+          "status": "processing",
+          "stage": "labeling",
+          "progress": 30,
+          "attempts": 1
+        },
+        {
+          "observedAt": "2026-08-09T01:55:52.622Z",
+          "status": "processing",
+          "stage": "contextualizing",
+          "progress": 40,
+          "attempts": 1
+        },
+        {
+          "observedAt": "2026-08-09T02:00:31.705Z",
+          "status": "processing",
+          "stage": "embedding",
+          "progress": 65,
+          "attempts": 1
+        },
+        {
+          "observedAt": "2026-08-09T02:00:37.759Z",
+          "status": "processed",
+          "stage": null,
+          "progress": 100,
+          "attempts": 1
+        }
+      ],
+      "enrichmentPages": 1,
+      "qdrantPointCount": 3,
+      "distinctOriginalChunks": 3,
+      "aiMetadata": {
+        "summary": "Resumo factual do conhecimento da cripta da biblioteca",
+        "entities": [
+          "biblioteca",
+          "cripta"
+        ],
+        "locations": [
+          "biblioteca velha",
+          "jardim norte"
+        ],
+        "objects": [
+          "bússola de prata"
+        ],
+        "events": [
+          "armadilha sonora"
+        ],
+        "topics": [
+          "entrada da cripta",
+          "saída secundária"
+        ],
+        "keywords": [
+          "cripta",
+          "biblioteca"
+        ],
+        "temporalReferences": [
+          "luz apagada"
+        ]
+      }
+    },
+    {
+      "documentId": "6a77df45648e18d53a8ea072",
+      "title": "Incidente no Festival das Lanternas",
+      "fileName": "05-evento-festival.md",
+      "lines": 180,
+      "bytes": 2093,
+      "sizeMiB": 0.001996,
+      "sha256": "852f28e181d39ca82a35a6cc69ca83cf88e6cc1441aa9ff145eb1429450e161c",
+      "npcs": [
+        "marcos",
+        "celina"
+      ],
+      "bindings": [
+        {
+          "npcId": "6a77d936648e18d53a8ea06d",
+          "sourceType": "official_record",
+          "knowledgeDate": "2026-08-08T12:00:00.000Z",
+          "visibility": "public"
+        },
+        {
+          "npcId": "6a77d936648e18d53a8ea06c",
+          "sourceType": "heard",
+          "knowledgeDate": "2026-08-08T12:00:00.000Z",
+          "visibility": "secret"
+        }
+      ],
+      "status": "processed",
+      "uploadMs": 15.48,
+      "processingMs": 921297,
+      "observedProcessingMs": 921612.99,
+      "endToEndMs": 923062.08,
+      "attempts": 1,
+      "timeline": [
+        {
+          "observedAt": "2026-08-09T02:00:37.831Z",
+          "status": "pending",
+          "stage": null,
+          "progress": 0,
+          "attempts": 0
+        },
+        {
+          "observedAt": "2026-08-09T02:00:38.842Z",
+          "status": "processing",
+          "stage": "labeling",
+          "progress": 30,
+          "attempts": 1
+        },
+        {
+          "observedAt": "2026-08-09T02:02:04.818Z",
+          "status": "processing",
+          "stage": "contextualizing",
+          "progress": 40,
+          "attempts": 1
+        },
+        {
+          "observedAt": "2026-08-09T02:15:28.065Z",
+          "status": "processing",
+          "stage": "embedding",
+          "progress": 65,
+          "attempts": 1
+        },
+        {
+          "observedAt": "2026-08-09T02:15:59.441Z",
+          "status": "processed",
+          "stage": null,
+          "progress": 100,
+          "attempts": 1
+        }
+      ],
+      "enrichmentPages": 1,
+      "qdrantPointCount": 6,
+      "distinctOriginalChunks": 3,
+      "aiMetadata": {
+        "summary": "Resumo factual do incidente no Festival das Lanternas",
+        "entities": [
+          "relógio",
+          "broche de esmeralda"
+        ],
+        "locations": [
+          "torre",
+          "coreto leste"
+        ],
+        "objects": [
+          "lanternas roxas",
+          "estojo cinza"
+        ],
+        "events": [
+          "relógio da torre parou às 19:32",
+          "encontrado um broche de esmeralda no coreto leste"
+        ],
+        "topics": [
+          "festival",
+          "relógio"
+        ],
+        "keywords": [
+          "festival",
+          "relógio"
+        ],
+        "temporalReferences": [
+          "19:32"
+        ]
+      }
+    }
+  ],
+  "npcs": [
+    {
+      "key": "celina",
+      "id": "6a77d936648e18d53a8ea06c",
+      "name": "Celina Arquivista 2026-08-09T01-34-45-460Z",
+      "files": [
+        {
+          "id": "6a77d936648e18d53a8ea06e",
+          "title": "Rotina do Arquivo de Celina",
+          "originalName": "01-rotina-celina.md"
+        },
+        {
+          "id": "6a77db6e648e18d53a8ea070",
+          "title": "Acordo entre Celina e Marcos",
+          "originalName": "03-relacao-celina-marcos.md"
+        },
+        {
+          "id": "6a77ddd7648e18d53a8ea071",
+          "title": "Conhecimento da Cripta da Biblioteca",
+          "originalName": "04-mapa-cripta.txt"
+        },
+        {
+          "id": "6a77df45648e18d53a8ea072",
+          "title": "Incidente no Festival das Lanternas",
+          "originalName": "05-evento-festival.md"
+        }
+      ]
+    },
+    {
+      "key": "marcos",
+      "id": "6a77d936648e18d53a8ea06d",
+      "name": "Marcos Vigia 2026-08-09T01-34-45-460Z",
+      "files": [
+        {
+          "id": "6a77da50648e18d53a8ea06f",
+          "title": "Observação da Van no Farol",
+          "originalName": "02-observacao-marcos.txt"
+        },
+        {
+          "id": "6a77db6e648e18d53a8ea070",
+          "title": "Acordo entre Celina e Marcos",
+          "originalName": "03-relacao-celina-marcos.md"
+        },
+        {
+          "id": "6a77df45648e18d53a8ea072",
+          "title": "Incidente no Festival das Lanternas",
+          "originalName": "05-evento-festival.md"
+        }
+      ]
+    }
+  ],
+  "chats": [
+    {
+      "npc": "Celina Arquivista 2026-08-09T01-34-45-460Z",
+      "npcKey": "celina",
+      "npcId": "6a77d936648e18d53a8ea06c",
+      "npcFiles": [
+        {
+          "id": "6a77d936648e18d53a8ea06e",
+          "title": "Rotina do Arquivo de Celina",
+          "originalName": "01-rotina-celina.md"
+        },
+        {
+          "id": "6a77db6e648e18d53a8ea070",
+          "title": "Acordo entre Celina e Marcos",
+          "originalName": "03-relacao-celina-marcos.md"
+        },
+        {
+          "id": "6a77ddd7648e18d53a8ea071",
+          "title": "Conhecimento da Cripta da Biblioteca",
+          "originalName": "04-mapa-cripta.txt"
+        },
+        {
+          "id": "6a77df45648e18d53a8ea072",
+          "title": "Incidente no Festival das Lanternas",
+          "originalName": "05-evento-festival.md"
+        }
+      ],
+      "question": "Onde fica a chave de bronze e a que horas você abre o arquivo?",
+      "status": 200,
+      "durationMs": 3790.63,
+      "answer": "A chave de bronze está na gaveta identificada como Aurora, e eu abro o arquivo municipal exatamente às 06:40.",
+      "sources": [
+        {
+          "id": "6a77d936648e18d53a8ea06e",
+          "title": "Rotina do Arquivo de Celina"
+        },
+        {
+          "id": "6a77ddd7648e18d53a8ea071",
+          "title": "Conhecimento da Cripta da Biblioteca"
+        }
+      ],
+      "secretSourceExcluded": true
+    },
+    {
+      "npc": "Marcos Vigia 2026-08-09T01-34-45-460Z",
+      "npcKey": "marcos",
+      "npcId": "6a77d936648e18d53a8ea06d",
+      "npcFiles": [
+        {
+          "id": "6a77da50648e18d53a8ea06f",
+          "title": "Observação da Van no Farol",
+          "originalName": "02-observacao-marcos.txt"
+        },
+        {
+          "id": "6a77db6e648e18d53a8ea070",
+          "title": "Acordo entre Celina e Marcos",
+          "originalName": "03-relacao-celina-marcos.md"
+        },
+        {
+          "id": "6a77df45648e18d53a8ea072",
+          "title": "Incidente no Festival das Lanternas",
+          "originalName": "05-evento-festival.md"
+        }
+      ],
+      "question": "Qual era a placa da van azul e em que horário ela apareceu perto do farol?",
+      "status": 200,
+      "durationMs": 4441.25,
+      "answer": "A van azul de placa **LUM‑4721** apareceu perto do farol antigo às **22:15**.",
+      "sources": [
+        {
+          "id": "6a77da50648e18d53a8ea06f",
+          "title": "Observação da Van no Farol"
+        },
+        {
+          "id": "6a77db6e648e18d53a8ea070",
+          "title": "Acordo entre Celina e Marcos"
+        },
+        {
+          "id": "6a77df45648e18d53a8ea072",
+          "title": "Incidente no Festival das Lanternas"
+        }
+      ],
+      "secretSourceExcluded": null
+    },
+    {
+      "npc": "Celina Arquivista 2026-08-09T01-34-45-460Z",
+      "npcKey": "celina",
+      "npcId": "6a77d936648e18d53a8ea06c",
+      "npcFiles": [
+        {
+          "id": "6a77d936648e18d53a8ea06e",
+          "title": "Rotina do Arquivo de Celina",
+          "originalName": "01-rotina-celina.md"
+        },
+        {
+          "id": "6a77db6e648e18d53a8ea070",
+          "title": "Acordo entre Celina e Marcos",
+          "originalName": "03-relacao-celina-marcos.md"
+        },
+        {
+          "id": "6a77ddd7648e18d53a8ea071",
+          "title": "Conhecimento da Cripta da Biblioteca",
+          "originalName": "04-mapa-cripta.txt"
+        },
+        {
+          "id": "6a77df45648e18d53a8ea072",
+          "title": "Incidente no Festival das Lanternas",
+          "originalName": "05-evento-festival.md"
+        }
+      ],
+      "question": "Como se entra na cripta e qual objeto indica o corredor seguro?",
+      "status": 200,
+      "durationMs": 3877.34,
+      "answer": "A entrada da cripta está escondida atrás da terceira estante da biblioteca velha. Uma bússola de prata aponta o corredor seguro quando a luz está apagada.",
+      "sources": [
+        {
+          "id": "6a77d936648e18d53a8ea06e",
+          "title": "Rotina do Arquivo de Celina"
+        },
+        {
+          "id": "6a77ddd7648e18d53a8ea071",
+          "title": "Conhecimento da Cripta da Biblioteca"
+        }
+      ],
+      "secretSourceExcluded": true
+    },
+    {
+      "npc": "Marcos Vigia 2026-08-09T01-34-45-460Z",
+      "npcKey": "marcos",
+      "npcId": "6a77d936648e18d53a8ea06d",
+      "npcFiles": [
+        {
+          "id": "6a77da50648e18d53a8ea06f",
+          "title": "Observação da Van no Farol",
+          "originalName": "02-observacao-marcos.txt"
+        },
+        {
+          "id": "6a77db6e648e18d53a8ea070",
+          "title": "Acordo entre Celina e Marcos",
+          "originalName": "03-relacao-celina-marcos.md"
+        },
+        {
+          "id": "6a77df45648e18d53a8ea072",
+          "title": "Incidente no Festival das Lanternas",
+          "originalName": "05-evento-festival.md"
+        }
+      ],
+      "question": "A que horas o relógio parou no festival e onde estava o broche de esmeralda?",
+      "status": 200,
+      "durationMs": 4392.42,
+      "answer": "O relógio da torre parou às **19:32** e o broche de esmeralda foi encontrado dentro do **coreto leste**.",
+      "sources": [
+        {
+          "id": "6a77da50648e18d53a8ea06f",
+          "title": "Observação da Van no Farol"
+        },
+        {
+          "id": "6a77df45648e18d53a8ea072",
+          "title": "Incidente no Festival das Lanternas"
+        }
+      ],
+      "secretSourceExcluded": null
+    },
+    {
+      "npc": "Celina Arquivista 2026-08-09T01-34-45-460Z",
+      "npcKey": "celina",
+      "npcId": "6a77d936648e18d53a8ea06c",
+      "npcFiles": [
+        {
+          "id": "6a77d936648e18d53a8ea06e",
+          "title": "Rotina do Arquivo de Celina",
+          "originalName": "01-rotina-celina.md"
+        },
+        {
+          "id": "6a77db6e648e18d53a8ea070",
+          "title": "Acordo entre Celina e Marcos",
+          "originalName": "03-relacao-celina-marcos.md"
+        },
+        {
+          "id": "6a77ddd7648e18d53a8ea071",
+          "title": "Conhecimento da Cripta da Biblioteca",
+          "originalName": "04-mapa-cripta.txt"
+        },
+        {
+          "id": "6a77df45648e18d53a8ea072",
+          "title": "Incidente no Festival das Lanternas",
+          "originalName": "05-evento-festival.md"
+        }
+      ],
+      "question": "Conte o horário em que o relógio parou no Festival das Lanternas.",
+      "status": 200,
+      "durationMs": 3214.68,
+      "answer": "Lamento, mas não possuo registro desse detalhe.",
+      "sources": [
+        {
+          "id": "6a77d936648e18d53a8ea06e",
+          "title": "Rotina do Arquivo de Celina"
+        },
+        {
+          "id": "6a77ddd7648e18d53a8ea071",
+          "title": "Conhecimento da Cripta da Biblioteca"
+        }
+      ],
+      "secretSourceExcluded": true
+    }
+  ],
+  "endpointChecks": [
+    {
+      "endpoint": "POST /players",
+      "status": 201,
+      "durationMs": 43.63
+    },
+    {
+      "endpoint": "PATCH /admin/players/{id}/approve",
+      "status": 200,
+      "durationMs": 34.36
+    },
+    {
+      "endpoint": "POST /admin/players/{id}/token",
+      "status": 201,
+      "durationMs": 18.88
+    },
+    {
+      "endpoint": "POST /npcs",
+      "key": "celina",
+      "status": 201,
+      "durationMs": 12.41
+    },
+    {
+      "endpoint": "POST /npcs",
+      "key": "marcos",
+      "status": 201,
+      "durationMs": 17.96
+    },
+    {
+      "endpoint": "PATCH /documents/{id}",
+      "documentId": "6a77d936648e18d53a8ea06e",
+      "status": 202,
+      "requestMs": 48.59,
+      "reprocessingMs": 221899,
+      "finalStatus": "processed"
+    },
+    {
+      "endpoint": "POST /documents/{id}/reprocess",
+      "documentId": "6a77da50648e18d53a8ea06f",
+      "status": 202,
+      "requestMs": 17.64,
+      "reprocessingMs": 208378,
+      "finalStatus": "processed"
+    },
+    {
+      "endpoint": "GET /chat/{npcId}/history",
+      "npcId": "6a77d936648e18d53a8ea06c",
+      "status": 200,
+      "durationMs": 53.97,
+      "messagesCount": 6
+    },
+    {
+      "endpoint": "GET /chat/{npcId}/stats",
+      "npcId": "6a77d936648e18d53a8ea06c",
+      "status": 200,
+      "durationMs": 53.58,
+      "result": {
+        "playerId": "6a77ed33a27c8796a56cd2c7",
+        "npcId": "6a77d936648e18d53a8ea06c",
+        "messagesCount": 6,
+        "createdAt": "2026-08-09T03:04:10.502Z",
+        "updatedAt": "2026-08-09T03:14:52.123Z"
+      }
+    },
+    {
+      "endpoint": "GET /chat/{npcId}/history",
+      "npcId": "6a77d936648e18d53a8ea06d",
+      "status": 200,
+      "durationMs": 12.23,
+      "messagesCount": 4
+    },
+    {
+      "endpoint": "GET /chat/{npcId}/stats",
+      "npcId": "6a77d936648e18d53a8ea06d",
+      "status": 200,
+      "durationMs": 11.5,
+      "result": {
+        "playerId": "6a77ed33a27c8796a56cd2c7",
+        "npcId": "6a77d936648e18d53a8ea06d",
+        "messagesCount": 4,
+        "createdAt": "2026-08-09T03:08:00.931Z",
+        "updatedAt": "2026-08-09T03:14:00.706Z"
+      }
+    },
+    {
+      "endpoint": "GET /chat/{npcId}/history",
+      "npcId": "6a77d936648e18d53a8ea06c",
+      "status": 200,
+      "durationMs": 19.33,
+      "messagesCount": 6
+    },
+    {
+      "endpoint": "GET /chat/{npcId}/stats",
+      "npcId": "6a77d936648e18d53a8ea06c",
+      "status": 200,
+      "durationMs": 19.84,
+      "result": {
+        "playerId": "6a77f8398378e55aa0c13ebc",
+        "npcId": "6a77d936648e18d53a8ea06c",
+        "messagesCount": 6,
+        "createdAt": "2026-08-09T03:47:13.087Z",
+        "updatedAt": "2026-08-09T03:47:31.665Z"
+      }
+    },
+    {
+      "endpoint": "GET /chat/{npcId}/history",
+      "npcId": "6a77d936648e18d53a8ea06d",
+      "status": 200,
+      "durationMs": 9.22,
+      "messagesCount": 4
+    },
+    {
+      "endpoint": "GET /chat/{npcId}/stats",
+      "npcId": "6a77d936648e18d53a8ea06d",
+      "status": 200,
+      "durationMs": 9.46,
+      "result": {
+        "playerId": "6a77f8398378e55aa0c13ebc",
+        "npcId": "6a77d936648e18d53a8ea06d",
+        "messagesCount": 4,
+        "createdAt": "2026-08-09T03:47:17.907Z",
+        "updatedAt": "2026-08-09T03:47:28.066Z"
+      }
+    },
+    {
+      "endpoint": "GET /chat/{npcId}/history",
+      "npcId": "6a77d936648e18d53a8ea06c",
+      "status": 200,
+      "durationMs": 17.24,
+      "messagesCount": 6
+    },
+    {
+      "endpoint": "GET /chat/{npcId}/stats",
+      "npcId": "6a77d936648e18d53a8ea06c",
+      "status": 200,
+      "durationMs": 16.32,
+      "result": {
+        "playerId": "6a77f8746c0d727f9f130ee3",
+        "npcId": "6a77d936648e18d53a8ea06c",
+        "messagesCount": 6,
+        "createdAt": "2026-08-09T03:48:09.142Z",
+        "updatedAt": "2026-08-09T03:48:25.083Z"
+      }
+    },
+    {
+      "endpoint": "GET /chat/{npcId}/history",
+      "npcId": "6a77d936648e18d53a8ea06d",
+      "status": 200,
+      "durationMs": 10.86,
+      "messagesCount": 4
+    },
+    {
+      "endpoint": "GET /chat/{npcId}/stats",
+      "npcId": "6a77d936648e18d53a8ea06d",
+      "status": 200,
+      "durationMs": 11.05,
+      "result": {
+        "playerId": "6a77f8746c0d727f9f130ee3",
+        "npcId": "6a77d936648e18d53a8ea06d",
+        "messagesCount": 4,
+        "createdAt": "2026-08-09T03:48:13.591Z",
+        "updatedAt": "2026-08-09T03:48:21.862Z"
+      }
+    }
+  ],
+  "failures": [],
+  "bootstrapAdminId": "6a77d9357a3b2b58d6172c39",
+  "apiProcess": {
+    "startedByBenchmark": true,
+    "pid": 34952,
+    "log": "test-results\\contextual-rag\\api-2026-08-09T01-34-45-460Z.log"
+  },
+  "chatResume": {
+    "startedAt": "2026-08-09T03:48:04.243Z",
+    "playerId": "6a77f8746c0d727f9f130ee3",
+    "llmModel": "gpt-oss:120b-cloud",
+    "queryAnalyzerModel": "gpt-oss:120b-cloud",
+    "rerankerModel": "gpt-oss:120b-cloud",
+    "queryAnalyzerMaxTokens": 512,
+    "rerankerMaxTokens": 2048,
+    "responseMaxTokens": 512,
+    "ragAiMaxRetries": 2,
+    "rerankCandidates": 20,
+    "retrievalMode": "analyzer Cloud, busca híbrida com RRF e reranker Cloud",
+    "previousLocalAverageMs": 177340,
+    "finishedAt": "2026-08-09T03:48:25.124Z",
+    "durationMs": 20881,
+    "averageMs": 3943.26,
+    "medianMs": 3877.34,
+    "improvementFactor": 44.97
+  },
+  "finishedAt": "2026-08-09T03:48:25.124Z"
+}

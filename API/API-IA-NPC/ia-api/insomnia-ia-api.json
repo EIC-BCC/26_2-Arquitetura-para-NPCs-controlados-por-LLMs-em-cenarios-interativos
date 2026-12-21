@@ -1,0 +1,548 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2026-05-11T00:00:00.000Z",
+  "__export_source": "codex",
+  "resources": [
+    {
+      "_id": "wrk_ia_api",
+      "_type": "workspace",
+      "name": "IA API - NPCs Inteligentes",
+      "description": "Colecao de testes da IA API para Insomnia"
+    },
+    {
+      "_id": "env_ia_api_local",
+      "_type": "environment",
+      "parentId": "wrk_ia_api",
+      "name": "IA API Local",
+      "data": {
+        "base_url": "http://localhost:3000",
+        "qdrant_url": "http://localhost:6333",
+        "admin_token": "COLE_AQUI_O_ADMIN_TOKEN",
+        "player_token": "COLE_AQUI_O_PLAYER_TOKEN",
+        "npc_id": "COLE_AQUI_O_NPC_ID",
+        "document_id": "COLE_AQUI_O_DOCUMENT_ID",
+        "player_id": "COLE_AQUI_O_PLAYER_ID",
+        "session_id": "2f14f253-8701-4c65-89ef-935eeb5df813"
+      },
+      "dataPropertyOrder": {
+        "&": [
+          "base_url",
+          "qdrant_url",
+          "admin_token",
+          "player_token",
+          "npc_id",
+          "document_id",
+          "player_id"
+        ]
+      },
+      "color": "#2f80ed",
+      "isPrivate": false
+    },
+    {
+      "_id": "fld_health",
+      "_type": "request_group",
+      "parentId": "wrk_ia_api",
+      "name": "01 - Health e Qdrant"
+    },
+    {
+      "_id": "req_health",
+      "_type": "request",
+      "parentId": "fld_health",
+      "name": "GET Health API",
+      "method": "GET",
+      "url": "{{ _.base_url }}/health",
+      "headers": [],
+      "body": {},
+      "parameters": []
+    },
+    {
+      "_id": "req_qdrant_collections",
+      "_type": "request",
+      "parentId": "fld_health",
+      "name": "GET Qdrant Collections",
+      "method": "GET",
+      "url": "{{ _.qdrant_url }}/collections",
+      "headers": [],
+      "body": {},
+      "parameters": []
+    },
+    {
+      "_id": "fld_players",
+      "_type": "request_group",
+      "parentId": "wrk_ia_api",
+      "name": "02 - Players"
+    },
+    {
+      "_id": "req_players_list",
+      "_type": "request",
+      "parentId": "fld_players",
+      "name": "GET Listar players",
+      "method": "GET",
+      "url": "{{ _.base_url }}/players",
+      "headers": [],
+      "body": {},
+      "parameters": []
+    },
+    {
+      "_id": "req_players_create",
+      "_type": "request",
+      "parentId": "fld_players",
+      "name": "POST Criar player",
+      "method": "POST",
+      "url": "{{ _.base_url }}/players",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"name\": \"Pedro Silva\",\n  \"email\": \"pedro@test.com\"\n}"
+      },
+      "parameters": []
+    },
+    {
+      "_id": "req_players_get",
+      "_type": "request",
+      "parentId": "fld_players",
+      "name": "GET Player por ID",
+      "method": "GET",
+      "url": "{{ _.base_url }}/players/{{ _.player_id }}",
+      "headers": [],
+      "body": {},
+      "parameters": []
+    },
+    {
+      "_id": "fld_auth_admin",
+      "_type": "request_group",
+      "parentId": "wrk_ia_api",
+      "name": "03 - Admin"
+    },
+    {
+      "_id": "req_admin_players",
+      "_type": "request",
+      "parentId": "fld_auth_admin",
+      "name": "GET Admin listar players",
+      "method": "GET",
+      "url": "{{ _.base_url }}/admin/players",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {{ _.admin_token }}"
+        }
+      ],
+      "body": {},
+      "parameters": []
+    },
+    {
+      "_id": "req_admin_players_with_player_token",
+      "_type": "request",
+      "parentId": "fld_auth_admin",
+      "name": "GET Admin com token player (deve 403)",
+      "method": "GET",
+      "url": "{{ _.base_url }}/admin/players",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {{ _.player_token }}"
+        }
+      ],
+      "body": {},
+      "parameters": []
+    },
+    {
+      "_id": "req_admin_approve_player",
+      "_type": "request",
+      "parentId": "fld_auth_admin",
+      "name": "PATCH Aprovar player",
+      "method": "PATCH",
+      "url": "{{ _.base_url }}/admin/players/{{ _.player_id }}/approve",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {{ _.admin_token }}"
+        }
+      ],
+      "body": {},
+      "parameters": []
+    },
+    {
+      "_id": "req_admin_block_player",
+      "_type": "request",
+      "parentId": "fld_auth_admin",
+      "name": "PATCH Bloquear player",
+      "method": "PATCH",
+      "url": "{{ _.base_url }}/admin/players/{{ _.player_id }}/block",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {{ _.admin_token }}"
+        }
+      ],
+      "body": {},
+      "parameters": []
+    },
+    {
+      "_id": "req_admin_generate_token",
+      "_type": "request",
+      "parentId": "fld_auth_admin",
+      "name": "POST Gerar token para player",
+      "method": "POST",
+      "url": "{{ _.base_url }}/admin/players/{{ _.player_id }}/token",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {{ _.admin_token }}"
+        },
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"scopes\": [\"chat\"]\n}"
+      },
+      "parameters": []
+    },
+    {
+      "_id": "fld_npcs",
+      "_type": "request_group",
+      "parentId": "wrk_ia_api",
+      "name": "04 - NPCs"
+    },
+    {
+      "_id": "req_npcs_list",
+      "_type": "request",
+      "parentId": "fld_npcs",
+      "name": "GET Listar NPCs",
+      "method": "GET",
+      "url": "{{ _.base_url }}/npcs",
+      "headers": [],
+      "body": {},
+      "parameters": []
+    },
+    {
+      "_id": "req_npc_get",
+      "_type": "request",
+      "parentId": "fld_npcs",
+      "name": "GET NPC por ID",
+      "method": "GET",
+      "url": "{{ _.base_url }}/npcs/{{ _.npc_id }}",
+      "headers": [],
+      "body": {},
+      "parameters": []
+    },
+    {
+      "_id": "req_npc_update_documents",
+      "_type": "request",
+      "parentId": "fld_npcs",
+      "name": "PATCH Atualizar documentos do NPC",
+      "method": "PATCH",
+      "url": "{{ _.base_url }}/npcs/{{ _.npc_id }}/documents",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {{ _.admin_token }}"
+        },
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"documentIds\": [\"{{ _.document_id }}\"]\n}"
+      },
+      "parameters": []
+    },
+    {
+      "_id": "fld_documents",
+      "_type": "request_group",
+      "parentId": "wrk_ia_api",
+      "name": "05 - Documentos"
+    },
+    {
+      "_id": "req_documents_list",
+      "_type": "request",
+      "parentId": "fld_documents",
+      "name": "GET Listar documentos",
+      "method": "GET",
+      "url": "{{ _.base_url }}/documents",
+      "headers": [],
+      "body": {},
+      "parameters": []
+    },
+    {
+      "_id": "req_document_get",
+      "_type": "request",
+      "parentId": "fld_documents",
+      "name": "GET Documento por ID",
+      "method": "GET",
+      "url": "{{ _.base_url }}/documents/{{ _.document_id }}",
+      "headers": [],
+      "body": {},
+      "parameters": []
+    },
+    {
+      "_id": "req_document_status",
+      "_type": "request",
+      "parentId": "fld_documents",
+      "name": "GET Status do documento",
+      "method": "GET",
+      "url": "{{ _.base_url }}/documents/{{ _.document_id }}/status",
+      "headers": [],
+      "body": {},
+      "parameters": []
+    },
+    {
+      "_id": "req_document_upload",
+      "_type": "request",
+      "parentId": "fld_documents",
+      "name": "POST Upload documento",
+      "method": "POST",
+      "url": "{{ _.base_url }}/documents/upload",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {{ _.admin_token }}"
+        }
+      ],
+      "body": {
+        "mimeType": "multipart/form-data",
+        "params": [
+          {
+            "name": "file",
+            "type": "file",
+            "fileName": ""
+          },
+          {
+            "name": "title",
+            "value": "Documento de Teste"
+          },
+          {
+            "name": "npcIds",
+            "value": "[\"{{ _.npc_id }}\"]"
+          }
+        ]
+      },
+      "parameters": []
+    },
+    {
+      "_id": "req_document_update",
+      "_type": "request",
+      "parentId": "fld_documents",
+      "name": "PATCH Atualizar documento",
+      "method": "PATCH",
+      "url": "{{ _.base_url }}/documents/{{ _.document_id }}",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {{ _.admin_token }}"
+        },
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"title\": \"Documento Atualizado\",\n  \"npcIds\": [\"{{ _.npc_id }}\"]\n}"
+      },
+      "parameters": []
+    },
+    {
+      "_id": "req_document_delete",
+      "_type": "request",
+      "parentId": "fld_documents",
+      "name": "DELETE Documento",
+      "method": "DELETE",
+      "url": "{{ _.base_url }}/documents/{{ _.document_id }}",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {{ _.admin_token }}"
+        }
+      ],
+      "body": {},
+      "parameters": []
+    },
+    {
+      "_id": "fld_chat",
+      "_type": "request_group",
+      "parentId": "wrk_ia_api",
+      "name": "06 - Chat"
+    },
+    {
+      "_id": "req_chat_send",
+      "_type": "request",
+      "parentId": "fld_chat",
+      "name": "POST Enviar mensagem",
+      "method": "POST",
+      "url": "{{ _.base_url }}/chat",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {{ _.player_token }}"
+        },
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"npcId\": \"{{ _.npc_id }}\",\n  \"message\": \"Você viu alguém de chapéu marrom ontem à noite?\",\n  \"sessionId\": \"{{ _.session_id }}\"\n}"
+      },
+      "parameters": []
+    },
+    {
+      "_id": "req_chat_second_message",
+      "_type": "request",
+      "parentId": "fld_chat",
+      "name": "POST Segunda mensagem",
+      "method": "POST",
+      "url": "{{ _.base_url }}/chat",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {{ _.player_token }}"
+        },
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"npcId\": \"{{ _.npc_id }}\",\n  \"message\": \"E você se lembra da cor do carro?\",\n  \"sessionId\": \"{{ _.session_id }}\"\n}"
+      },
+      "parameters": []
+    },
+    {
+      "_id": "req_chat_history",
+      "_type": "request",
+      "parentId": "fld_chat",
+      "name": "GET Histórico",
+      "method": "GET",
+      "url": "{{ _.base_url }}/chat/{{ _.npc_id }}/history?sessionId={{ _.session_id }}",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {{ _.player_token }}"
+        }
+      ],
+      "body": {},
+      "parameters": []
+    },
+    {
+      "_id": "req_chat_stats",
+      "_type": "request",
+      "parentId": "fld_chat",
+      "name": "GET Estatísticas",
+      "method": "GET",
+      "url": "{{ _.base_url }}/chat/{{ _.npc_id }}/stats?sessionId={{ _.session_id }}",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {{ _.player_token }}"
+        }
+      ],
+      "body": {},
+      "parameters": []
+    },
+    {
+      "_id": "req_chat_clear",
+      "_type": "request",
+      "parentId": "fld_chat",
+      "name": "DELETE Limpar histórico",
+      "method": "DELETE",
+      "url": "{{ _.base_url }}/chat/{{ _.npc_id }}/history?sessionId={{ _.session_id }}",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {{ _.player_token }}"
+        }
+      ],
+      "body": {},
+      "parameters": []
+    },
+    {
+      "_id": "fld_negative",
+      "_type": "request_group",
+      "parentId": "wrk_ia_api",
+      "name": "07 - Testes negativos"
+    },
+    {
+      "_id": "req_negative_invalid_npc_id",
+      "_type": "request",
+      "parentId": "fld_negative",
+      "name": "POST Chat com NPC ID inválido",
+      "method": "POST",
+      "url": "{{ _.base_url }}/chat",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {{ _.player_token }}"
+        },
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"npcId\": \"id_invalido\",\n  \"message\": \"Oi\",\n  \"sessionId\": \"{{ _.session_id }}\"\n}"
+      },
+      "parameters": []
+    },
+    {
+      "_id": "req_negative_missing_npc",
+      "_type": "request",
+      "parentId": "fld_negative",
+      "name": "POST Chat com NPC inexistente",
+      "method": "POST",
+      "url": "{{ _.base_url }}/chat",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {{ _.player_token }}"
+        },
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"npcId\": \"000000000000000000000000\",\n  \"message\": \"Oi\",\n  \"sessionId\": \"{{ _.session_id }}\"\n}"
+      },
+      "parameters": []
+    },
+    {
+      "_id": "req_negative_bad_token",
+      "_type": "request",
+      "parentId": "fld_negative",
+      "name": "GET Histórico com token inválido",
+      "method": "GET",
+      "url": "{{ _.base_url }}/chat/{{ _.npc_id }}/history?sessionId={{ _.session_id }}",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer token_invalido"
+        }
+      ],
+      "body": {},
+      "parameters": []
+    },
+    {
+      "_id": "jar_ia_api",
+      "_type": "cookie_jar",
+      "parentId": "wrk_ia_api",
+      "name": "Default Jar",
+      "cookies": []
+    }
+  ]
+}

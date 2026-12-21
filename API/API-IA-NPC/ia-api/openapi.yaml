@@ -1,0 +1,1665 @@
+openapi: 3.1.0
+info:
+  title: IA API
+  version: 1.0.0
+  summary: API de NPCs conversacionais com LLM, memória e RAG.
+  description: |
+    Contrato HTTP da implementação localizada em `ia-api/src`.
+
+    A autenticação usa tokens Bearer opacos. O valor recebido é transformado
+    em SHA-256 e comparado com os tokens ativos armazenados no MongoDB; não se
+    trata de JWT. Operações administrativas também exigem que o token contenha
+    o escopo `admin`.
+servers:
+  - url: http://localhost:3000
+    description: Ambiente local padrão
+tags:
+  - name: Saúde
+  - name: Jogadores
+  - name: Administração
+  - name: NPCs
+  - name: Documentos
+  - name: Chat
+
+paths:
+  /health:
+    get:
+      tags: [Saúde]
+      operationId: getHealth
+      summary: Verifica a saúde do processo
+      security: []
+      responses:
+        "200":
+          description: Processo ativo.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Health"
+              example:
+                status: OK
+                timestamp: "2026-08-08T17:00:00.000Z"
+                uptime: 125.42
+
+  /players:
+    post:
+      tags: [Jogadores]
+      operationId: createPlayer
+      summary: Cadastra um jogador
+      description: O jogador é criado com status `pending`.
+      security: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CreatePlayerInput"
+            example:
+              name: Ana Souza
+              email: ana@example.com
+      responses:
+        "201":
+          description: Jogador criado.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PlayerMutationResponse"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "409":
+          description: Já existe um jogador com o e-mail informado.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+        "500":
+          $ref: "#/components/responses/InternalError"
+    get:
+      tags: [Jogadores]
+      operationId: listPlayers
+      summary: Lista todos os jogadores
+      description: Rota pública na implementação atual do MVP.
+      security: []
+      responses:
+        "200":
+          description: Lista de jogadores.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PlayerList"
+        "500":
+          $ref: "#/components/responses/InternalError"
+
+  /players/{id}:
+    parameters:
+      - $ref: "#/components/parameters/Id"
+    get:
+      tags: [Jogadores]
+      operationId: getPlayer
+      summary: Consulta um jogador
+      description: Rota pública na implementação atual do MVP.
+      security: []
+      responses:
+        "200":
+          description: Jogador encontrado.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Player"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "404":
+          $ref: "#/components/responses/NotFound"
+        "500":
+          $ref: "#/components/responses/InternalError"
+    patch:
+      tags: [Jogadores]
+      operationId: updatePlayer
+      summary: Atualiza um jogador
+      description: |
+        Exige um jogador autenticado e aprovado. O controller atual não faz
+        uma verificação adicional de titularidade sobre o parâmetro `id`.
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UpdatePlayerInput"
+      responses:
+        "200":
+          description: Jogador atualizado.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PlayerMutationResponse"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/NotFound"
+        "500":
+          $ref: "#/components/responses/InternalError"
+    delete:
+      tags: [Jogadores]
+      operationId: deletePlayer
+      summary: Remove um jogador
+      description: |
+        Exige um jogador autenticado e aprovado. O controller atual não faz
+        uma verificação adicional de titularidade sobre o parâmetro `id`.
+      security:
+        - bearerAuth: []
+      responses:
+        "200":
+          $ref: "#/components/responses/SuccessMessage"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/NotFound"
+        "500":
+          $ref: "#/components/responses/InternalError"
+
+  /admin/players:
+    get:
+      tags: [Administração]
+      operationId: adminListPlayers
+      summary: Lista jogadores para administração
+      description: Exige token com escopo `admin`.
+      security:
+        - bearerAuth: []
+      parameters:
+        - $ref: "#/components/parameters/PlayerStatusFilter"
+      responses:
+        "200":
+          description: Lista de jogadores.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PlayerList"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "500":
+          $ref: "#/components/responses/InternalError"
+
+  /admin/players/{id}/approve:
+    patch:
+      tags: [Administração]
+      operationId: approvePlayer
+      summary: Aprova um jogador
+      description: Exige token com escopo `admin`.
+      security:
+        - bearerAuth: []
+      parameters:
+        - $ref: "#/components/parameters/Id"
+      responses:
+        "200":
+          description: Jogador aprovado.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PlayerMutationResponse"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/NotFound"
+        "500":
+          $ref: "#/components/responses/InternalError"
+
+  /admin/players/{id}/block:
+    patch:
+      tags: [Administração]
+      operationId: blockPlayer
+      summary: Bloqueia um jogador
+      description: Exige token com escopo `admin`.
+      security:
+        - bearerAuth: []
+      parameters:
+        - $ref: "#/components/parameters/Id"
+      responses:
+        "200":
+          description: Jogador bloqueado.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PlayerMutationResponse"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/NotFound"
+        "500":
+          $ref: "#/components/responses/InternalError"
+
+  /admin/players/{id}/token:
+    post:
+      tags: [Administração]
+      operationId: generatePlayerToken
+      summary: Gera um token para o jogador
+      description: |
+        Exige token com escopo `admin`. Todos os tokens anteriores do
+        jogador são desativados antes da criação do novo token.
+      security:
+        - bearerAuth: []
+      parameters:
+        - $ref: "#/components/parameters/Id"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/GenerateTokenInput"
+            example:
+              scopes: [chat]
+      responses:
+        "201":
+          description: Token criado. O valor em claro é retornado apenas nesta resposta.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GeneratedToken"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/NotFound"
+        "500":
+          $ref: "#/components/responses/InternalError"
+
+  /admin/players/{id}/tokens:
+    get:
+      tags: [Administração]
+      operationId: listPlayerTokens
+      summary: Lista tokens de um jogador
+      description: Exige token com escopo `admin`. Os hashes e valores dos tokens não são retornados.
+      security:
+        - bearerAuth: []
+      parameters:
+        - $ref: "#/components/parameters/Id"
+      responses:
+        "200":
+          description: Metadados dos tokens.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/TokenList"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "500":
+          $ref: "#/components/responses/InternalError"
+
+  /admin/tokens/{id}:
+    delete:
+      tags: [Administração]
+      operationId: revokeToken
+      summary: Revoga um token
+      description: Exige token com escopo `admin`.
+      security:
+        - bearerAuth: []
+      parameters:
+        - $ref: "#/components/parameters/Id"
+      responses:
+        "200":
+          $ref: "#/components/responses/SuccessMessage"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/NotFound"
+        "500":
+          $ref: "#/components/responses/InternalError"
+
+  /npcs:
+    get:
+      tags: [NPCs]
+      operationId: listNpcs
+      summary: Lista NPCs
+      description: Rota pública na implementação atual do MVP.
+      security: []
+      responses:
+        "200":
+          description: Lista de NPCs.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/NpcList"
+        "500":
+          $ref: "#/components/responses/InternalError"
+    post:
+      tags: [NPCs]
+      operationId: createNpc
+      summary: Cria um NPC
+      description: Exige token com escopo `admin`.
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CreateNpcInput"
+      responses:
+        "201":
+          description: NPC criado.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/NpcMutationResponse"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          description: Um ou mais documentos informados não existem.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/MissingIdsError"
+        "500":
+          $ref: "#/components/responses/InternalError"
+
+  /npcs/{id}:
+    parameters:
+      - $ref: "#/components/parameters/Id"
+    get:
+      tags: [NPCs]
+      operationId: getNpc
+      summary: Consulta um NPC
+      description: Rota pública na implementação atual do MVP.
+      security: []
+      responses:
+        "200":
+          description: NPC encontrado.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Npc"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "404":
+          $ref: "#/components/responses/NotFound"
+        "500":
+          $ref: "#/components/responses/InternalError"
+    patch:
+      tags: [NPCs]
+      operationId: updateNpc
+      summary: Atualiza os dados narrativos de um NPC
+      description: Exige token com escopo `admin`.
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UpdateNpcInput"
+      responses:
+        "200":
+          description: NPC atualizado.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/NpcMutationResponse"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/NotFound"
+        "500":
+          $ref: "#/components/responses/InternalError"
+    delete:
+      tags: [NPCs]
+      operationId: deleteNpc
+      summary: Remove um NPC
+      description: Exige token com escopo `admin`; rejeita a operação se algum documento ficar sem binding.
+      security:
+        - bearerAuth: []
+      responses:
+        "200":
+          $ref: "#/components/responses/SuccessMessage"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/NotFound"
+        "409":
+          description: Existem documentos cujo único binding pertence ao NPC.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+        "500":
+          $ref: "#/components/responses/InternalError"
+
+  /npcs/{id}/documents:
+    patch:
+      tags: [NPCs]
+      operationId: updateNpcDocuments
+      summary: Substitui os vínculos de conhecimento de um NPC
+      description: |
+        Exige token com escopo `admin`. Cada documento deve incluir os
+        metadados narrativos completos. `documentIds` isolados não são aceitos.
+      security:
+        - bearerAuth: []
+      parameters:
+        - $ref: "#/components/parameters/Id"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UpdateNpcDocumentsInput"
+      responses:
+        "202":
+          description: Associações atualizadas.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/NpcMutationResponse"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          description: NPC ou documentos não encontrados.
+          content:
+            application/json:
+              schema:
+                oneOf:
+                  - $ref: "#/components/schemas/Error"
+                  - $ref: "#/components/schemas/MissingIdsError"
+        "409":
+          description: A alteração deixaria algum documento sem vínculo.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+        "500":
+          $ref: "#/components/responses/InternalError"
+
+  /documents:
+    get:
+      tags: [Documentos]
+      operationId: listDocuments
+      summary: Lista documentos
+      description: Rota pública na implementação atual do MVP.
+      security: []
+      parameters:
+        - $ref: "#/components/parameters/DocumentStatusFilter"
+      responses:
+        "200":
+          description: Lista de documentos.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DocumentList"
+        "500":
+          $ref: "#/components/responses/InternalError"
+
+  /documents/upload:
+    post:
+      tags: [Documentos]
+      operationId: uploadDocument
+      summary: Envia um documento para processamento
+      description: |
+        Exige token com escopo `admin`. Aceita arquivos `.txt` e `.md`
+        com até 1 MiB. `documentType`, `eventId` e `knowledgeBindings` são
+        obrigatórios. Bindings são enviados como um array JSON no multipart.
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              $ref: "#/components/schemas/UploadDocumentInput"
+            encoding:
+              knowledgeBindings:
+                contentType: application/json
+              tags:
+                contentType: application/json
+      responses:
+        "202":
+          description: Arquivo salvo e ingestão agendada.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/UploadAccepted"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          description: Um ou mais NPCs informados não existem.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/MissingIdsError"
+        "500":
+          $ref: "#/components/responses/InternalError"
+
+  /documents/{id}:
+    parameters:
+      - $ref: "#/components/parameters/Id"
+    get:
+      tags: [Documentos]
+      operationId: getDocument
+      summary: Consulta um documento
+      description: Rota pública na implementação atual do MVP.
+      security: []
+      responses:
+        "200":
+          description: Documento encontrado.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Document"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "404":
+          $ref: "#/components/responses/NotFound"
+        "500":
+          $ref: "#/components/responses/InternalError"
+    patch:
+      tags: [Documentos]
+      operationId: updateDocument
+      summary: Atualiza metadados e associações de um documento
+      description: |
+        Exige token com escopo `admin`. Atualizações editoriais ou de bindings
+        são validadas e agendam novo enriquecimento contextual.
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UpdateDocumentInput"
+      responses:
+        "202":
+          description: Documento atualizado e reprocessamento agendado.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DocumentMutationResponse"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          description: Documento ou NPCs não encontrados.
+          content:
+            application/json:
+              schema:
+                oneOf:
+                  - $ref: "#/components/schemas/Error"
+                  - $ref: "#/components/schemas/MissingIdsError"
+        "409":
+          description: Documento já está sendo processado.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+        "500":
+          $ref: "#/components/responses/InternalError"
+    delete:
+      tags: [Documentos]
+      operationId: deleteDocument
+      summary: Remove um documento
+      description: |
+        Exige token com escopo `admin`. Remove associações, vetores e o
+        arquivo físico quando ele não pertence a `fixtures/`.
+      security:
+        - bearerAuth: []
+      responses:
+        "200":
+          $ref: "#/components/responses/SuccessMessage"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/NotFound"
+        "500":
+          $ref: "#/components/responses/InternalError"
+
+  /documents/{id}/status:
+    get:
+      tags: [Documentos]
+      operationId: getDocumentStatus
+      summary: Consulta o status de processamento
+      security: []
+      parameters:
+        - $ref: "#/components/parameters/Id"
+      responses:
+        "200":
+          description: Status atual do documento.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DocumentProcessingStatus"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "404":
+          $ref: "#/components/responses/NotFound"
+        "500":
+          $ref: "#/components/responses/InternalError"
+
+  /documents/{id}/reprocess:
+    post:
+      tags: [Documentos]
+      operationId: reprocessDocument
+      summary: Reprocessa o enriquecimento contextual
+      description: Exige token com escopo `admin` e agenda uma nova ingestão.
+      security:
+        - bearerAuth: []
+      parameters:
+        - $ref: "#/components/parameters/Id"
+      responses:
+        "202":
+          description: Reprocessamento agendado.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/MessageResponse"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/NotFound"
+        "409":
+          description: Documento já está sendo processado.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+        "500":
+          $ref: "#/components/responses/InternalError"
+
+  /documents/{id}/enrichment:
+    get:
+      tags: [Documentos]
+      operationId: getDocumentEnrichment
+      summary: Audita labels e chunks contextualizados
+      description: Exige token com escopo `admin`. Inclui metadados não públicos.
+      security:
+        - bearerAuth: []
+      parameters:
+        - $ref: "#/components/parameters/Id"
+        - name: npcId
+          in: query
+          schema:
+            $ref: "#/components/schemas/ObjectId"
+        - name: cursor
+          in: query
+          schema:
+            type: string
+        - name: limit
+          in: query
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 100
+            default: 20
+      responses:
+        "200":
+          description: Enriquecimento e página de chunks.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/EnrichmentResponse"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/NotFound"
+        "500":
+          $ref: "#/components/responses/InternalError"
+
+  /chat:
+    post:
+      tags: [Chat]
+      operationId: sendChatMessage
+      summary: Envia uma mensagem a um NPC
+      description: |
+        Usa o histórico para gerar uma consulta autônoma, combina embedding e
+        BM25 contextualizados por RRF e reranqueia os candidatos com IA.
+        Conhecimento secret é excluído e somente os top K chunks chegam ao NPC.
+        O escopo `chat` não é verificado explicitamente pela rota atual.
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ChatInput"
+            example:
+              sessionId: 2f14f253-8701-4c65-89ef-935eeb5df813
+              npcId: 64b7f4d2e2b7f70a12345678
+              message: Você viu alguém entrando no prédio?
+      responses:
+        "200":
+          description: Resposta gerada e troca persistida.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ChatResponse"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/NotFound"
+        "409":
+          description: CONVERSATION_BUSY (aguarde) ou CONVERSATION_CHANGED (recarregue a conversa).
+        "500":
+          $ref: "#/components/responses/InternalError"
+        "503":
+          description: Ollama indisponível ou coleção de documentos inexistente.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+
+  /chat/{npcId}/history:
+    parameters:
+      - $ref: "#/components/parameters/NpcId"
+      - $ref: "#/components/parameters/SessionId"
+    get:
+      tags: [Chat]
+      operationId: getConversationHistory
+      summary: Obtém o histórico da conversa
+      description: Retorna até 100 mensagens recentes do jogador autenticado com o NPC.
+      security:
+        - bearerAuth: []
+      responses:
+        "200":
+          description: Histórico da conversa.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ConversationHistory"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/NotFound"
+        "500":
+          $ref: "#/components/responses/InternalError"
+    delete:
+      tags: [Chat]
+      operationId: clearConversationHistory
+      summary: Limpa o histórico da conversa
+      security:
+        - bearerAuth: []
+      responses:
+        "200":
+          $ref: "#/components/responses/SuccessMessage"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/NotFound"
+        "500":
+          $ref: "#/components/responses/InternalError"
+
+  /chat/{npcId}/stats:
+    get:
+      tags: [Chat]
+      operationId: getConversationStats
+      summary: Obtém estatísticas da conversa
+      security:
+        - bearerAuth: []
+      parameters:
+        - $ref: "#/components/parameters/NpcId"
+        - $ref: "#/components/parameters/SessionId"
+      responses:
+        "200":
+          description: Estatísticas da conversa.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ConversationStats"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/NotFound"
+        "500":
+          $ref: "#/components/responses/InternalError"
+
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: opaque UUID
+      description: |
+        Token opaco emitido por `POST /admin/players/{id}/token`.
+        Operações administrativas requerem também o escopo `admin`.
+
+  parameters:
+    SessionId:
+      name: sessionId
+      in: query
+      required: true
+      schema:
+        type: string
+        format: uuid
+    Id:
+      name: id
+      in: path
+      required: true
+      description: Identificador MongoDB do recurso.
+      schema:
+        $ref: "#/components/schemas/ObjectId"
+    NpcId:
+      name: npcId
+      in: path
+      required: true
+      description: Identificador MongoDB do NPC.
+      schema:
+        $ref: "#/components/schemas/ObjectId"
+    PlayerStatusFilter:
+      name: status
+      in: query
+      required: false
+      description: Filtra jogadores por status.
+      schema:
+        $ref: "#/components/schemas/PlayerStatus"
+    DocumentStatusFilter:
+      name: status
+      in: query
+      required: false
+      description: Filtra documentos por status.
+      schema:
+        $ref: "#/components/schemas/DocumentStatus"
+
+  responses:
+    BadRequest:
+      description: Entrada ou identificador inválido.
+      content:
+        application/json:
+          schema:
+            $ref: "#/components/schemas/Error"
+    Unauthorized:
+      description: Token ausente, inválido, revogado ou sem jogador relacionado.
+      content:
+        application/json:
+          schema:
+            $ref: "#/components/schemas/Error"
+          examples:
+            missing:
+              value:
+                error: Token não fornecido ou formato inválido
+            invalid:
+              value:
+                error: Token inválido ou revogado
+    Forbidden:
+      description: Jogador pendente/bloqueado ou token sem a permissão necessária.
+      content:
+        application/json:
+          schema:
+            $ref: "#/components/schemas/Error"
+    NotFound:
+      description: Recurso não encontrado.
+      content:
+        application/json:
+          schema:
+            $ref: "#/components/schemas/Error"
+    InternalError:
+      description: Erro interno.
+      content:
+        application/json:
+          schema:
+            $ref: "#/components/schemas/Error"
+    SuccessMessage:
+      description: Operação concluída.
+      content:
+        application/json:
+          schema:
+            $ref: "#/components/schemas/MessageResponse"
+
+  schemas:
+    ObjectId:
+      type: string
+      pattern: "^[0-9a-fA-F]{24}$"
+      examples:
+        - 64b7f4d2e2b7f70a12345678
+
+    Timestamp:
+      type: string
+      format: date-time
+      examples:
+        - "2026-08-08T17:00:00.000Z"
+
+    PlayerStatus:
+      type: string
+      enum: [pending, approved, blocked]
+
+    DocumentStatus:
+      type: string
+      enum: [pending, processing, processed, error]
+
+    ProcessingStage:
+      type:
+        - string
+        - "null"
+      enum: [parsing, summarizing, labeling, contextualizing, embedding, indexing, null]
+
+    DocumentType:
+      type: string
+      enum: [conversation, relationship, routine, observation, testimony, event, personal_info, location_knowledge, document, memory]
+
+    SourceType:
+      type: string
+      enum: [observed, heard, told_by, read, experienced, inferred, official_record]
+
+    Visibility:
+      type: string
+      enum: [public, restricted, secret]
+
+    Health:
+      type: object
+      required: [status, timestamp, uptime]
+      properties:
+        status:
+          type: string
+          const: OK
+        timestamp:
+          $ref: "#/components/schemas/Timestamp"
+        uptime:
+          type: number
+          minimum: 0
+
+    Error:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: string
+        details:
+          type: string
+        timestamp:
+          $ref: "#/components/schemas/Timestamp"
+        path:
+          type: string
+        requiredScopes:
+          type: array
+          items:
+            type: string
+        availableScopes:
+          type: array
+          items:
+            type: string
+      additionalProperties: true
+
+    MissingIdsError:
+      allOf:
+        - $ref: "#/components/schemas/Error"
+        - type: object
+          properties:
+            missingDocumentIds:
+              type: array
+              items:
+                $ref: "#/components/schemas/ObjectId"
+            missingNpcIds:
+              type: array
+              items:
+                $ref: "#/components/schemas/ObjectId"
+
+    MessageResponse:
+      type: object
+      required: [message]
+      properties:
+        message:
+          type: string
+
+    CreatePlayerInput:
+      type: object
+      required: [name, email]
+      properties:
+        name:
+          type: string
+          minLength: 1
+        email:
+          type: string
+          format: email
+
+    UpdatePlayerInput:
+      type: object
+      properties:
+        name:
+          type: string
+          minLength: 1
+        email:
+          type: string
+          format: email
+
+    Player:
+      type: object
+      required: [name, email, status]
+      properties:
+        _id:
+          $ref: "#/components/schemas/ObjectId"
+        id:
+          $ref: "#/components/schemas/ObjectId"
+        name:
+          type: string
+        email:
+          type: string
+          format: email
+        status:
+          $ref: "#/components/schemas/PlayerStatus"
+        createdAt:
+          $ref: "#/components/schemas/Timestamp"
+        updatedAt:
+          $ref: "#/components/schemas/Timestamp"
+      additionalProperties: true
+
+    PlayerMutationResponse:
+      type: object
+      required: [message, player]
+      properties:
+        message:
+          type: string
+        player:
+          $ref: "#/components/schemas/Player"
+
+    PlayerList:
+      type: object
+      required: [count, players]
+      properties:
+        count:
+          type: integer
+          minimum: 0
+        players:
+          type: array
+          items:
+            $ref: "#/components/schemas/Player"
+
+    GenerateTokenInput:
+      type: object
+      properties:
+        scopes:
+          type: array
+          default: [chat]
+          items:
+            type: string
+
+    GeneratedToken:
+      type: object
+      required: [message, token, scopes, expiresIn, note]
+      properties:
+        message:
+          type: string
+        token:
+          type: string
+          format: uuid
+        scopes:
+          type: array
+          items:
+            type: string
+        expiresIn:
+          type: "null"
+        note:
+          type: string
+
+    AccessTokenMetadata:
+      type: object
+      required: [_id, scopes, active, createdAt]
+      properties:
+        _id:
+          $ref: "#/components/schemas/ObjectId"
+        scopes:
+          type: array
+          items:
+            type: string
+        active:
+          type: boolean
+        createdAt:
+          $ref: "#/components/schemas/Timestamp"
+
+    TokenList:
+      type: object
+      required: [playerId, count, tokens]
+      properties:
+        playerId:
+          $ref: "#/components/schemas/ObjectId"
+        count:
+          type: integer
+          minimum: 0
+        tokens:
+          type: array
+          items:
+            $ref: "#/components/schemas/AccessTokenMetadata"
+
+    DocumentReference:
+      type: object
+      required: [_id]
+      properties:
+        _id:
+          $ref: "#/components/schemas/ObjectId"
+        title:
+          type: string
+        originalName:
+          type: string
+
+    NpcReference:
+      type: object
+      required: [_id]
+      properties:
+        _id:
+          $ref: "#/components/schemas/ObjectId"
+        name:
+          type: string
+
+    CreateNpcInput:
+      type: object
+      required: [name, description, personality]
+      properties:
+        name:
+          type: string
+          minLength: 1
+        description:
+          type: string
+          minLength: 1
+        personality:
+          type: string
+          minLength: 1
+        knowledgeDocuments:
+          type: array
+          default: []
+          items:
+            $ref: "#/components/schemas/KnowledgeDocumentInput"
+
+    UpdateNpcInput:
+      type: object
+      properties:
+        name:
+          type: string
+          minLength: 1
+        description:
+          type: string
+        personality:
+          type: string
+
+    UpdateNpcDocumentsInput:
+      type: object
+      required: [documents]
+      properties:
+        documents:
+          type: array
+          items:
+            $ref: "#/components/schemas/KnowledgeDocumentInput"
+
+    KnowledgeBindingInput:
+      type: object
+      required: [npcId, sourceType, knowledgeDate, visibility]
+      properties:
+        npcId:
+          $ref: "#/components/schemas/ObjectId"
+        sourceType:
+          $ref: "#/components/schemas/SourceType"
+        sourceNpcId:
+          oneOf:
+            - $ref: "#/components/schemas/ObjectId"
+            - type: "null"
+          description: Obrigatório quando sourceType for told_by.
+        knowledgeDate:
+          $ref: "#/components/schemas/Timestamp"
+        visibility:
+          $ref: "#/components/schemas/Visibility"
+
+    KnowledgeDocumentInput:
+      type: object
+      required: [documentId, sourceType, knowledgeDate, visibility]
+      properties:
+        documentId:
+          $ref: "#/components/schemas/ObjectId"
+        sourceType:
+          $ref: "#/components/schemas/SourceType"
+        sourceNpcId:
+          oneOf:
+            - $ref: "#/components/schemas/ObjectId"
+            - type: "null"
+        knowledgeDate:
+          $ref: "#/components/schemas/Timestamp"
+        visibility:
+          $ref: "#/components/schemas/Visibility"
+
+    Npc:
+      type: object
+      required: [_id, name, description, personality, allowedDocuments]
+      properties:
+        _id:
+          $ref: "#/components/schemas/ObjectId"
+        name:
+          type: string
+        description:
+          type: string
+        personality:
+          type: string
+        allowedDocuments:
+          type: array
+          items:
+            oneOf:
+              - $ref: "#/components/schemas/ObjectId"
+              - $ref: "#/components/schemas/DocumentReference"
+        createdAt:
+          $ref: "#/components/schemas/Timestamp"
+        updatedAt:
+          $ref: "#/components/schemas/Timestamp"
+      additionalProperties: true
+
+    NpcMutationResponse:
+      type: object
+      required: [message, npc]
+      properties:
+        message:
+          type: string
+        npc:
+          $ref: "#/components/schemas/Npc"
+
+    NpcList:
+      type: object
+      required: [count, npcs]
+      properties:
+        count:
+          type: integer
+          minimum: 0
+        npcs:
+          type: array
+          items:
+            $ref: "#/components/schemas/Npc"
+
+    Document:
+      type: object
+      required: [_id, title, originalName, documentType, eventId, allowedNpcIds, status]
+      properties:
+        _id:
+          $ref: "#/components/schemas/ObjectId"
+        title:
+          type: string
+        originalName:
+          type: string
+        documentType:
+          $ref: "#/components/schemas/DocumentType"
+        eventId:
+          type: string
+        tags:
+          type: array
+          items:
+            type: string
+        allowedNpcIds:
+          type: array
+          items:
+            oneOf:
+              - $ref: "#/components/schemas/ObjectId"
+              - $ref: "#/components/schemas/NpcReference"
+        status:
+          $ref: "#/components/schemas/DocumentStatus"
+        fileSize:
+          type: integer
+          minimum: 0
+        mimeType:
+          type: string
+        errorMessage:
+          type: string
+        processingStage:
+          $ref: "#/components/schemas/ProcessingStage"
+        progress:
+          type: number
+          minimum: 0
+          maximum: 100
+        attempts:
+          type: integer
+          minimum: 0
+        createdAt:
+          $ref: "#/components/schemas/Timestamp"
+        updatedAt:
+          $ref: "#/components/schemas/Timestamp"
+      additionalProperties: true
+
+    DocumentList:
+      type: object
+      required: [count, documents]
+      properties:
+        count:
+          type: integer
+          minimum: 0
+        documents:
+          type: array
+          items:
+            $ref: "#/components/schemas/Document"
+
+    UploadDocumentInput:
+      type: object
+      required: [title, documentType, eventId, knowledgeBindings, file]
+      properties:
+        title:
+          type: string
+          minLength: 1
+        file:
+          type: string
+          format: binary
+          description: Arquivo `.txt` ou `.md`, limitado a 1 MiB.
+        documentType:
+          $ref: "#/components/schemas/DocumentType"
+        eventId:
+          type: string
+        tags:
+          type: array
+          items:
+            type: string
+        knowledgeBindings:
+          type: array
+          minItems: 1
+          items:
+            $ref: "#/components/schemas/KnowledgeBindingInput"
+
+    UploadAccepted:
+      type: object
+      required: [message, document]
+      properties:
+        message:
+          type: string
+        document:
+          type: object
+          required: [id, title, status, createdAt]
+          properties:
+            id:
+              $ref: "#/components/schemas/ObjectId"
+            title:
+              type: string
+            status:
+              $ref: "#/components/schemas/DocumentStatus"
+            createdAt:
+              $ref: "#/components/schemas/Timestamp"
+
+    UpdateDocumentInput:
+      type: object
+      properties:
+        title:
+          type: string
+          minLength: 1
+        documentType:
+          $ref: "#/components/schemas/DocumentType"
+        eventId:
+          type: string
+        tags:
+          type: array
+          items:
+            type: string
+        knowledgeBindings:
+          type: array
+          minItems: 1
+          items:
+            $ref: "#/components/schemas/KnowledgeBindingInput"
+
+    DocumentMutationResponse:
+      type: object
+      required: [message, document]
+      properties:
+        message:
+          type: string
+        document:
+          $ref: "#/components/schemas/Document"
+
+    DocumentProcessingStatus:
+      type: object
+      required: [id, title, status, processingStage, progress, attempts, createdAt, updatedAt]
+      properties:
+        id:
+          $ref: "#/components/schemas/ObjectId"
+        title:
+          type: string
+        status:
+          $ref: "#/components/schemas/DocumentStatus"
+        processingStage:
+          $ref: "#/components/schemas/ProcessingStage"
+        progress:
+          type: number
+          minimum: 0
+          maximum: 100
+        attempts:
+          type: integer
+          minimum: 0
+        errorMessage:
+          type:
+            - string
+            - "null"
+        processingStartedAt:
+          oneOf:
+            - $ref: "#/components/schemas/Timestamp"
+            - type: "null"
+        processingCompletedAt:
+          oneOf:
+            - $ref: "#/components/schemas/Timestamp"
+            - type: "null"
+        createdAt:
+          $ref: "#/components/schemas/Timestamp"
+        updatedAt:
+          $ref: "#/components/schemas/Timestamp"
+
+    AiMetadata:
+      type: object
+      required: [entities, locations, objects, events, topics, keywords, temporalReferences]
+      properties:
+        summary:
+          type: string
+        entities: { type: array, items: { type: string } }
+        locations: { type: array, items: { type: string } }
+        objects: { type: array, items: { type: string } }
+        events: { type: array, items: { type: string } }
+        topics: { type: array, items: { type: string } }
+        keywords: { type: array, items: { type: string } }
+        temporalReferences: { type: array, items: { type: string } }
+
+    EnrichedChunk:
+      type: object
+      required: [id, documentId, npcId, chunkIndex, text, context, contextualizedText, visibility]
+      properties:
+        id:
+          type: string
+        documentId:
+          $ref: "#/components/schemas/ObjectId"
+        npcId:
+          $ref: "#/components/schemas/ObjectId"
+        chunkIndex:
+          type: integer
+        text:
+          type: string
+        context:
+          type: string
+        contextualizedText:
+          type: string
+        visibility:
+          $ref: "#/components/schemas/Visibility"
+        documentLabels:
+          $ref: "#/components/schemas/AiMetadata"
+        chunkLabels:
+          $ref: "#/components/schemas/AiMetadata"
+      additionalProperties: true
+
+    EnrichmentResponse:
+      type: object
+      required: [document, chunks, nextCursor]
+      properties:
+        document:
+          type: object
+          properties:
+            id:
+              $ref: "#/components/schemas/ObjectId"
+            title: { type: string }
+            documentType:
+              $ref: "#/components/schemas/DocumentType"
+            eventId: { type: string }
+            tags: { type: array, items: { type: string } }
+            knowledgeBindings:
+              type: array
+              items:
+                $ref: "#/components/schemas/KnowledgeBindingInput"
+            aiMetadata:
+              $ref: "#/components/schemas/AiMetadata"
+        chunks:
+          type: array
+          items:
+            $ref: "#/components/schemas/EnrichedChunk"
+        nextCursor:
+          type:
+            - string
+            - "null"
+
+    ChatInput:
+      type: object
+      required: [sessionId, npcId, message]
+      properties:
+        sessionId:
+          type: string
+          format: uuid
+        npcId:
+          $ref: "#/components/schemas/ObjectId"
+        message:
+          type: string
+          minLength: 1
+
+    Source:
+      type: object
+      required: [id, title]
+      properties:
+        id:
+          $ref: "#/components/schemas/ObjectId"
+        title:
+          type: string
+
+    ChatResponse:
+      type: object
+      required: [npcId, npcName, message, sources, timestamp]
+      properties:
+        npcId:
+          $ref: "#/components/schemas/ObjectId"
+        npcName:
+          type: string
+        message:
+          type: string
+        sources:
+          type: array
+          items:
+            $ref: "#/components/schemas/Source"
+        timestamp:
+          $ref: "#/components/schemas/Timestamp"
+
+    ConversationMessage:
+      type: object
+      required: [role, content, timestamp]
+      properties:
+        _id:
+          $ref: "#/components/schemas/ObjectId"
+        role:
+          type: string
+          enum: [user, assistant, system]
+        content:
+          type: string
+        timestamp:
+          $ref: "#/components/schemas/Timestamp"
+
+    ConversationHistory:
+      type: object
+      required: [playerId, npcId, messagesCount, messages]
+      properties:
+        playerId:
+          $ref: "#/components/schemas/ObjectId"
+        npcId:
+          $ref: "#/components/schemas/ObjectId"
+        messagesCount:
+          type: integer
+          minimum: 0
+        messages:
+          type: array
+          maxItems: 100
+          items:
+            $ref: "#/components/schemas/ConversationMessage"
+
+    ConversationStats:
+      type: object
+      required: [playerId, npcId, messagesCount, createdAt, updatedAt]
+      properties:
+        memory:
+          type: object
+          description: Estado, cursor, versao, registros, episodios e pendencias de indexacao.
+          additionalProperties: true
+        playerId:
+          $ref: "#/components/schemas/ObjectId"
+        npcId:
+          $ref: "#/components/schemas/ObjectId"
+        messagesCount:
+          type: integer
+          minimum: 0
+        createdAt:
+          oneOf:
+            - $ref: "#/components/schemas/Timestamp"
+            - type: "null"
+        updatedAt:
+          oneOf:
+            - $ref: "#/components/schemas/Timestamp"
+            - type: "null"

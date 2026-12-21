@@ -1,0 +1,170 @@
+\section{1. VISÃO GERAL}
+
+Saia do Meu Quarto! é um escape room investigativo para um único jogador. Ambientado em um quarto inspirado no quarto real do autor, o jogo combina exploração de objetos, interpretação de pistas e conversas com personagens não jogáveis (NPCs). O objetivo é solucionar os desafios necessários para sair do ambiente.
+
+O projeto também funciona como ambiente experimental do Trabalho de Conclusão de Curso, permitindo aplicar e posteriormente avaliar uma arquitetura de diálogos com NPCs controlados por Modelos de Linguagem de Grande Escala (LLMs).
+
+Gênero: Escape Room, Puzzle, Investigação e Point-and-Click
+
+Plataforma: PC
+
+Engine: Unity
+
+Apresentação: 2D, com quatro perspectivas fixas do ambiente
+
+Interação: Point-and-click e entrada textual
+
+Número de jogadores: 1
+
+Público-alvo: Jogadores de escape room, puzzles e jogos investigativos, além dos participantes da avaliação do protótipo do TCC
+
+Classificação etária prevista: Sem restrição
+
+\section{2. CONCEITO E TEMÁTICA}
+
+O jogo foi concebido como uma homenagem às pessoas que contribuíram para a trajetória pessoal do autor até a conclusão da graduação. Objetos, fotografias, personagens e desafios incorporam referências a essas pessoas e a momentos de sua vida. A investigação conduz o jogador por fragmentos dessa história, culminando em uma mensagem de agradecimento.
+
+O diferencial está na participação dos NPCs como fontes de informações necessárias aos puzzles. O jogador escreve livremente em linguagem natural, sem depender de opções de diálogo predefinidas, e utiliza o contexto encontrado no ambiente para orientar suas perguntas.
+
+\section{3. CENÁRIO E DISTRIBUIÇÃO DAS PISTAS}
+
+\subsection{3.1. Organização do quarto}
+
+O ambiente possui formato quadrangular e é apresentado por quatro perspectivas. Não há movimentação direta de personagem: o jogador alterna entre os lados do quarto e seleciona objetos clicáveis. Cada lado reúne elementos interativos e componentes de decoração.
+
+Lado 1 --- Cama e criado-mudo: Contém objetos sobre o criado-mudo e em suas gavetas, incluindo um celular para comunicação com NPCs. Prateleiras e um quadro complementam a ambientação.
+
+Lado 2 --- Escrivaninha: Contém um computador e objetos distribuídos pelo ambiente, alguns menos evidentes à primeira observação. O computador possui aplicações relacionadas aos puzzles e uma plataforma própria de comunicação com NPCs. Quadros de álbuns musicais e uma janela compõem a decoração.
+
+Lado 3 --- Saída: Contém uma caixa de música com mecanismo de entrada, um porta-CDs de grande dimensão e a porta. Ao lado dela há uma interface de senha numérica de quatro dígitos, utilizada no desafio final.
+
+Lado 4 --- Armário: Contém um armário inicialmente fechado. Sua abertura permite explorar o interior e acessar gavetas, objetos e pistas.
+
+\subsection{3.2. Pistas e narrativa ambiental}
+
+As informações são distribuídas em bilhetes, fotografias, objetos, elementos digitais e diálogos. As pistas de um mesmo puzzle podem aparecer em diferentes lados do quarto. Os bilhetes utilizam cores associadas aos respectivos desafios para indicar relações entre eles, sem revelar sua interpretação.
+
+A inspeção pode revelar legendas, versos ou outros detalhes. Elementos inicialmente percebidos como decorativos podem, assim, tornar-se relevantes para a investigação. As informações fornecidas pelos NPCs complementam essas descobertas.
+
+\section{4. GAME CORE}
+
+\subsection{4.1. Exploração e interfaces}
+
+O mouse é utilizado para navegar entre as perspectivas, inspecionar objetos, abrir compartimentos e operar as interfaces dos puzzles. O teclado permite escrever mensagens e preencher campos que exigem digitação.
+
+A tela principal exibe uma perspectiva do quarto e os elementos de navegação. Ao selecionar determinados objetos, o jogador abre interfaces sobre essa tela, como ampliações de fotografias e bilhetes, interiores de gavetas e armários, celular, computador e mecanismos dos puzzles.
+
+O celular possui somente uma aplicação de mensagens. O computador reúne aplicações específicas dos desafios e uma plataforma independente de comunicação com NPCs.
+
+\subsection{4.2. Conversas com NPCs}
+
+O jogador tem liberdade para escolher o conteúdo de cada mensagem. A LLM produz as respostas com base nos conhecimentos e na personalidade do NPC. As conversas não seguem uma sequência fixa de opções: o jogador pode perguntar diretamente sobre um assunto ou desenvolver a investigação por meio de perguntas sucessivas.
+
+No primeiro puzzle, Ana é a NPC fundamental para descobrir os aniversários de Lucky, o cachorro, e da própria Ana, a namorada. Ela possui diferentes datas importantes em sua base de conhecimento. O desafio da conversa consiste em identificar a pessoa ou o animal e o acontecimento sobre o qual se deseja obter informação, usando as pistas do cenário.
+
+Como exemplo de interação, o jogador pode perguntar ``Quem é o cachorro da fotografia?'' para identificar Lucky e, depois, ``Quando é o aniversário do Lucky?''. Se já tiver identificado o cachorro, poderá formular diretamente a segunda pergunta. Para Ana, uma pergunta como ``Quando é o seu aniversário?'' expressa a informação procurada. Esses exemplos ilustram a intenção das mensagens; não representam falas obrigatórias nem um roteiro de respostas.
+
+Uma pergunta genérica, como ``Qual é a data importante?'', pode não distinguir entre as várias datas conhecidas pela personagem. Uma resposta vaga ou um pedido de esclarecimento, sem indicar a data desejada, não fornece a informação necessária para o puzzle. Nesse caso, o jogador pode reformular a mensagem ou retomar a exploração para obter mais contexto.
+
+Não foi estabelecida uma quantidade mínima de mensagens, uma lista de palavras-chave ou um contador de ``conversa suficiente'' para liberar informações. O funcionamento descrito se baseia na interpretação da pergunta pela LLM e nos conhecimentos da personagem. Portanto, a informação pode ser obtida em uma pergunta específica ou após uma sequência de esclarecimentos; não há, nesta definição, uma etapa obrigatória de conversa anterior à resposta.
+
+\subsection{4.3. Ciclo de jogo}
+
+O ciclo principal consiste em explorar, inspecionar pistas, interpretar suas relações, conversar com NPCs e aplicar as informações obtidas nos desafios. O jogador começa em uma das quatro perspectivas do quarto, com liberdade para investigar o ambiente.
+
+\section{5. PROGRESSÃO E ENCERRAMENTO}
+
+A experiência é estruturada em cinco puzzles. Os quatro primeiros são independentes e podem ser investigados em qualquer ordem. Cada um fornece uma resposta textual na qual um caractere é substituído por um algarismo. Somente os quatro algarismos são necessários à resolução do quinto desafio.
+
+O desafio final consiste em reunir os quatro algarismos obtidos nos desafios anteriores e identificar a combinação numérica necessária para desbloquear a porta de saída. A combinação definida é 1972, correspondente ao ano de nascimento da mãe do autor. Ao interagir com a porta desbloqueada, o jogador encerra a experiência. As palavras associadas às respostas são retomadas nos créditos do jogo, compondo uma mensagem de agradecimento especial, sem constituir um requisito para a resolução do desafio final.
+
+\section{6. PUZZLES}
+
+\subsection{6.1. Puzzle 1 --- Caixa do criado-mudo}
+
+Objetivo: Descobrir as duas combinações necessárias para abrir a caixa sobre o criado-mudo, relacionando pistas do ambiente às informações obtidas com Ana.
+
+Caixa: Possui dois cadeados, identificados pelos símbolos de um coração e de um cachorro.
+
+Bilhete 1: Apresenta ``Posição'' na frente e, no verso, ``CC - 6'', um desenho de seletor de Cifra de César e uma sequência de letras.
+
+Bilhete 2: Apresenta um bolo de aniversário e uma seta apontando para um cadeado.
+
+Bilhete 3: Apresenta a relação entre letras e suas posições no alfabeto.
+
+Fotografias: Retratam o autor com Ana e o autor com Ana e Lucky. Possuem datas que não correspondem diretamente às combinações dos cadeados.
+
+Celular: Permite entrar em contato com Ana por mensagens de texto.
+
+NPC Ana: Conhece as informações necessárias às combinações. Sua participação na investigação está descrita na seção 4.2.
+
+Resultado: A caixa contém a resposta ``V1da'', que representa a palavra vida e fornece o algarismo 1 para o desafio final.
+
+\subsection{6.2. Puzzle 2 --- Computador}
+
+Objetivo: Acessar o computador e uma pasta protegida para encontrar as fotografias e informações que compõem a resposta do puzzle.
+
+Computador: Elemento central do desafio, com senha de acesso, aplicações e uma pasta protegida denominada ``Resposta rs''.
+
+Bilhetes azul e Fotografia de aniversário: Pistas relacionadas à senha de acesso ao computador.
+
+Pasta Protegida: Reúne fotografias do autor com seus amigos. Seu acesso depende de uma informação relacionada às preferências do autor.
+
+Discord: Interface simulada no jogo, utilizada para conversar com o NPC Gustavo por meio da API-IA-NPC.
+
+NPC Gustavo: Fornece informações sobre as preferências do autor, úteis para investigar as senhas do acesso simulado à Steam e da pasta protegida. O jogador pode formular perguntas livremente e relacionar as respostas às pistas digitais.
+
+Steam: Interface simulada que apresenta um perfil de usuário e informações sobre jogos favoritos, compondo o conjunto de pistas disponíveis no computador.
+
+Mensagem de dica: As interfaces de senha apresentam indicações após tentativas incorretas, orientando a investigação.
+
+Fotografias com amigos: Cada fotografia contém uma letra associada à resposta textual do desafio.
+
+Resultado: A investigação da pasta protegida permite obter a resposta ``Am7gos'', que representa a palavra amigos e fornece o algarismo 7 para o desafio final.
+
+\subsection{6.3. Puzzle 3 --- Lembranças do Flamengo}
+
+Objetivo: Identificar uma partida de futebol a partir de lembranças e pistas, utilizando as informações obtidas para abrir uma caixa.
+
+Espaço dedicado ao Flamengo: Área do armário que reúne os elementos relacionados ao desafio.
+Fotografias de jogos: Registram partidas e pessoas que acompanharam o autor, incluindo uma fotografia relacionada ao evento investigado.
+
+Caixa com cadeado personalizado: Possui um mecanismo que permite informar o adversário, o placar, os autores dos gols e os minutos em que foram marcados.
+
+Data junto ao mecanismo: Delimita o evento que o jogador deve investigar, sem fornecer todos os dados necessários para abrir a caixa.
+
+Bilhete Vermelho: Indica o contato de Breno e faz referência a um convite para assistir a um jogo.
+
+NPC Breno: Ajuda a identificar a partida a partir da descrição da situação. Informar somente a data não é suficiente para que ele reconheça a lembrança; o jogador precisa contextualizar o acontecimento com informações encontradas nas pistas.
+
+Resultado: A abertura da caixa permite obter a resposta ``Men9o'', que representa a palavra Mengo e fornece o algarismo 9 para o desafio final.
+
+\subsection{6.4. Puzzle 4 --- CDs e memória de família}
+
+Objetivo: Investigar as relações entre CDs e lembranças familiares para acessar um CD e utilizá-lo em uma caixa com espaço próprio para sua inserção.
+
+Porta-CDs: Reúne diferentes CDs.
+
+Bilhetes no CDs: Identificam elementos relacionados às lembranças da mãe do autor e orientam os assuntos a serem investigados.
+
+Bilhete ``Número de emergência'': Pista relacionada à identificação do contato necessário para a conversa.
+
+Celular: Disponibiliza um contato de emergência utilizado para comunicação com o NPC Leonardo.
+
+Caixa de som protegida: Possui uma senha de quatro dígitos e uma dica ao lado do campo de entrada. Seu acesso permite obter o CD envolvido na etapa seguinte.
+
+Caixa com espaço para CD: Elemento no qual o CD obtido será utilizado, permitindo acessar o conteúdo relacionado à família.
+
+Fotografias de família: Integram o conteúdo apresentado na conclusão do desafio.
+
+Resultado: A conclusão do desafio permite obter a resposta ``Famíl2a'', que representa a palavra família e fornece o algarismo 2 para o desafio final.
+
+\subsection{6.5. Puzzle 5 --- Desafio final}
+
+Objetivo: Reunir os quatro algarismos obtidos nos desafios anteriores e identificar a combinação numérica necessária para desbloquear a porta de saída.
+
+Elementos envolvidos: Algarismos extraídos das respostas dos quatro puzzles, interface numérica de quatro dígitos ao lado da porta e porta de saída.
+
+Combinação final: 1972, correspondente ao ano de nascimento da mãe do autor. Os algarismos são obtidos, na ordem da combinação, das respostas ``V1da'', ``Men9o'', ``Am7gos'' e ``Famíl2a''.
+
+Resultado: Desbloqueio da porta de saída e encerramento da experiência. Durante os créditos, as palavras vida, Mengo, amigos e família são retomadas em uma mensagem de agradecimento especial, relacionando o encerramento aos elementos pessoais e afetivos que fundamentam a narrativa.

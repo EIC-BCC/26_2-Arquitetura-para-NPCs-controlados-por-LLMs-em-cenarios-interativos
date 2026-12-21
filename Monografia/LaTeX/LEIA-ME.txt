@@ -1,0 +1,13 @@
+TCC II — projeto LaTeX revisado
+
+Arquivo principal: main.tex.
+Importe este ZIP como projeto no Overleaf e compile. A lista de acrônimos utiliza a modalidade noidx do pacote glossaries, sem exigir uma etapa externa de indexação.
+
+Nesta cópia, além das alterações feitas pelo autor, foram corrigidos os itens técnicos detectados na revisão e compilação:
+- Figura 2.1: removidas as margens brancas laterais na inclusão LaTeX, ampliando o conteúdo legível do diagrama.
+- Figura 4.2: restaurado o diagrama de preparação e indexação do conhecimento documental.
+- Figura 4.4: mantido o diagrama atualizado pelo autor e ampliado para página dedicada, sem duplicar o identificador.
+- Formatação: ajustado o espaçamento de resumo/abstract e tabela comparativa; caracteres tipográficos representados por comandos LaTeX; título e rótulos das referências, ordem dos pacotes de citações, sumário, linhas de fonte de figuras/tabelas, espaçamento do GDD e lista de acrônimos ajustados para compatibilidade.
+- O conteúdo técnico e os dados da avaliação do autor foram preservados.
+
+Os apêndices encontram-se em apendices/ e as figuras em imagens/.

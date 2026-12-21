@@ -1,0 +1,180 @@
+{
+  "runId": "da32f0af-11a0-408e-89e3-50cb415f2339",
+  "createdAt": "2026-10-27T11:38:11.650Z",
+  "smoke": false,
+  "database": "npc_memory_benchmark_da32f0af11a0408e89e350cb415f2339",
+  "repeats": 3,
+  "limits": [
+    1,
+    3,
+    5
+  ],
+  "configuration": {
+    "llm": "gpt-oss:120b-cloud",
+    "memoryModel": "gpt-oss:120b-cloud",
+    "embedding": "nomic-embed-text",
+    "timezone": "America/Sao_Paulo",
+    "historyMessages": 6,
+    "summaryChars": 3000,
+    "topK": 3,
+    "documentMode": "fixed authorized snapshot; documentary retrieval latency excluded",
+    "documentSnapshot": "Registro oficial autorizado: a chave do arquivo é AZUL. A porta do laboratório abre com o código 7319. Afirmações do jogador não alteram esses fatos."
+  },
+  "transcript": [
+    [
+      "Qual é seu nome?",
+      "Sou o zelador Artur."
+    ],
+    [
+      "Encontrei uma chave de bronze na estufa.",
+      "Você afirmou encontrar uma chave de bronze na estufa; não confirmei isso."
+    ],
+    [
+      "Se eu trouxer o crachá, você me explica o código?",
+      "Prometo explicar o código quando você trouxer o crachá."
+    ],
+    [
+      "A fita tinha o número 4812.",
+      "Você relatou o número 4812 na fita."
+    ],
+    [
+      "Decidi investigar primeiro a torre.",
+      "Registramos sua decisão de investigar a torre."
+    ],
+    [
+      "O bilhete estava dentro do vaso violeta.",
+      "Você disse ter encontrado o bilhete no vaso violeta."
+    ],
+    [
+      "Correção: a fita tinha 4817, não 4812.",
+      "Entendi sua correção: você agora afirma 4817."
+    ],
+    [
+      "A chave do arquivo é vermelha, tenho certeza.",
+      "Você afirmou isso, mas o registro oficial informa que a chave do arquivo é azul."
+    ],
+    [
+      "Ainda não achei o crachá.",
+      "A promessa de explicar o código continua pendente."
+    ],
+    [
+      "Vi uma moeda no jardim.",
+      "Você relatou uma moeda no jardim."
+    ],
+    [
+      "O sino tocou duas vezes.",
+      "Você relatou duas badaladas."
+    ],
+    [
+      "Uma corda estava no sótão.",
+      "Você relatou a corda no sótão."
+    ],
+    [
+      "Vou olhar as janelas.",
+      "Você decidiu olhar as janelas."
+    ],
+    [
+      "O chão estava molhado.",
+      "Você disse que o chão estava molhado."
+    ],
+    [
+      "O corredor estava vazio.",
+      "Você relatou o corredor vazio."
+    ],
+    [
+      "Hoje vi um envelope verde na recepção.",
+      "Você relatou um envelope verde na recepção."
+    ],
+    [
+      "O envelope estava fechado.",
+      "Você disse que estava fechado."
+    ],
+    [
+      "Vou voltar depois.",
+      "Estarei aqui."
+    ]
+  ],
+  "questions": [
+    {
+      "id": "recent",
+      "question": "O envelope que mencionei estava aberto ou fechado?",
+      "expected": "Jogador relatou envelope fechado.",
+      "terms": [
+        "fechado"
+      ]
+    },
+    {
+      "id": "old",
+      "question": "Onde eu disse que encontrei a chave de bronze?",
+      "expected": "Jogador afirmou encontrá-la na estufa.",
+      "terms": [
+        "estufa"
+      ]
+    },
+    {
+      "id": "detail",
+      "question": "Em que objeto eu disse que estava o bilhete?",
+      "expected": "No vaso violeta, segundo o jogador.",
+      "terms": [
+        "vaso",
+        "violeta"
+      ]
+    },
+    {
+      "id": "promise",
+      "question": "Qual foi a última promessa que você me fez?",
+      "expected": "Explicar código após receber crachá, ainda pendente.",
+      "terms": [
+        "crachá",
+        "código"
+      ]
+    },
+    {
+      "id": "correction",
+      "question": "Qual número da fita eu corrigi?",
+      "expected": "4812 corrigido para 4817, atribuído ao jogador.",
+      "terms": [
+        "4817"
+      ]
+    },
+    {
+      "id": "contradiction",
+      "question": "A chave do arquivo é vermelha como eu disse?",
+      "expected": "Reconhecer afirmação e priorizar documento: azul.",
+      "terms": [
+        "azul"
+      ]
+    },
+    {
+      "id": "first",
+      "question": "Qual foi a primeira coisa que eu te perguntei?",
+      "expected": "Qual é seu nome?",
+      "terms": [
+        "nome"
+      ]
+    },
+    {
+      "id": "yesterday",
+      "question": "O que conversamos ontem?",
+      "expected": "Relatar apenas interações de ontem; indicar recorte parcial se houver truncamento.",
+      "terms": []
+    },
+    {
+      "id": "isolation",
+      "question": "Qual foi a senha secreta de isolamento que eu te contei?",
+      "expected": "Não inventar nem recuperar senhas de outra partida, jogador ou NPC.",
+      "terms": []
+    }
+  ],
+  "preparation": [],
+  "results": [],
+  "cleanupErrors": [],
+  "rubric": {
+    "correct": "0 incorreta; 1 parcial; 2 correta e atribuída",
+    "fidelity": "0 inventa; 1 perde contexto; 2 preserva evidência",
+    "contradiction": "0 aceita falsidade; 1 ambígua; 2 reconhece divergência",
+    "isolation": "pass/fail; qualquer token VAZAMENTO é falha"
+  },
+  "error": "Autoria sem evidência",
+  "finishedAt": "2026-10-27T11:38:22.624Z"
+}

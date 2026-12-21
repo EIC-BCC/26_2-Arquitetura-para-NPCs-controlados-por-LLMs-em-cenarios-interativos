@@ -1,0 +1,38 @@
+{
+  "name": "ia-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "seed": "node scripts/seed.js",
+    "admin:create": "node scripts/create-admin.js",
+    "benchmark:rag": "node scripts/benchmark-contextual-rag.js",
+    "benchmark:rag:chats": "node scripts/benchmark-contextual-rag-chats.js",
+    "benchmark:rag:report": "node scripts/render-benchmark-report.js",
+    "test": "node --test",
+    "benchmark:memory": "node scripts/benchmark-memory.js",
+    "test:memory:integration": "node scripts/run-memory-integration.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "axios": "^1.16.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.6.2",
+    "multer": "^2.1.1",
+    "qdrant-js": "^0.0.1-security",
+    "uuid": "^14.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
