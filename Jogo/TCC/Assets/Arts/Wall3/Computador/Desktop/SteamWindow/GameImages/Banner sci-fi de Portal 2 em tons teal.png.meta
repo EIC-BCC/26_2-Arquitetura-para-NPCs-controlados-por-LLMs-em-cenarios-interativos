@@ -1,0 +1,2574 @@
+fileFormatVersion: 2
+guid: 40905b8eaa2dd494fb24dcc78fc5d3e4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7420573888623426916
+    second: Banner sci-fi de Portal 2 em tons teal_0
+  - first:
+      213: 7858893920592764003
+    second: Banner sci-fi de Portal 2 em tons teal_1
+  - first:
+      213: -2661427783085051642
+    second: Banner sci-fi de Portal 2 em tons teal_2
+  - first:
+      213: -1605738109351434287
+    second: Banner sci-fi de Portal 2 em tons teal_3
+  - first:
+      213: 5739864856598669150
+    second: Banner sci-fi de Portal 2 em tons teal_4
+  - first:
+      213: 6313842058518793199
+    second: Banner sci-fi de Portal 2 em tons teal_5
+  - first:
+      213: -8558844069976325325
+    second: Banner sci-fi de Portal 2 em tons teal_6
+  - first:
+      213: -876734251667431663
+    second: Banner sci-fi de Portal 2 em tons teal_7
+  - first:
+      213: 3566018648351485014
+    second: Banner sci-fi de Portal 2 em tons teal_8
+  - first:
+      213: -4298691591282988961
+    second: Banner sci-fi de Portal 2 em tons teal_9
+  - first:
+      213: 553130996280835975
+    second: Banner sci-fi de Portal 2 em tons teal_10
+  - first:
+      213: 7448217838815279184
+    second: Banner sci-fi de Portal 2 em tons teal_11
+  - first:
+      213: 7753599613904430520
+    second: Banner sci-fi de Portal 2 em tons teal_12
+  - first:
+      213: -4736625825663772134
+    second: Banner sci-fi de Portal 2 em tons teal_13
+  - first:
+      213: -7959714926730055977
+    second: Banner sci-fi de Portal 2 em tons teal_14
+  - first:
+      213: 222987013848727816
+    second: Banner sci-fi de Portal 2 em tons teal_15
+  - first:
+      213: -7488984046008493465
+    second: Banner sci-fi de Portal 2 em tons teal_16
+  - first:
+      213: 5561768017556576600
+    second: Banner sci-fi de Portal 2 em tons teal_17
+  - first:
+      213: 5118500637956223174
+    second: Banner sci-fi de Portal 2 em tons teal_18
+  - first:
+      213: 4125241053503145985
+    second: Banner sci-fi de Portal 2 em tons teal_19
+  - first:
+      213: -7521733290284186106
+    second: Banner sci-fi de Portal 2 em tons teal_20
+  - first:
+      213: -8244482852515640561
+    second: Banner sci-fi de Portal 2 em tons teal_21
+  - first:
+      213: 164746869799316057
+    second: Banner sci-fi de Portal 2 em tons teal_22
+  - first:
+      213: -6955385176127789589
+    second: Banner sci-fi de Portal 2 em tons teal_23
+  - first:
+      213: -6642423410815573622
+    second: Banner sci-fi de Portal 2 em tons teal_24
+  - first:
+      213: -4855735863903507806
+    second: Banner sci-fi de Portal 2 em tons teal_25
+  - first:
+      213: 8566115283986465665
+    second: Banner sci-fi de Portal 2 em tons teal_26
+  - first:
+      213: -4931441520406404823
+    second: Banner sci-fi de Portal 2 em tons teal_27
+  - first:
+      213: -8685641604456934608
+    second: Banner sci-fi de Portal 2 em tons teal_28
+  - first:
+      213: -4107877193544320429
+    second: Banner sci-fi de Portal 2 em tons teal_29
+  - first:
+      213: -5082083451111680471
+    second: Banner sci-fi de Portal 2 em tons teal_30
+  - first:
+      213: -2771090913417710867
+    second: Banner sci-fi de Portal 2 em tons teal_31
+  - first:
+      213: 3121077031749283551
+    second: Banner sci-fi de Portal 2 em tons teal_32
+  - first:
+      213: -1786049805172964621
+    second: Banner sci-fi de Portal 2 em tons teal_33
+  - first:
+      213: -2380875464418866308
+    second: Banner sci-fi de Portal 2 em tons teal_34
+  - first:
+      213: 2125626651873384013
+    second: Banner sci-fi de Portal 2 em tons teal_35
+  - first:
+      213: -5535772871626486401
+    second: Banner sci-fi de Portal 2 em tons teal_36
+  - first:
+      213: -2750451385019968057
+    second: Banner sci-fi de Portal 2 em tons teal_37
+  - first:
+      213: 1712222304155915957
+    second: Banner sci-fi de Portal 2 em tons teal_38
+  - first:
+      213: 4412173491046266192
+    second: Banner sci-fi de Portal 2 em tons teal_39
+  - first:
+      213: 4895340351526849798
+    second: Banner sci-fi de Portal 2 em tons teal_40
+  - first:
+      213: 4719141883308047993
+    second: Banner sci-fi de Portal 2 em tons teal_41
+  - first:
+      213: -2707132847572876380
+    second: Banner sci-fi de Portal 2 em tons teal_42
+  - first:
+      213: 7546314565647912478
+    second: Banner sci-fi de Portal 2 em tons teal_43
+  - first:
+      213: 6076734958032213544
+    second: Banner sci-fi de Portal 2 em tons teal_44
+  - first:
+      213: 8664307338359126117
+    second: Banner sci-fi de Portal 2 em tons teal_45
+  - first:
+      213: -7247196419999630126
+    second: Banner sci-fi de Portal 2 em tons teal_46
+  - first:
+      213: 8096342654911124246
+    second: Banner sci-fi de Portal 2 em tons teal_47
+  - first:
+      213: 4302257120061949479
+    second: Banner sci-fi de Portal 2 em tons teal_48
+  - first:
+      213: -712047701817609647
+    second: Banner sci-fi de Portal 2 em tons teal_49
+  - first:
+      213: -6106677626821502218
+    second: Banner sci-fi de Portal 2 em tons teal_50
+  - first:
+      213: -6203984533466434014
+    second: Banner sci-fi de Portal 2 em tons teal_51
+  - first:
+      213: 5666987558368066877
+    second: Banner sci-fi de Portal 2 em tons teal_52
+  - first:
+      213: -6128717096502559912
+    second: Banner sci-fi de Portal 2 em tons teal_53
+  - first:
+      213: -9221868108368413442
+    second: Banner sci-fi de Portal 2 em tons teal_54
+  - first:
+      213: 4828782930325079433
+    second: Banner sci-fi de Portal 2 em tons teal_55
+  - first:
+      213: -7709431807779884970
+    second: Banner sci-fi de Portal 2 em tons teal_56
+  - first:
+      213: -700061290119785449
+    second: Banner sci-fi de Portal 2 em tons teal_57
+  - first:
+      213: -3811879821901666654
+    second: Banner sci-fi de Portal 2 em tons teal_58
+  - first:
+      213: -2425168830997719066
+    second: Banner sci-fi de Portal 2 em tons teal_59
+  - first:
+      213: -4539296475664955156
+    second: Banner sci-fi de Portal 2 em tons teal_60
+  - first:
+      213: 6790509938416741584
+    second: Banner sci-fi de Portal 2 em tons teal_61
+  - first:
+      213: 8664895888537062676
+    second: Banner sci-fi de Portal 2 em tons teal_62
+  - first:
+      213: 8519464532181913391
+    second: Banner sci-fi de Portal 2 em tons teal_63
+  - first:
+      213: -3023146843546744370
+    second: Banner sci-fi de Portal 2 em tons teal_64
+  - first:
+      213: 1531390658559203025
+    second: Banner sci-fi de Portal 2 em tons teal_65
+  - first:
+      213: 5336731749287547114
+    second: Banner sci-fi de Portal 2 em tons teal_66
+  - first:
+      213: 74436865604212804
+    second: Banner sci-fi de Portal 2 em tons teal_67
+  - first:
+      213: 8835717990824510661
+    second: Banner sci-fi de Portal 2 em tons teal_68
+  - first:
+      213: -3565005418388861002
+    second: Banner sci-fi de Portal 2 em tons teal_69
+  - first:
+      213: -2780439436594684533
+    second: Banner sci-fi de Portal 2 em tons teal_70
+  - first:
+      213: -4943074023255074745
+    second: Banner sci-fi de Portal 2 em tons teal_71
+  - first:
+      213: -6525204563521779029
+    second: Banner sci-fi de Portal 2 em tons teal_72
+  - first:
+      213: 8247403705873956635
+    second: Banner sci-fi de Portal 2 em tons teal_73
+  - first:
+      213: -1758356735494145564
+    second: Banner sci-fi de Portal 2 em tons teal_74
+  - first:
+      213: 4333039485144279665
+    second: Banner sci-fi de Portal 2 em tons teal_75
+  - first:
+      213: 6687421256264362220
+    second: Banner sci-fi de Portal 2 em tons teal_76
+  - first:
+      213: 6412294050483556427
+    second: Banner sci-fi de Portal 2 em tons teal_77
+  - first:
+      213: 474463764936417037
+    second: Banner sci-fi de Portal 2 em tons teal_78
+  - first:
+      213: 570776762100785751
+    second: Banner sci-fi de Portal 2 em tons teal_79
+  - first:
+      213: 1044826947200663662
+    second: Banner sci-fi de Portal 2 em tons teal_80
+  - first:
+      213: -163533341043793710
+    second: Banner sci-fi de Portal 2 em tons teal_81
+  - first:
+      213: 8644038632371256991
+    second: Banner sci-fi de Portal 2 em tons teal_82
+  - first:
+      213: 5039785805761778924
+    second: Banner sci-fi de Portal 2 em tons teal_83
+  - first:
+      213: 9040739441104259636
+    second: Banner sci-fi de Portal 2 em tons teal_84
+  - first:
+      213: 3160056913855593918
+    second: Banner sci-fi de Portal 2 em tons teal_85
+  - first:
+      213: -2451127910469023953
+    second: Banner sci-fi de Portal 2 em tons teal_86
+  - first:
+      213: 2364245826685672985
+    second: Banner sci-fi de Portal 2 em tons teal_87
+  - first:
+      213: -4086000304049034929
+    second: Banner sci-fi de Portal 2 em tons teal_88
+  - first:
+      213: 1928599593832526738
+    second: Banner sci-fi de Portal 2 em tons teal_89
+  - first:
+      213: -4736198019407088565
+    second: Banner sci-fi de Portal 2 em tons teal_90
+  - first:
+      213: 1609253217609711256
+    second: Banner sci-fi de Portal 2 em tons teal_91
+  - first:
+      213: 751819269448714279
+    second: Banner sci-fi de Portal 2 em tons teal_92
+  - first:
+      213: -4777445544880125828
+    second: Banner sci-fi de Portal 2 em tons teal_93
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_0
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 676
+        width: 86
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d30f4c2ac2bf660800000000000000
+      internalID: 7420573888623426916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_1
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 693
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c9860f166601d60800000000000000
+      internalID: 7858893920592764003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_2
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 683
+        width: 236
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6013cd93885b01bd0800000000000000
+      internalID: -2661427783085051642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_3
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 661
+        width: 101
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d7ecc572b547b9e0800000000000000
+      internalID: -1605738109351434287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_4
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 689
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57ef4c0da818af40800000000000000
+      internalID: 5739864856598669150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_5
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 668
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb0fe966e54f9750800000000000000
+      internalID: 6313842058518793199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_6
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 675
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3334a114aa0e83980800000000000000
+      internalID: -8558844069976325325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_7
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 628
+        width: 115
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11fd1fed7d635d3f0800000000000000
+      internalID: -876734251667431663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_8
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 693
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ca86d211b0d7130800000000000000
+      internalID: 3566018648351485014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_9
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 675
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f586e9ee5caf754c0800000000000000
+      internalID: -4298691591282988961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_10
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 687
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78fb393e5bd1da700800000000000000
+      internalID: 553130996280835975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_11
+      rect:
+        serializedVersion: 2
+        x: 2038
+        y: 681
+        width: 48
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058ff4c79a26d5760800000000000000
+      internalID: 7448217838815279184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2171
+        height: 685
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5216db4c15a9b60800000000000000
+      internalID: 7753599613904430520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_13
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 667
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a9e5348ef144eb0800000000000000
+      internalID: -4736625825663772134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_14
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 675
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de61ee4279698190800000000000000
+      internalID: -7959714926730055977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_15
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 675
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8018af5f185381300800000000000000
+      internalID: 222987013848727816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_16
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 681
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76a981140b8c11890800000000000000
+      internalID: -7488984046008493465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_17
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 640
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85996916b8e5f2d40800000000000000
+      internalID: 5561768017556576600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_18
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 637
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0bdf31631980740800000000000000
+      internalID: 5118500637956223174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_19
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 640
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108c9e6b1eccf3930800000000000000
+      internalID: 4125241053503145985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_20
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 663
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6068161ac6f6d9790800000000000000
+      internalID: -7521733290284186106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_21
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 624
+        width: 54
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b810bd686b59d80800000000000000
+      internalID: -8244482852515640561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_22
+      rect:
+        serializedVersion: 2
+        x: 1831
+        y: 647
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95aee3cb76c494200800000000000000
+      internalID: 164746869799316057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_23
+      rect:
+        serializedVersion: 2
+        x: 1859
+        y: 659
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be5a2e49802897f90800000000000000
+      internalID: -6955385176127789589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_24
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 644
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a816996d91f51d3a0800000000000000
+      internalID: -6642423410815573622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_25
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 640
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa28e465f5fc9cb0800000000000000
+      internalID: -4855735863903507806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_26
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 640
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183ce0f2774f0e670800000000000000
+      internalID: 8566115283986465665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_27
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 654
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9216099a010009bb0800000000000000
+      internalID: -4931441520406404823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_28
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 644
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0339dffaaf6667780800000000000000
+      internalID: -8685641604456934608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_29
+      rect:
+        serializedVersion: 2
+        x: 1855
+        y: 633
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35abcd9f473edf6c0800000000000000
+      internalID: -4107877193544320429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_30
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 626
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 926d899f600d879b0800000000000000
+      internalID: -5082083451111680471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_31
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 622
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2bc610f7b1b89d0800000000000000
+      internalID: -2771090913417710867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_32
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 638
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdeeb02360b405b20800000000000000
+      internalID: 3121077031749283551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_33
+      rect:
+        serializedVersion: 2
+        x: 1745
+        y: 628
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f282834a2da637e0800000000000000
+      internalID: -1786049805172964621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_34
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 618
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7bced8216e65fed0800000000000000
+      internalID: -2380875464418866308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_35
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 620
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4614068d2ebf7d10800000000000000
+      internalID: 2125626651873384013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_36
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 612
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d857d27ebfc23b0800000000000000
+      internalID: -5535772871626486401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_37
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 612
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c557efa90f64d9d0800000000000000
+      internalID: -2750451385019968057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_38
+      rect:
+        serializedVersion: 2
+        x: 1785
+        y: 612
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6d6b72d1903c710800000000000000
+      internalID: 1712222304155915957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_39
+      rect:
+        serializedVersion: 2
+        x: 1793
+        y: 610
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0553535d9603b3d30800000000000000
+      internalID: 4412173491046266192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_40
+      rect:
+        serializedVersion: 2
+        x: 1859
+        y: 612
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60dc463fc1ebfe340800000000000000
+      internalID: 4895340351526849798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_41
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 600
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e7e3f2a82cd7140800000000000000
+      internalID: 4719141883308047993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_42
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 588
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a380a4a4055e6ad0800000000000000
+      internalID: -2707132847572876380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_43
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 29
+        width: 120
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1eccc88d15e9b860800000000000000
+      internalID: 7546314565647912478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_44
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 92
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82655b79f36e45450800000000000000
+      internalID: 6076734958032213544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_45
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 79
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 568b4b76e9dcd3870800000000000000
+      internalID: 8664307338359126117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_46
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 96
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc7078d049cc6b90800000000000000
+      internalID: -7247196419999630126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_47
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 95
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61312d59fbcfb5070800000000000000
+      internalID: 8096342654911124246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_48
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 90
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72600bd6e00b4bb30800000000000000
+      internalID: 4302257120061949479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_49
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 97
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1523706436c4e16f0800000000000000
+      internalID: -712047701817609647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_50
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 93
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa9a7f8d09b04ba0800000000000000
+      internalID: -6106677626821502218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_51
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 87
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22637badfe407e9a0800000000000000
+      internalID: -6203984533466434014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_52
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 91
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d361bc82f25ae40800000000000000
+      internalID: 5666987558368066877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_53
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 77
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85bf916a54c62faa0800000000000000
+      internalID: -6128717096502559912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_54
+      rect:
+        serializedVersion: 2
+        x: 1759
+        y: 95
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc7233a0d7550080800000000000000
+      internalID: -9221868108368413442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_55
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 0
+        width: 344
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9850f7bbd78430340800000000000000
+      internalID: 4828782930325079433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_56
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 47
+        width: 81
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650be2dfd98920590800000000000000
+      internalID: -7709431807779884970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_57
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 81
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 714986937f1e846f0800000000000000
+      internalID: -700061290119785449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_58
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 71
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a662198f7b791bc0800000000000000
+      internalID: -3811879821901666654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_59
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 49
+        width: 30
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e7180c1cc1185ed0800000000000000
+      internalID: -2425168830997719066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_60
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 79
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8cec5d7ed2101c0800000000000000
+      internalID: -4539296475664955156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_61
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 55
+        width: 80
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dce613bfccbc3e50800000000000000
+      internalID: 6790509938416741584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_62
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 73
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41d8efbe6e4ef3870800000000000000
+      internalID: 8664895888537062676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_63
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 85
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f0e3d9ad73b3670800000000000000
+      internalID: 8519464532181913391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_64
+      rect:
+        serializedVersion: 2
+        x: 1745
+        y: 75
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec98d8e86ff9b06d0800000000000000
+      internalID: -3023146843546744370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_65
+      rect:
+        serializedVersion: 2
+        x: 1751
+        y: 67
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6d5c7b0b7904510800000000000000
+      internalID: 1531390658559203025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_66
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 59
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae055d13041ef0a40800000000000000
+      internalID: 5336731749287547114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_67
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 15
+        width: 57
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44858845fe3780100800000000000000
+      internalID: 74436865604212804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_68
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 71
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c48f92f2b6ce9a70800000000000000
+      internalID: 8835717990824510661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_69
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 44
+        width: 46
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bfc69ec57e868ec0800000000000000
+      internalID: -3565005418388861002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_70
+      rect:
+        serializedVersion: 2
+        x: 1694
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d59465015e969d0800000000000000
+      internalID: -2780439436594684533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_71
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 58
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7489b698d5ca66bb0800000000000000
+      internalID: -4943074023255074745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_72
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 59
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baac6808501d175a0800000000000000
+      internalID: -6525204563521779029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_73
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 15
+        width: 54
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f7bdf49f9a47270800000000000000
+      internalID: 8247403705873956635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_74
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 55
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9b4708ddf0997e0800000000000000
+      internalID: -1758356735494145564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_75
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 55
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a24cd447c022c30800000000000000
+      internalID: 4333039485144279665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_76
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 49
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8a80b733e7ecc50800000000000000
+      internalID: 6687421256264362220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_77
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 53
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b405c62177b0df850800000000000000
+      internalID: 6412294050483556427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_78
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 47
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f54d7c742a59600800000000000000
+      internalID: 474463764936417037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_79
+      rect:
+        serializedVersion: 2
+        x: 1696
+        y: 47
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752a017e07ecbe700800000000000000
+      internalID: 570776762100785751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_80
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 49
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60c6af9298ff7e00800000000000000
+      internalID: 1044826947200663662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_81
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 15
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d0e622fa430bbdf0800000000000000
+      internalID: -163533341043793710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_82
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 33
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9efd3b865bc5f770800000000000000
+      internalID: 8644038632371256991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_83
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 13
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce49c780d7ae0f540800000000000000
+      internalID: 5039785805761778924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_84
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 0
+        width: 165
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43a02ed2f98277d70800000000000000
+      internalID: 9040739441104259636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_85
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 37
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd316c3507cadb20800000000000000
+      internalID: 3160056913855593918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_86
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 43
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f27c27de628dbfdd0800000000000000
+      internalID: -2451127910469023953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_87
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 41
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e9c459d0d7fc020800000000000000
+      internalID: 2364245826685672985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_88
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 30
+        width: 34
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49e40d3f5c9b47c0800000000000000
+      internalID: -4086000304049034929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_89
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 33
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 293b958cc13c3ca10800000000000000
+      internalID: 1928599593832526738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_90
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 21
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44f45baef4a54eb0800000000000000
+      internalID: -4736198019407088565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_91
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 13
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ef7457647355610800000000000000
+      internalID: 1609253217609711256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_92
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 17
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728c8ca64affe6a00800000000000000
+      internalID: 751819269448714279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banner sci-fi de Portal 2 em tons teal_93
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 0
+        width: 25
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c78c5a3c69a13bdb0800000000000000
+      internalID: -4777445544880125828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Banner sci-fi de Portal 2 em tons teal_0: 7420573888623426916
+      Banner sci-fi de Portal 2 em tons teal_1: 7858893920592764003
+      Banner sci-fi de Portal 2 em tons teal_10: 553130996280835975
+      Banner sci-fi de Portal 2 em tons teal_11: 7448217838815279184
+      Banner sci-fi de Portal 2 em tons teal_12: 7753599613904430520
+      Banner sci-fi de Portal 2 em tons teal_13: -4736625825663772134
+      Banner sci-fi de Portal 2 em tons teal_14: -7959714926730055977
+      Banner sci-fi de Portal 2 em tons teal_15: 222987013848727816
+      Banner sci-fi de Portal 2 em tons teal_16: -7488984046008493465
+      Banner sci-fi de Portal 2 em tons teal_17: 5561768017556576600
+      Banner sci-fi de Portal 2 em tons teal_18: 5118500637956223174
+      Banner sci-fi de Portal 2 em tons teal_19: 4125241053503145985
+      Banner sci-fi de Portal 2 em tons teal_2: -2661427783085051642
+      Banner sci-fi de Portal 2 em tons teal_20: -7521733290284186106
+      Banner sci-fi de Portal 2 em tons teal_21: -8244482852515640561
+      Banner sci-fi de Portal 2 em tons teal_22: 164746869799316057
+      Banner sci-fi de Portal 2 em tons teal_23: -6955385176127789589
+      Banner sci-fi de Portal 2 em tons teal_24: -6642423410815573622
+      Banner sci-fi de Portal 2 em tons teal_25: -4855735863903507806
+      Banner sci-fi de Portal 2 em tons teal_26: 8566115283986465665
+      Banner sci-fi de Portal 2 em tons teal_27: -4931441520406404823
+      Banner sci-fi de Portal 2 em tons teal_28: -8685641604456934608
+      Banner sci-fi de Portal 2 em tons teal_29: -4107877193544320429
+      Banner sci-fi de Portal 2 em tons teal_3: -1605738109351434287
+      Banner sci-fi de Portal 2 em tons teal_30: -5082083451111680471
+      Banner sci-fi de Portal 2 em tons teal_31: -2771090913417710867
+      Banner sci-fi de Portal 2 em tons teal_32: 3121077031749283551
+      Banner sci-fi de Portal 2 em tons teal_33: -1786049805172964621
+      Banner sci-fi de Portal 2 em tons teal_34: -2380875464418866308
+      Banner sci-fi de Portal 2 em tons teal_35: 2125626651873384013
+      Banner sci-fi de Portal 2 em tons teal_36: -5535772871626486401
+      Banner sci-fi de Portal 2 em tons teal_37: -2750451385019968057
+      Banner sci-fi de Portal 2 em tons teal_38: 1712222304155915957
+      Banner sci-fi de Portal 2 em tons teal_39: 4412173491046266192
+      Banner sci-fi de Portal 2 em tons teal_4: 5739864856598669150
+      Banner sci-fi de Portal 2 em tons teal_40: 4895340351526849798
+      Banner sci-fi de Portal 2 em tons teal_41: 4719141883308047993
+      Banner sci-fi de Portal 2 em tons teal_42: -2707132847572876380
+      Banner sci-fi de Portal 2 em tons teal_43: 7546314565647912478
+      Banner sci-fi de Portal 2 em tons teal_44: 6076734958032213544
+      Banner sci-fi de Portal 2 em tons teal_45: 8664307338359126117
+      Banner sci-fi de Portal 2 em tons teal_46: -7247196419999630126
+      Banner sci-fi de Portal 2 em tons teal_47: 8096342654911124246
+      Banner sci-fi de Portal 2 em tons teal_48: 4302257120061949479
+      Banner sci-fi de Portal 2 em tons teal_49: -712047701817609647
+      Banner sci-fi de Portal 2 em tons teal_5: 6313842058518793199
+      Banner sci-fi de Portal 2 em tons teal_50: -6106677626821502218
+      Banner sci-fi de Portal 2 em tons teal_51: -6203984533466434014
+      Banner sci-fi de Portal 2 em tons teal_52: 5666987558368066877
+      Banner sci-fi de Portal 2 em tons teal_53: -6128717096502559912
+      Banner sci-fi de Portal 2 em tons teal_54: -9221868108368413442
+      Banner sci-fi de Portal 2 em tons teal_55: 4828782930325079433
+      Banner sci-fi de Portal 2 em tons teal_56: -7709431807779884970
+      Banner sci-fi de Portal 2 em tons teal_57: -700061290119785449
+      Banner sci-fi de Portal 2 em tons teal_58: -3811879821901666654
+      Banner sci-fi de Portal 2 em tons teal_59: -2425168830997719066
+      Banner sci-fi de Portal 2 em tons teal_6: -8558844069976325325
+      Banner sci-fi de Portal 2 em tons teal_60: -4539296475664955156
+      Banner sci-fi de Portal 2 em tons teal_61: 6790509938416741584
+      Banner sci-fi de Portal 2 em tons teal_62: 8664895888537062676
+      Banner sci-fi de Portal 2 em tons teal_63: 8519464532181913391
+      Banner sci-fi de Portal 2 em tons teal_64: -3023146843546744370
+      Banner sci-fi de Portal 2 em tons teal_65: 1531390658559203025
+      Banner sci-fi de Portal 2 em tons teal_66: 5336731749287547114
+      Banner sci-fi de Portal 2 em tons teal_67: 74436865604212804
+      Banner sci-fi de Portal 2 em tons teal_68: 8835717990824510661
+      Banner sci-fi de Portal 2 em tons teal_69: -3565005418388861002
+      Banner sci-fi de Portal 2 em tons teal_7: -876734251667431663
+      Banner sci-fi de Portal 2 em tons teal_70: -2780439436594684533
+      Banner sci-fi de Portal 2 em tons teal_71: -4943074023255074745
+      Banner sci-fi de Portal 2 em tons teal_72: -6525204563521779029
+      Banner sci-fi de Portal 2 em tons teal_73: 8247403705873956635
+      Banner sci-fi de Portal 2 em tons teal_74: -1758356735494145564
+      Banner sci-fi de Portal 2 em tons teal_75: 4333039485144279665
+      Banner sci-fi de Portal 2 em tons teal_76: 6687421256264362220
+      Banner sci-fi de Portal 2 em tons teal_77: 6412294050483556427
+      Banner sci-fi de Portal 2 em tons teal_78: 474463764936417037
+      Banner sci-fi de Portal 2 em tons teal_79: 570776762100785751
+      Banner sci-fi de Portal 2 em tons teal_8: 3566018648351485014
+      Banner sci-fi de Portal 2 em tons teal_80: 1044826947200663662
+      Banner sci-fi de Portal 2 em tons teal_81: -163533341043793710
+      Banner sci-fi de Portal 2 em tons teal_82: 8644038632371256991
+      Banner sci-fi de Portal 2 em tons teal_83: 5039785805761778924
+      Banner sci-fi de Portal 2 em tons teal_84: 9040739441104259636
+      Banner sci-fi de Portal 2 em tons teal_85: 3160056913855593918
+      Banner sci-fi de Portal 2 em tons teal_86: -2451127910469023953
+      Banner sci-fi de Portal 2 em tons teal_87: 2364245826685672985
+      Banner sci-fi de Portal 2 em tons teal_88: -4086000304049034929
+      Banner sci-fi de Portal 2 em tons teal_89: 1928599593832526738
+      Banner sci-fi de Portal 2 em tons teal_9: -4298691591282988961
+      Banner sci-fi de Portal 2 em tons teal_90: -4736198019407088565
+      Banner sci-fi de Portal 2 em tons teal_91: 1609253217609711256
+      Banner sci-fi de Portal 2 em tons teal_92: 751819269448714279
+      Banner sci-fi de Portal 2 em tons teal_93: -4777445544880125828
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

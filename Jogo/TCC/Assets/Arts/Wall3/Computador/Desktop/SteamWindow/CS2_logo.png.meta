@@ -1,0 +1,1040 @@
+fileFormatVersion: 2
+guid: 6f38f4d47855b7e43802ce5e6a670ced
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3374687306553715140
+    second: CS2_logo_0
+  - first:
+      213: 8300249330718312100
+    second: CS2_logo_1
+  - first:
+      213: -4608917265522572540
+    second: CS2_logo_2
+  - first:
+      213: 2712480708561617840
+    second: CS2_logo_3
+  - first:
+      213: 1082133034202108244
+    second: CS2_logo_4
+  - first:
+      213: 1654600901626933128
+    second: CS2_logo_5
+  - first:
+      213: 8019876013184662431
+    second: CS2_logo_6
+  - first:
+      213: 4385230675658862100
+    second: CS2_logo_7
+  - first:
+      213: 8928429278764367159
+    second: CS2_logo_8
+  - first:
+      213: -2591706523437922693
+    second: CS2_logo_9
+  - first:
+      213: -811927513786779583
+    second: CS2_logo_10
+  - first:
+      213: -9073903265660083164
+    second: CS2_logo_11
+  - first:
+      213: -7221944059747346976
+    second: CS2_logo_12
+  - first:
+      213: -7654212964030142638
+    second: CS2_logo_13
+  - first:
+      213: -8093539364548187881
+    second: CS2_logo_14
+  - first:
+      213: 6423971090048703122
+    second: CS2_logo_15
+  - first:
+      213: -1439087319541002368
+    second: CS2_logo_16
+  - first:
+      213: -8178295893795045921
+    second: CS2_logo_17
+  - first:
+      213: 5539538312909292941
+    second: CS2_logo_18
+  - first:
+      213: -7671513928244604579
+    second: CS2_logo_19
+  - first:
+      213: 7998215679941024304
+    second: CS2_logo_20
+  - first:
+      213: 6239569225271259325
+    second: CS2_logo_21
+  - first:
+      213: 3365241015950506242
+    second: CS2_logo_22
+  - first:
+      213: -8226376738005921581
+    second: CS2_logo_23
+  - first:
+      213: -1558398797590385119
+    second: CS2_logo_24
+  - first:
+      213: 1405847115383337401
+    second: CS2_logo_25
+  - first:
+      213: -935848064848612156
+    second: CS2_logo_26
+  - first:
+      213: -8770972601428309818
+    second: CS2_logo_27
+  - first:
+      213: -1680443459978400222
+    second: CS2_logo_28
+  - first:
+      213: 2389911338243206662
+    second: CS2_logo_29
+  - first:
+      213: 3363020698377959982
+    second: CS2_logo_30
+  - first:
+      213: -8085090377890112331
+    second: CS2_logo_31
+  - first:
+      213: 2749675752072535065
+    second: CS2_logo_32
+  - first:
+      213: -5340203867887351823
+    second: CS2_logo_33
+  - first:
+      213: 8764943422778131728
+    second: CS2_logo_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CS2_logo_0
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1181
+        width: 77
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3698d846c3ba21d0800000000000000
+      internalID: -3374687306553715140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_1
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1176
+        width: 77
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a683a82ac8603370800000000000000
+      internalID: 8300249330718312100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_2
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 1212
+        width: 59
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403cc558a26d900c0800000000000000
+      internalID: -4608917265522572540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_3
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 1172
+        width: 39
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b34ae545daa4a520800000000000000
+      internalID: 2712480708561617840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_4
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 1205
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 451155fd242840f00800000000000000
+      internalID: 1082133034202108244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_5
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 1218
+        width: 43
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88fa38ae0c256f610800000000000000
+      internalID: 1654600901626933128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_6
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 1205
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b3c8c2eb25c4f60800000000000000
+      internalID: 8019876013184662431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_7
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 1177
+        width: 47
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41eeac8c0187bdc30800000000000000
+      internalID: 4385230675658862100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1247
+        height: 1210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d72facf1728eb70800000000000000
+      internalID: 8928429278764367159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_9
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 1174
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b768b6cf5a8680cd0800000000000000
+      internalID: -2591706523437922693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_10
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 1156
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1487f5d5a347bb4f0800000000000000
+      internalID: -811927513786779583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_11
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1142
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424e2143e05031280800000000000000
+      internalID: -9073903265660083164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_12
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1148
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e55403242086cb90800000000000000
+      internalID: -7221944059747346976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_13
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 1128
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2572bcbecd5c6c590800000000000000
+      internalID: -7654212964030142638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_14
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 1133
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719e67054d8fdaf80800000000000000
+      internalID: -8093539364548187881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_15
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 1100
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a5bb5bba7862950800000000000000
+      internalID: 6423971090048703122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_16
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 1097
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f4dfd15b5570ce0800000000000000
+      internalID: -1439087319541002368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_17
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1099
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd7f4e073bd08e80800000000000000
+      internalID: -8178295893795045921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_18
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 1083
+        width: 135
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8500a0feb460ec40800000000000000
+      internalID: 5539538312909292941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_19
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 1102
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51d4894abe498590800000000000000
+      internalID: -7671513928244604579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 691
+        width: 5
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a18d7d8ce5ffe60800000000000000
+      internalID: 7998215679941024304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_21
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 552
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db0b0c7d627679650800000000000000
+      internalID: 6239569225271259325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_22
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 345
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209fd4bcfdcb3be20800000000000000
+      internalID: 3365241015950506242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_23
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 144
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0de9621f906dd80800000000000000
+      internalID: -8226376738005921581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_24
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 97
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12eaa33ec847f5ae0800000000000000
+      internalID: -1558398797590385119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_25
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 42
+        width: 35
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b17ee0c082928310800000000000000
+      internalID: 1405847115383337401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_26
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 73
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c436f2b4233303f0800000000000000
+      internalID: -935848064848612156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_27
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 61
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c88e2db3ee374680800000000000000
+      internalID: -8770972601428309818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_28
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 21
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22eebd6939ddda8e0800000000000000
+      internalID: -1680443459978400222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_29
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 55
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e2aa823bbaa2120800000000000000
+      internalID: 2389911338243206662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_30
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 49
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2aba13d189dbae20800000000000000
+      internalID: 3363020698377959982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_31
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 55
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc5ee0532dfbcf80800000000000000
+      internalID: -8085090377890112331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_32
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 39
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91cd9c1378fc82620800000000000000
+      internalID: 2749675752072535065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_33
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 31
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f7486230e8c3e5b0800000000000000
+      internalID: -5340203867887351823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CS2_logo_34
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 23
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0154617ba9553a970800000000000000
+      internalID: 8764943422778131728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CS2_logo_0: -3374687306553715140
+      CS2_logo_1: 8300249330718312100
+      CS2_logo_10: -811927513786779583
+      CS2_logo_11: -9073903265660083164
+      CS2_logo_12: -7221944059747346976
+      CS2_logo_13: -7654212964030142638
+      CS2_logo_14: -8093539364548187881
+      CS2_logo_15: 6423971090048703122
+      CS2_logo_16: -1439087319541002368
+      CS2_logo_17: -8178295893795045921
+      CS2_logo_18: 5539538312909292941
+      CS2_logo_19: -7671513928244604579
+      CS2_logo_2: -4608917265522572540
+      CS2_logo_20: 7998215679941024304
+      CS2_logo_21: 6239569225271259325
+      CS2_logo_22: 3365241015950506242
+      CS2_logo_23: -8226376738005921581
+      CS2_logo_24: -1558398797590385119
+      CS2_logo_25: 1405847115383337401
+      CS2_logo_26: -935848064848612156
+      CS2_logo_27: -8770972601428309818
+      CS2_logo_28: -1680443459978400222
+      CS2_logo_29: 2389911338243206662
+      CS2_logo_3: 2712480708561617840
+      CS2_logo_30: 3363020698377959982
+      CS2_logo_31: -8085090377890112331
+      CS2_logo_32: 2749675752072535065
+      CS2_logo_33: -5340203867887351823
+      CS2_logo_34: 8764943422778131728
+      CS2_logo_4: 1082133034202108244
+      CS2_logo_5: 1654600901626933128
+      CS2_logo_6: 8019876013184662431
+      CS2_logo_7: 4385230675658862100
+      CS2_logo_8: 8928429278764367159
+      CS2_logo_9: -2591706523437922693
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,936 @@
+fileFormatVersion: 2
+guid: 948c0542d155111449ad684805c70bc5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9008765319344818466
+    second: Estrela Amarela Contornada_0
+  - first:
+      213: 3057815591878423931
+    second: Estrela Amarela Contornada_1
+  - first:
+      213: -3186915475149921519
+    second: Estrela Amarela Contornada_2
+  - first:
+      213: 4227006360418290649
+    second: Estrela Amarela Contornada_3
+  - first:
+      213: 6326902086304097386
+    second: Estrela Amarela Contornada_4
+  - first:
+      213: 2231853706324329824
+    second: Estrela Amarela Contornada_5
+  - first:
+      213: 8296665236984933006
+    second: Estrela Amarela Contornada_6
+  - first:
+      213: 1427839593917841584
+    second: Estrela Amarela Contornada_7
+  - first:
+      213: -401346128694526979
+    second: Estrela Amarela Contornada_8
+  - first:
+      213: 1530725187166901842
+    second: Estrela Amarela Contornada_9
+  - first:
+      213: 4024003400238399123
+    second: Estrela Amarela Contornada_10
+  - first:
+      213: -1430817461156935379
+    second: Estrela Amarela Contornada_11
+  - first:
+      213: -454060284666177773
+    second: Estrela Amarela Contornada_12
+  - first:
+      213: -3755504342297261851
+    second: Estrela Amarela Contornada_13
+  - first:
+      213: -2942901735638027639
+    second: Estrela Amarela Contornada_14
+  - first:
+      213: 6785003826526544768
+    second: Estrela Amarela Contornada_15
+  - first:
+      213: 8918609719332489765
+    second: Estrela Amarela Contornada_16
+  - first:
+      213: -5970492644917983125
+    second: Estrela Amarela Contornada_17
+  - first:
+      213: -3054966984488668381
+    second: Estrela Amarela Contornada_18
+  - first:
+      213: -2255991102955228929
+    second: Estrela Amarela Contornada_19
+  - first:
+      213: 7792185851558715356
+    second: Estrela Amarela Contornada_20
+  - first:
+      213: -2137942266657061631
+    second: Estrela Amarela Contornada_21
+  - first:
+      213: 2488957640897978442
+    second: Estrela Amarela Contornada_22
+  - first:
+      213: -2413303451895121084
+    second: Estrela Amarela Contornada_23
+  - first:
+      213: -7095318122801272742
+    second: Estrela Amarela Contornada_24
+  - first:
+      213: 2776561379268137827
+    second: Estrela Amarela Contornada_25
+  - first:
+      213: 5631808085541335938
+    second: Estrela Amarela Contornada_26
+  - first:
+      213: -7346950139853168714
+    second: Estrela Amarela Contornada_27
+  - first:
+      213: 8422950660850911023
+    second: Estrela Amarela Contornada_28
+  - first:
+      213: 6001747710333219692
+    second: Estrela Amarela Contornada_29
+  - first:
+      213: -8932953597242834011
+    second: Estrela Amarela Contornada_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1242
+        height: 1209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6f79b2caf6af280800000000000000
+      internalID: -9008765319344818466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_1
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1152
+        width: 22
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75709e641b8f6a20800000000000000
+      internalID: 3057815591878423931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_2
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 879
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1136e76a24dc5c3d0800000000000000
+      internalID: -3186915475149921519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_3
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 824
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9db8c00a3e759aa30800000000000000
+      internalID: 4227006360418290649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_4
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 824
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6465d61debadc750800000000000000
+      internalID: 6326902086304097386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_5
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 709
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 065c91cfe1329fe10800000000000000
+      internalID: 2231853706324329824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_6
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 711
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8aa1de431da32370800000000000000
+      internalID: 8296665236984933006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_7
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 718
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b006bfab84b0d310800000000000000
+      internalID: 1427839593917841584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_8
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 632
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb3f2782d12e6af0800000000000000
+      internalID: -401346128694526979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_9
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 637
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25693d5927a3e3510800000000000000
+      internalID: 1530725187166901842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_10
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 638
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e7c2eb5c128d730800000000000000
+      internalID: 4024003400238399123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_11
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 614
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2980519917b42ce0800000000000000
+      internalID: -1430817461156935379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_12
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 581
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3171cd9a39ad2b9f0800000000000000
+      internalID: -454060284666177773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_13
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 583
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e84fecb2b4c1ebc0800000000000000
+      internalID: -3755504342297261851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_14
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 114
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9823a6ea676b827d0800000000000000
+      internalID: -2942901735638027639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_15
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 108
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 083e7cf180d292e50800000000000000
+      internalID: 6785003826526544768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_16
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 110
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ac823794445cb70800000000000000
+      internalID: 8918609719332489765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_17
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 62
+        width: 62
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b68c49d829c842da0800000000000000
+      internalID: -5970492644917983125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_18
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 112
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323b109a6b39a95d0800000000000000
+      internalID: -3054966984488668381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_19
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 122
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff079eb6b0c11b0e0800000000000000
+      internalID: -2255991102955228929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_20
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 104
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf5bf94fb7632c60800000000000000
+      internalID: 7792185851558715356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_21
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 102
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105cc95f5d08452e0800000000000000
+      internalID: -2137942266657061631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_22
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 98
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40e7be89cd8a8220800000000000000
+      internalID: 2488957640897978442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_23
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 106
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b3196fb49328ed0800000000000000
+      internalID: -2413303451895121084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_24
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 96
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a58e90a82cd588d90800000000000000
+      internalID: -7095318122801272742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_25
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 97
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36398541dd3588620800000000000000
+      internalID: 2776561379268137827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_26
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 86
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2833ddd7d93382e40800000000000000
+      internalID: 5631808085541335938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_27
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 74
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf9b8b06c36a0a90800000000000000
+      internalID: -7346950139853168714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_28
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 82
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2709a4dff454e470800000000000000
+      internalID: 8422950660850911023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_29
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 70
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c63fce17ebd7a4350800000000000000
+      internalID: 6001747710333219692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Estrela Amarela Contornada_30
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 18
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a30b493806c70480800000000000000
+      internalID: -8932953597242834011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Estrela Amarela Contornada_0: -9008765319344818466
+      Estrela Amarela Contornada_1: 3057815591878423931
+      Estrela Amarela Contornada_10: 4024003400238399123
+      Estrela Amarela Contornada_11: -1430817461156935379
+      Estrela Amarela Contornada_12: -454060284666177773
+      Estrela Amarela Contornada_13: -3755504342297261851
+      Estrela Amarela Contornada_14: -2942901735638027639
+      Estrela Amarela Contornada_15: 6785003826526544768
+      Estrela Amarela Contornada_16: 8918609719332489765
+      Estrela Amarela Contornada_17: -5970492644917983125
+      Estrela Amarela Contornada_18: -3054966984488668381
+      Estrela Amarela Contornada_19: -2255991102955228929
+      Estrela Amarela Contornada_2: -3186915475149921519
+      Estrela Amarela Contornada_20: 7792185851558715356
+      Estrela Amarela Contornada_21: -2137942266657061631
+      Estrela Amarela Contornada_22: 2488957640897978442
+      Estrela Amarela Contornada_23: -2413303451895121084
+      Estrela Amarela Contornada_24: -7095318122801272742
+      Estrela Amarela Contornada_25: 2776561379268137827
+      Estrela Amarela Contornada_26: 5631808085541335938
+      Estrela Amarela Contornada_27: -7346950139853168714
+      Estrela Amarela Contornada_28: 8422950660850911023
+      Estrela Amarela Contornada_29: 6001747710333219692
+      Estrela Amarela Contornada_3: 4227006360418290649
+      Estrela Amarela Contornada_30: -8932953597242834011
+      Estrela Amarela Contornada_4: 6326902086304097386
+      Estrela Amarela Contornada_5: 2231853706324329824
+      Estrela Amarela Contornada_6: 8296665236984933006
+      Estrela Amarela Contornada_7: 1427839593917841584
+      Estrela Amarela Contornada_8: -401346128694526979
+      Estrela Amarela Contornada_9: 1530725187166901842
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

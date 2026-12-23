@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 49f619f02a0da0041bd3341dec452e27, type: 3}
+  m_Name: Cd0
+  m_EditorClassIdentifier: Assembly-CSharp::InspectableItemData
+  itemId: cd0
+  itemName: Ivete
+  frontImage: {fileID: 8548470209880457009, guid: a70ad6c7d64189b40a92d014fd1ab62e, type: 3}
+  frontText: "\"Ivete - Multishow Ao Vivo No Maracan\xE3\" - Ivete Sangalo"
+  backImage: {fileID: 0}
+  backText: 

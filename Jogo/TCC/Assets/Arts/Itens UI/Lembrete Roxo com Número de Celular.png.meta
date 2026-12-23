@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: b5002fc0e99a65d4f85ba7575c8da327
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8407390985469225295
+    second: "Lembrete Roxo com N\xFAmero de Celular_0"
+  - first:
+      213: 5009588192117784697
+    second: "Lembrete Roxo com N\xFAmero de Celular_1"
+  - first:
+      213: -6994223441161442716
+    second: "Lembrete Roxo com N\xFAmero de Celular_2"
+  - first:
+      213: 8683052233777933263
+    second: "Lembrete Roxo com N\xFAmero de Celular_3"
+  - first:
+      213: 1345048838824933480
+    second: "Lembrete Roxo com N\xFAmero de Celular_4"
+  - first:
+      213: -8749593483017647864
+    second: "Lembrete Roxo com N\xFAmero de Celular_5"
+  - first:
+      213: -5352231400754631059
+    second: "Lembrete Roxo com N\xFAmero de Celular_6"
+  - first:
+      213: -4673111995324068324
+    second: "Lembrete Roxo com N\xFAmero de Celular_7"
+  - first:
+      213: -4496332683831349442
+    second: "Lembrete Roxo com N\xFAmero de Celular_8"
+  - first:
+      213: -6789384678932637884
+    second: "Lembrete Roxo com N\xFAmero de Celular_9"
+  - first:
+      213: 2184693610861925320
+    second: "Lembrete Roxo com N\xFAmero de Celular_10"
+  - first:
+      213: 8948367481970681563
+    second: "Lembrete Roxo com N\xFAmero de Celular_11"
+  - first:
+      213: -5721913711070377703
+    second: "Lembrete Roxo com N\xFAmero de Celular_12"
+  - first:
+      213: 1583191965469628281
+    second: "Lembrete Roxo com N\xFAmero de Celular_13"
+  - first:
+      213: 6943448744571979104
+    second: "Lembrete Roxo com N\xFAmero de Celular_14"
+  - first:
+      213: 1499783838636927440
+    second: "Lembrete Roxo com N\xFAmero de Celular_15"
+  - first:
+      213: -2559042377834934750
+    second: "Lembrete Roxo com N\xFAmero de Celular_16"
+  - first:
+      213: -5703148292420665195
+    second: "Lembrete Roxo com N\xFAmero de Celular_17"
+  - first:
+      213: -2968808240789240274
+    second: "Lembrete Roxo com N\xFAmero de Celular_18"
+  - first:
+      213: 4702418533074807754
+    second: "Lembrete Roxo com N\xFAmero de Celular_19"
+  - first:
+      213: -2231545046024720295
+    second: "Lembrete Roxo com N\xFAmero de Celular_20"
+  - first:
+      213: -6848716021664732389
+    second: "Lembrete Roxo com N\xFAmero de Celular_21"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Lembrete Roxo com N\xFAmero de Celular_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1312
+        height: 1199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49e6b89e8d0da470800000000000000
+      internalID: 8407390985469225295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lembrete Roxo com N\xFAmero de Celular_1"
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 1186
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9700c263be1a58540800000000000000
+      internalID: 5009588192117784697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lembrete Roxo com N\xFAmero de Celular_2"
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1187
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46aacd556d68fee90800000000000000
+      internalID: -6994223441161442716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lembrete Roxo com N\xFAmero de Celular_3"
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 1185
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcbee787006608870800000000000000
+      internalID: 8683052233777933263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lembrete Roxo com N\xFAmero de Celular_4"
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1103
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86836b3eac29aa210800000000000000
+      internalID: 1345048838824933480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lembrete Roxo com N\xFAmero de Celular_5"
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 1054
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80909a3a513339680800000000000000
+      internalID: -8749593483017647864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lembrete Roxo com N\xFAmero de Celular_6"
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 1022
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e245af5ed09b5b0800000000000000
+      internalID: -5352231400754631059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lembrete Roxo com N\xFAmero de Celular_7"
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 995
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e87134665c52fb0800000000000000
+      internalID: -4673111995324068324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lembrete Roxo com N\xFAmero de Celular_8"
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 965
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fe0442f31d991c0800000000000000
+      internalID: -4496332683831349442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lembrete Roxo com N\xFAmero de Celular_9"
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 939
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4479db03b9247c1a0800000000000000
+      internalID: -6789384678932637884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lembrete Roxo com N\xFAmero de Celular_10"
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 843
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c39d7a9347915e10800000000000000
+      internalID: 2184693610861925320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lembrete Roxo com N\xFAmero de Celular_11"
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 858
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6e48a70dcfe2c70800000000000000
+      internalID: 8948367481970681563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lembrete Roxo com N\xFAmero de Celular_12"
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 795
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9198638bbcda790b0800000000000000
+      internalID: -5721913711070377703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lembrete Roxo com N\xFAmero de Celular_13"
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 661
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 977d11954b0a8f510800000000000000
+      internalID: 1583191965469628281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lembrete Roxo com N\xFAmero de Celular_14"
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 684
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 065485068d51c5060800000000000000
+      internalID: 6943448744571979104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lembrete Roxo com N\xFAmero de Celular_15"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 657
+        width: 5
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d963dd747d40d410800000000000000
+      internalID: 1499783838636927440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lembrete Roxo com N\xFAmero de Celular_16"
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 645
+        width: 11
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e4af704847c7cd0800000000000000
+      internalID: -2559042377834934750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lembrete Roxo com N\xFAmero de Celular_17"
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 550
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59004e838d85ad0b0800000000000000
+      internalID: -5703148292420665195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lembrete Roxo com N\xFAmero de Celular_18"
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 550
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26418962acacc6d0800000000000000
+      internalID: -2968808240789240274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lembrete Roxo com N\xFAmero de Celular_19"
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 231
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb2329cdb8524140800000000000000
+      internalID: 4702418533074807754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lembrete Roxo com N\xFAmero de Celular_20"
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 11
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 950f9679a95f701e0800000000000000
+      internalID: -2231545046024720295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lembrete Roxo com N\xFAmero de Celular_21"
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 7
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ba529701974f0a0800000000000000
+      internalID: -6848716021664732389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Lembrete Roxo com N\xFAmero de Celular_0": 8407390985469225295
+      "Lembrete Roxo com N\xFAmero de Celular_1": 5009588192117784697
+      "Lembrete Roxo com N\xFAmero de Celular_10": 2184693610861925320
+      "Lembrete Roxo com N\xFAmero de Celular_11": 8948367481970681563
+      "Lembrete Roxo com N\xFAmero de Celular_12": -5721913711070377703
+      "Lembrete Roxo com N\xFAmero de Celular_13": 1583191965469628281
+      "Lembrete Roxo com N\xFAmero de Celular_14": 6943448744571979104
+      "Lembrete Roxo com N\xFAmero de Celular_15": 1499783838636927440
+      "Lembrete Roxo com N\xFAmero de Celular_16": -2559042377834934750
+      "Lembrete Roxo com N\xFAmero de Celular_17": -5703148292420665195
+      "Lembrete Roxo com N\xFAmero de Celular_18": -2968808240789240274
+      "Lembrete Roxo com N\xFAmero de Celular_19": 4702418533074807754
+      "Lembrete Roxo com N\xFAmero de Celular_2": -6994223441161442716
+      "Lembrete Roxo com N\xFAmero de Celular_20": -2231545046024720295
+      "Lembrete Roxo com N\xFAmero de Celular_21": -6848716021664732389
+      "Lembrete Roxo com N\xFAmero de Celular_3": 8683052233777933263
+      "Lembrete Roxo com N\xFAmero de Celular_4": 1345048838824933480
+      "Lembrete Roxo com N\xFAmero de Celular_5": -8749593483017647864
+      "Lembrete Roxo com N\xFAmero de Celular_6": -5352231400754631059
+      "Lembrete Roxo com N\xFAmero de Celular_7": -4673111995324068324
+      "Lembrete Roxo com N\xFAmero de Celular_8": -4496332683831349442
+      "Lembrete Roxo com N\xFAmero de Celular_9": -6789384678932637884
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,494 @@
+fileFormatVersion: 2
+guid: 054260deff33e674fa27a76f813faee4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6945195993279698500
+    second: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_0"
+  - first:
+      213: 666640796315084469
+    second: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_1"
+  - first:
+      213: -3784657878144150110
+    second: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_2"
+  - first:
+      213: 7951801154325683091
+    second: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_3"
+  - first:
+      213: 2950134206182708331
+    second: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_4"
+  - first:
+      213: -1816193004598971811
+    second: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_5"
+  - first:
+      213: 1870531087528892284
+    second: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_6"
+  - first:
+      213: 2850619085661245563
+    second: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_7"
+  - first:
+      213: -532705213065215722
+    second: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_8"
+  - first:
+      213: 7727110549056818861
+    second: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_9"
+  - first:
+      213: 3782218155386682934
+    second: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_10"
+  - first:
+      213: 141034477859002956
+    second: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_11"
+  - first:
+      213: 3147800641987060331
+    second: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_12"
+  - first:
+      213: 5804079345798426827
+    second: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_13"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 18
+        width: 2172
+        height: 674
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb9e8159a05bd9f90800000000000000
+      internalID: -6945195993279698500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_1"
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 146
+        width: 37
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6e421b542604900800000000000000
+      internalID: 666640796315084469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_2"
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 146
+        width: 96
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a595d836b13a7bc0800000000000000
+      internalID: -3784657878144150110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_3"
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 146
+        width: 36
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b9f18f4097a5e60800000000000000
+      internalID: 7951801154325683091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_4"
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 146
+        width: 32
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64df371e6bf0f820800000000000000
+      internalID: 2950134206182708331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_5"
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 146
+        width: 61
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52345db5169bc6e0800000000000000
+      internalID: -1816193004598971811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_6"
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 146
+        width: 101
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c771c751d1675f910800000000000000
+      internalID: 1870531087528892284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_7"
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 146
+        width: 36
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7099c684fe6f8720800000000000000
+      internalID: 2850619085661245563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_8"
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 146
+        width: 86
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611cf3d5e637b98f0800000000000000
+      internalID: -532705213065215722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_9"
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 146
+        width: 193
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae84b8ba163c3b60800000000000000
+      internalID: 7727110549056818861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_10"
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 146
+        width: 85
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e3bde8f532d7430800000000000000
+      internalID: 3782218155386682934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_11"
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 144
+        width: 146
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a5ed14c1e05f100800000000000000
+      internalID: 141034477859002956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_12"
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 146
+        width: 168
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b62a261910c3fab20800000000000000
+      internalID: 3147800641987060331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Banner retr\xF4 de cowboy e p\xF4ster vermelho_13"
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 79
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc03f76e96b3c8050800000000000000
+      internalID: 5804079345798426827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Banner retr\xF4 de cowboy e p\xF4ster vermelho_0": -6945195993279698500
+      "Banner retr\xF4 de cowboy e p\xF4ster vermelho_1": 666640796315084469
+      "Banner retr\xF4 de cowboy e p\xF4ster vermelho_10": 3782218155386682934
+      "Banner retr\xF4 de cowboy e p\xF4ster vermelho_11": 141034477859002956
+      "Banner retr\xF4 de cowboy e p\xF4ster vermelho_12": 3147800641987060331
+      "Banner retr\xF4 de cowboy e p\xF4ster vermelho_13": 5804079345798426827
+      "Banner retr\xF4 de cowboy e p\xF4ster vermelho_2": -3784657878144150110
+      "Banner retr\xF4 de cowboy e p\xF4ster vermelho_3": 7951801154325683091
+      "Banner retr\xF4 de cowboy e p\xF4ster vermelho_4": 2950134206182708331
+      "Banner retr\xF4 de cowboy e p\xF4ster vermelho_5": -1816193004598971811
+      "Banner retr\xF4 de cowboy e p\xF4ster vermelho_6": 1870531087528892284
+      "Banner retr\xF4 de cowboy e p\xF4ster vermelho_7": 2850619085661245563
+      "Banner retr\xF4 de cowboy e p\xF4ster vermelho_8": -532705213065215722
+      "Banner retr\xF4 de cowboy e p\xF4ster vermelho_9": 7727110549056818861
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

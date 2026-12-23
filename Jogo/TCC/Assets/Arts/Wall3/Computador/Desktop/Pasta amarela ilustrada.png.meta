@@ -1,0 +1,2080 @@
+fileFormatVersion: 2
+guid: e76be834f33153944b03be6c3bb61042
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -592203529022464767
+    second: Pasta amarela ilustrada_0
+  - first:
+      213: -8746261530053878031
+    second: Pasta amarela ilustrada_1
+  - first:
+      213: -2511807667396203094
+    second: Pasta amarela ilustrada_2
+  - first:
+      213: 6956046392373528486
+    second: Pasta amarela ilustrada_3
+  - first:
+      213: -3800584480704492920
+    second: Pasta amarela ilustrada_4
+  - first:
+      213: -213476937555480110
+    second: Pasta amarela ilustrada_5
+  - first:
+      213: 8014483468747214155
+    second: Pasta amarela ilustrada_6
+  - first:
+      213: 1501818090015665784
+    second: Pasta amarela ilustrada_7
+  - first:
+      213: -6768363438592272146
+    second: Pasta amarela ilustrada_8
+  - first:
+      213: 7943277145453026806
+    second: Pasta amarela ilustrada_9
+  - first:
+      213: -7212707110845623986
+    second: Pasta amarela ilustrada_10
+  - first:
+      213: -7162537661971591553
+    second: Pasta amarela ilustrada_11
+  - first:
+      213: -4279924224209981299
+    second: Pasta amarela ilustrada_12
+  - first:
+      213: 2012585692127286092
+    second: Pasta amarela ilustrada_13
+  - first:
+      213: -7624866296063212664
+    second: Pasta amarela ilustrada_14
+  - first:
+      213: 1855459818488542913
+    second: Pasta amarela ilustrada_15
+  - first:
+      213: 8298560161555371564
+    second: Pasta amarela ilustrada_16
+  - first:
+      213: -7630715461899581107
+    second: Pasta amarela ilustrada_17
+  - first:
+      213: -3516698162768561117
+    second: Pasta amarela ilustrada_18
+  - first:
+      213: 1315954118175638532
+    second: Pasta amarela ilustrada_19
+  - first:
+      213: 1356940663837453981
+    second: Pasta amarela ilustrada_20
+  - first:
+      213: -4280567426565554101
+    second: Pasta amarela ilustrada_21
+  - first:
+      213: 769422843481718556
+    second: Pasta amarela ilustrada_22
+  - first:
+      213: 1401977580657023176
+    second: Pasta amarela ilustrada_23
+  - first:
+      213: -843596699588358648
+    second: Pasta amarela ilustrada_24
+  - first:
+      213: -6784068227162585731
+    second: Pasta amarela ilustrada_25
+  - first:
+      213: -8398690157413396060
+    second: Pasta amarela ilustrada_26
+  - first:
+      213: 8188616474686290701
+    second: Pasta amarela ilustrada_27
+  - first:
+      213: 4090084090835702186
+    second: Pasta amarela ilustrada_28
+  - first:
+      213: -6800616259746996492
+    second: Pasta amarela ilustrada_29
+  - first:
+      213: -3977185785063454092
+    second: Pasta amarela ilustrada_30
+  - first:
+      213: -8586964933466015366
+    second: Pasta amarela ilustrada_31
+  - first:
+      213: 5773147209761699362
+    second: Pasta amarela ilustrada_32
+  - first:
+      213: 932034698077948949
+    second: Pasta amarela ilustrada_33
+  - first:
+      213: 6265296973920136723
+    second: Pasta amarela ilustrada_34
+  - first:
+      213: 2339758706156160846
+    second: Pasta amarela ilustrada_35
+  - first:
+      213: 1710451490770469368
+    second: Pasta amarela ilustrada_36
+  - first:
+      213: -5660642702344337271
+    second: Pasta amarela ilustrada_37
+  - first:
+      213: 521321500201409391
+    second: Pasta amarela ilustrada_38
+  - first:
+      213: -5977393947357493232
+    second: Pasta amarela ilustrada_39
+  - first:
+      213: -3724173075100741521
+    second: Pasta amarela ilustrada_40
+  - first:
+      213: -5792302814804103251
+    second: Pasta amarela ilustrada_41
+  - first:
+      213: 5538068130916927321
+    second: Pasta amarela ilustrada_42
+  - first:
+      213: 4633290176701710394
+    second: Pasta amarela ilustrada_43
+  - first:
+      213: 2893422346970786258
+    second: Pasta amarela ilustrada_44
+  - first:
+      213: -2668270360115470130
+    second: Pasta amarela ilustrada_45
+  - first:
+      213: 6370404721293714043
+    second: Pasta amarela ilustrada_46
+  - first:
+      213: 1739831290223088774
+    second: Pasta amarela ilustrada_47
+  - first:
+      213: -2960580666574153845
+    second: Pasta amarela ilustrada_48
+  - first:
+      213: -95448169688912994
+    second: Pasta amarela ilustrada_49
+  - first:
+      213: 6142152178093041147
+    second: Pasta amarela ilustrada_50
+  - first:
+      213: 7056601089627133532
+    second: Pasta amarela ilustrada_51
+  - first:
+      213: -4932982884151889979
+    second: Pasta amarela ilustrada_52
+  - first:
+      213: -8105464133811792194
+    second: Pasta amarela ilustrada_53
+  - first:
+      213: 6123910119282595941
+    second: Pasta amarela ilustrada_54
+  - first:
+      213: 7256838858796937678
+    second: Pasta amarela ilustrada_55
+  - first:
+      213: -7957188953410984252
+    second: Pasta amarela ilustrada_56
+  - first:
+      213: -7289311713715161203
+    second: Pasta amarela ilustrada_57
+  - first:
+      213: -6696167312731811195
+    second: Pasta amarela ilustrada_58
+  - first:
+      213: 4836492307618673577
+    second: Pasta amarela ilustrada_59
+  - first:
+      213: 3098059163876381236
+    second: Pasta amarela ilustrada_60
+  - first:
+      213: 95448175803166186
+    second: Pasta amarela ilustrada_61
+  - first:
+      213: -4707915921008310429
+    second: Pasta amarela ilustrada_62
+  - first:
+      213: -1443746146021205471
+    second: Pasta amarela ilustrada_63
+  - first:
+      213: 4709208876496362659
+    second: Pasta amarela ilustrada_64
+  - first:
+      213: -3274574297911316106
+    second: Pasta amarela ilustrada_65
+  - first:
+      213: -7481306340133195956
+    second: Pasta amarela ilustrada_66
+  - first:
+      213: 8356910528492235450
+    second: Pasta amarela ilustrada_67
+  - first:
+      213: -6519498812037107703
+    second: Pasta amarela ilustrada_68
+  - first:
+      213: -7207942829510081769
+    second: Pasta amarela ilustrada_69
+  - first:
+      213: -8309084817897610131
+    second: Pasta amarela ilustrada_70
+  - first:
+      213: 7099717917140261217
+    second: Pasta amarela ilustrada_71
+  - first:
+      213: 1775976801336926033
+    second: Pasta amarela ilustrada_72
+  - first:
+      213: 9163363494121142249
+    second: Pasta amarela ilustrada_73
+  - first:
+      213: -7818341428056571015
+    second: Pasta amarela ilustrada_74
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1536
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d12e9270218c7f0800000000000000
+      internalID: -592203529022464767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 913
+        width: 55
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe59746a790f9680800000000000000
+      internalID: -8746261530053878031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 745
+        width: 29
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad2fb01c34442dd0800000000000000
+      internalID: -2511807667396203094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_3
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 871
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7cf82d657d88060800000000000000
+      internalID: 6956046392373528486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_4
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 881
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a0fb81d8c914bc0800000000000000
+      internalID: -3800584480704492920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_5
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 855
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d174493bd3990df0800000000000000
+      internalID: -213476937555480110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_6
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 820
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d0be4904a293f60800000000000000
+      internalID: 8014483468747214155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_7
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 797
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ea3ac889787d410800000000000000
+      internalID: 1501818090015665784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_8
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 765
+        width: 27
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee857fb1051f112a0800000000000000
+      internalID: -6768363438592272146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_9
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 802
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fdd43f7a703c3e60800000000000000
+      internalID: 7943277145453026806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_10
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 755
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e41dc15e81157eb90800000000000000
+      internalID: -7212707110845623986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_11
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 759
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e83d7f1fd899c90800000000000000
+      internalID: -7162537661971591553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_12
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 760
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80ff561897aa94c0800000000000000
+      internalID: -4279924224209981299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_13
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 762
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43d74b16042eeb10800000000000000
+      internalID: 2012585692127286092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 671
+        width: 5
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 883cd4380880f2690800000000000000
+      internalID: -7624866296063212664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_15
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 743
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c63500dfdaefb910800000000000000
+      internalID: 1855459818488542913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_16
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 719
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2657b0df786a2370800000000000000
+      internalID: 8298560161555371564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_17
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 677
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d49056777b04a1690800000000000000
+      internalID: -7630715461899581107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_18
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 661
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c39e937ad223fc0800000000000000
+      internalID: -3516698162768561117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_19
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 660
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 404429a5c45334210800000000000000
+      internalID: 1315954118175638532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_20
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 641
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e60592852d4d210800000000000000
+      internalID: 1356940663837453981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_21
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 639
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b40c37eda9e5894c0800000000000000
+      internalID: -4280567426565554101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 559
+        width: 35
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f7cc3eff98daa00800000000000000
+      internalID: 769422843481718556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_23
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 582
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c89f1e7e23d47310800000000000000
+      internalID: 1401977580657023176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_24
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 559
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e08537541fa44f0800000000000000
+      internalID: -843596699588358648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_25
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 561
+        width: 57
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75c5f314e52ad1a0800000000000000
+      internalID: -6784068227162585731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_26
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 566
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a11ecccccbd17b80800000000000000
+      internalID: -8398690157413396060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 503
+        width: 5
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b769f6c4fc3a170800000000000000
+      internalID: 8188616474686290701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_28
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 516
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa11db77fc5e2c830800000000000000
+      internalID: 4090084090835702186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_29
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 525
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fed8000b8b5f91a0800000000000000
+      internalID: -6800616259746996492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_30
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 519
+        width: 42
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a4f8bb9923ec8c0800000000000000
+      internalID: -3977185785063454092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_31
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 525
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79b50283e8f4d880800000000000000
+      internalID: -8586964933466015366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_32
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 501
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22632e1ccc65e1050800000000000000
+      internalID: 5773147209761699362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_33
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 495
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c4649ae904fec00800000000000000
+      internalID: 932034698077948949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_34
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 504
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ee6de176ec2f650800000000000000
+      internalID: 6265296973920136723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_35
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 485
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47c09c852e787020800000000000000
+      internalID: 2339758706156160846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_36
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 463
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f149e8819ebcb710800000000000000
+      internalID: 1710451490770469368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_37
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 471
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988cb5e147b5171b0800000000000000
+      internalID: -5660642702344337271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_38
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 471
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b5741742b1c3700800000000000000
+      internalID: 521321500201409391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 369
+        width: 27
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018cf2ddfd70c0da0800000000000000
+      internalID: -5977393947357493232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_40
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 445
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60db88d154115cc0800000000000000
+      internalID: -3724173075100741521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_41
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 447
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf2b14674b9d9fa0800000000000000
+      internalID: -5792302814804103251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_42
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 421
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95707358f9b2bdc40800000000000000
+      internalID: 5538068130916927321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_43
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 445
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30cc931ed0cc4040800000000000000
+      internalID: 4633290176701710394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_44
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 425
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9ee586b40872820800000000000000
+      internalID: 2893422346970786258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_45
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 425
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec02d9c9e3668fad0800000000000000
+      internalID: -2668270360115470130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_46
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 429
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72ee289759386850800000000000000
+      internalID: 6370404721293714043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_47
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 430
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6845bd6275f152810800000000000000
+      internalID: 1739831290223088774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_48
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 373
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8755ffc197e9e6d0800000000000000
+      internalID: -2960580666574153845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_49
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 371
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b2b373566ecaef0800000000000000
+      internalID: -95448169688912994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_50
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 351
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5a0ab0dde4d3550800000000000000
+      internalID: 6142152178093041147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_51
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 305
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c561cd4bd451ee160800000000000000
+      internalID: 7056601089627133532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_52
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 279
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf6b03f3368a8bb0800000000000000
+      internalID: -4932982884151889979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_53
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 276
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb69a7c905b938f80800000000000000
+      internalID: -8105464133811792194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_54
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 271
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5685240cecf7cf450800000000000000
+      internalID: 6123910119282595941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_55
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 267
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec1b7d26e7875b460800000000000000
+      internalID: 7256838858796937678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 238
+        width: 5
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c6a64d4ec2629190800000000000000
+      internalID: -7957188953410984252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_57
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 241
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87f9e6ed9927da90800000000000000
+      internalID: -7289311713715161203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_58
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 245
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582d9009e4f6213a0800000000000000
+      internalID: -6696167312731811195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_59
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 231
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a33582012cae1340800000000000000
+      internalID: 4836492307618673577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_60
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 221
+        width: 27
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 432def335648efa20800000000000000
+      internalID: 3098059163876381236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_61
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 224
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aede4353c99135100800000000000000
+      internalID: 95448175803166186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_62
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 247
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 367c4e7d96f1aaeb0800000000000000
+      internalID: -4707915921008310429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_63
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 225
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a119c8788c6fbe0800000000000000
+      internalID: -1443746146021205471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_64
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 225
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac9ea0d5887a5140800000000000000
+      internalID: 4709208876496362659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_65
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 197
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6713f5686006e82d0800000000000000
+      internalID: -3274574297911316106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_66
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 163
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4fab74758f0d2890800000000000000
+      internalID: -7481306340133195956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_67
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 154
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba608e49d5b9f370800000000000000
+      internalID: 8356910528492235450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_68
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 119
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90072fa4f561685a0800000000000000
+      internalID: -6519498812037107703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_69
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 111
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7134ab59f2e38fb90800000000000000
+      internalID: -7207942829510081769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_70
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 52
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d642f9ca16330bc80800000000000000
+      internalID: -8309084817897610131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_71
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 55
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1691f9864d3478260800000000000000
+      internalID: 7099717917140261217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_72
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 39
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f9505cd7985a810800000000000000
+      internalID: 1775976801336926033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_73
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 39
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e77fde5c8eca2f70800000000000000
+      internalID: 9163363494121142249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pasta amarela ilustrada_74
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 7
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973c7fff4ebaf7390800000000000000
+      internalID: -7818341428056571015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pasta amarela ilustrada_0: -592203529022464767
+      Pasta amarela ilustrada_1: -8746261530053878031
+      Pasta amarela ilustrada_10: -7212707110845623986
+      Pasta amarela ilustrada_11: -7162537661971591553
+      Pasta amarela ilustrada_12: -4279924224209981299
+      Pasta amarela ilustrada_13: 2012585692127286092
+      Pasta amarela ilustrada_14: -7624866296063212664
+      Pasta amarela ilustrada_15: 1855459818488542913
+      Pasta amarela ilustrada_16: 8298560161555371564
+      Pasta amarela ilustrada_17: -7630715461899581107
+      Pasta amarela ilustrada_18: -3516698162768561117
+      Pasta amarela ilustrada_19: 1315954118175638532
+      Pasta amarela ilustrada_2: -2511807667396203094
+      Pasta amarela ilustrada_20: 1356940663837453981
+      Pasta amarela ilustrada_21: -4280567426565554101
+      Pasta amarela ilustrada_22: 769422843481718556
+      Pasta amarela ilustrada_23: 1401977580657023176
+      Pasta amarela ilustrada_24: -843596699588358648
+      Pasta amarela ilustrada_25: -6784068227162585731
+      Pasta amarela ilustrada_26: -8398690157413396060
+      Pasta amarela ilustrada_27: 8188616474686290701
+      Pasta amarela ilustrada_28: 4090084090835702186
+      Pasta amarela ilustrada_29: -6800616259746996492
+      Pasta amarela ilustrada_3: 6956046392373528486
+      Pasta amarela ilustrada_30: -3977185785063454092
+      Pasta amarela ilustrada_31: -8586964933466015366
+      Pasta amarela ilustrada_32: 5773147209761699362
+      Pasta amarela ilustrada_33: 932034698077948949
+      Pasta amarela ilustrada_34: 6265296973920136723
+      Pasta amarela ilustrada_35: 2339758706156160846
+      Pasta amarela ilustrada_36: 1710451490770469368
+      Pasta amarela ilustrada_37: -5660642702344337271
+      Pasta amarela ilustrada_38: 521321500201409391
+      Pasta amarela ilustrada_39: -5977393947357493232
+      Pasta amarela ilustrada_4: -3800584480704492920
+      Pasta amarela ilustrada_40: -3724173075100741521
+      Pasta amarela ilustrada_41: -5792302814804103251
+      Pasta amarela ilustrada_42: 5538068130916927321
+      Pasta amarela ilustrada_43: 4633290176701710394
+      Pasta amarela ilustrada_44: 2893422346970786258
+      Pasta amarela ilustrada_45: -2668270360115470130
+      Pasta amarela ilustrada_46: 6370404721293714043
+      Pasta amarela ilustrada_47: 1739831290223088774
+      Pasta amarela ilustrada_48: -2960580666574153845
+      Pasta amarela ilustrada_49: -95448169688912994
+      Pasta amarela ilustrada_5: -213476937555480110
+      Pasta amarela ilustrada_50: 6142152178093041147
+      Pasta amarela ilustrada_51: 7056601089627133532
+      Pasta amarela ilustrada_52: -4932982884151889979
+      Pasta amarela ilustrada_53: -8105464133811792194
+      Pasta amarela ilustrada_54: 6123910119282595941
+      Pasta amarela ilustrada_55: 7256838858796937678
+      Pasta amarela ilustrada_56: -7957188953410984252
+      Pasta amarela ilustrada_57: -7289311713715161203
+      Pasta amarela ilustrada_58: -6696167312731811195
+      Pasta amarela ilustrada_59: 4836492307618673577
+      Pasta amarela ilustrada_6: 8014483468747214155
+      Pasta amarela ilustrada_60: 3098059163876381236
+      Pasta amarela ilustrada_61: 95448175803166186
+      Pasta amarela ilustrada_62: -4707915921008310429
+      Pasta amarela ilustrada_63: -1443746146021205471
+      Pasta amarela ilustrada_64: 4709208876496362659
+      Pasta amarela ilustrada_65: -3274574297911316106
+      Pasta amarela ilustrada_66: -7481306340133195956
+      Pasta amarela ilustrada_67: 8356910528492235450
+      Pasta amarela ilustrada_68: -6519498812037107703
+      Pasta amarela ilustrada_69: -7207942829510081769
+      Pasta amarela ilustrada_7: 1501818090015665784
+      Pasta amarela ilustrada_70: -8309084817897610131
+      Pasta amarela ilustrada_71: 7099717917140261217
+      Pasta amarela ilustrada_72: 1775976801336926033
+      Pasta amarela ilustrada_73: 9163363494121142249
+      Pasta amarela ilustrada_74: -7818341428056571015
+      Pasta amarela ilustrada_8: -6768363438592272146
+      Pasta amarela ilustrada_9: 7943277145453026806
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,884 @@
+fileFormatVersion: 2
+guid: 25fbb829ae51e5f4b9e0d3ef4fea1a20
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5577886142031055098
+    second: "Bilhete Vermelho com \xCDcone e Data_0"
+  - first:
+      213: -9086592032819326912
+    second: "Bilhete Vermelho com \xCDcone e Data_1"
+  - first:
+      213: 365018307691131114
+    second: "Bilhete Vermelho com \xCDcone e Data_2"
+  - first:
+      213: -7973414502157423190
+    second: "Bilhete Vermelho com \xCDcone e Data_3"
+  - first:
+      213: 38408016126796505
+    second: "Bilhete Vermelho com \xCDcone e Data_4"
+  - first:
+      213: 1800983438564677745
+    second: "Bilhete Vermelho com \xCDcone e Data_5"
+  - first:
+      213: -6623842042610249805
+    second: "Bilhete Vermelho com \xCDcone e Data_6"
+  - first:
+      213: 7569885372854666445
+    second: "Bilhete Vermelho com \xCDcone e Data_7"
+  - first:
+      213: 4046167393598670873
+    second: "Bilhete Vermelho com \xCDcone e Data_8"
+  - first:
+      213: 2286441972816379060
+    second: "Bilhete Vermelho com \xCDcone e Data_9"
+  - first:
+      213: -479716778548937273
+    second: "Bilhete Vermelho com \xCDcone e Data_10"
+  - first:
+      213: -6298688198955098672
+    second: "Bilhete Vermelho com \xCDcone e Data_11"
+  - first:
+      213: 1562739250444359634
+    second: "Bilhete Vermelho com \xCDcone e Data_12"
+  - first:
+      213: -3803287190627949628
+    second: "Bilhete Vermelho com \xCDcone e Data_13"
+  - first:
+      213: -7066409068552257908
+    second: "Bilhete Vermelho com \xCDcone e Data_14"
+  - first:
+      213: 5420827747699488590
+    second: "Bilhete Vermelho com \xCDcone e Data_15"
+  - first:
+      213: 7315787002642590059
+    second: "Bilhete Vermelho com \xCDcone e Data_16"
+  - first:
+      213: -1583839848538653399
+    second: "Bilhete Vermelho com \xCDcone e Data_17"
+  - first:
+      213: 8913094354921066794
+    second: "Bilhete Vermelho com \xCDcone e Data_18"
+  - first:
+      213: 6668880669806661148
+    second: "Bilhete Vermelho com \xCDcone e Data_19"
+  - first:
+      213: 3717389277402170991
+    second: "Bilhete Vermelho com \xCDcone e Data_20"
+  - first:
+      213: -8861094456048694342
+    second: "Bilhete Vermelho com \xCDcone e Data_21"
+  - first:
+      213: 4370606621043594683
+    second: "Bilhete Vermelho com \xCDcone e Data_22"
+  - first:
+      213: -6632544188258032480
+    second: "Bilhete Vermelho com \xCDcone e Data_23"
+  - first:
+      213: -6982721225599285061
+    second: "Bilhete Vermelho com \xCDcone e Data_24"
+  - first:
+      213: -3046893597882415458
+    second: "Bilhete Vermelho com \xCDcone e Data_25"
+  - first:
+      213: 6336782040713497445
+    second: "Bilhete Vermelho com \xCDcone e Data_26"
+  - first:
+      213: 5429217667956260480
+    second: "Bilhete Vermelho com \xCDcone e Data_27"
+  - first:
+      213: 5375509236666560627
+    second: "Bilhete Vermelho com \xCDcone e Data_28"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1358
+        height: 1103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6073aa25b1e5792b0800000000000000
+      internalID: -5577886142031055098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_1"
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 1102
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040d8e060b0f5e180800000000000000
+      internalID: -9086592032819326912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_2"
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 1099
+        width: 35
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0b176873ec01500800000000000000
+      internalID: 365018307691131114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_3"
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1058
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad65f751cdb85190800000000000000
+      internalID: -7973414502157423190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_4"
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 942
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d2e3cd13e3788000800000000000000
+      internalID: 38408016126796505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_5"
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 731
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 178520635e06ef810800000000000000
+      internalID: 1800983438564677745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_6"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 485
+        width: 6
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bf0be1c1c26314a0800000000000000
+      internalID: -6623842042610249805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_7"
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 508
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc48d6fb3a2ad0960800000000000000
+      internalID: 7569885372854666445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_8"
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 494
+        width: 47
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91887359ecfd62830800000000000000
+      internalID: 4046167393598670873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_9"
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 492
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc73453cd21bbf10800000000000000
+      internalID: 2286441972816379060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_10"
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 412
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cdbbcda124b759f0800000000000000
+      internalID: -479716778548937273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_11"
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 339
+        width: 26
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd165674709698a0800000000000000
+      internalID: -6298688198955098672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_12"
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 299
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7db4b8117ffa510800000000000000
+      internalID: 1562739250444359634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_13"
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 110
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3e3d76372083bc0800000000000000
+      internalID: -3803287190627949628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_14"
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 86
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ef75f34621fed90800000000000000
+      internalID: -7066409068552257908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_15"
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 80
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e477532ad16aa3b40800000000000000
+      internalID: 5420827747699488590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_16"
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 76
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b696ee8a485e68560800000000000000
+      internalID: 7315787002642590059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_17"
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 64
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92dbebe9c02150ae0800000000000000
+      internalID: -1583839848538653399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_18"
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 54
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a211c9a971ca1bb70800000000000000
+      internalID: 8913094354921066794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_19"
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 37
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e8b4dc2af9c8c50800000000000000
+      internalID: 6668880669806661148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_20"
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 56
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f66076b2ad1d69330800000000000000
+      internalID: 3717389277402170991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_21"
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 27
+        width: 72
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abbc8025a81170580800000000000000
+      internalID: -8861094456048694342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_22"
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 45
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5164cb09387ac30800000000000000
+      internalID: 4370606621043594683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_23"
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 48
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a46cc5933874f3a0800000000000000
+      internalID: -6632544188258032480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_24"
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 37
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb803969a04681f90800000000000000
+      internalID: -6982721225599285061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_25"
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 33
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e968ec57a6247b5d0800000000000000
+      internalID: -3046893597882415458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_26"
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 21
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b8dcb31b5c0f750800000000000000
+      internalID: 6336782040713497445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_27"
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 29
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ebeca24b4785b40800000000000000
+      internalID: 5429217667956260480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bilhete Vermelho com \xCDcone e Data_28"
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 18
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370775a8b25a99a40800000000000000
+      internalID: 5375509236666560627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Bilhete Vermelho com \xCDcone e Data_0": -5577886142031055098
+      "Bilhete Vermelho com \xCDcone e Data_1": -9086592032819326912
+      "Bilhete Vermelho com \xCDcone e Data_10": -479716778548937273
+      "Bilhete Vermelho com \xCDcone e Data_11": -6298688198955098672
+      "Bilhete Vermelho com \xCDcone e Data_12": 1562739250444359634
+      "Bilhete Vermelho com \xCDcone e Data_13": -3803287190627949628
+      "Bilhete Vermelho com \xCDcone e Data_14": -7066409068552257908
+      "Bilhete Vermelho com \xCDcone e Data_15": 5420827747699488590
+      "Bilhete Vermelho com \xCDcone e Data_16": 7315787002642590059
+      "Bilhete Vermelho com \xCDcone e Data_17": -1583839848538653399
+      "Bilhete Vermelho com \xCDcone e Data_18": 8913094354921066794
+      "Bilhete Vermelho com \xCDcone e Data_19": 6668880669806661148
+      "Bilhete Vermelho com \xCDcone e Data_2": 365018307691131114
+      "Bilhete Vermelho com \xCDcone e Data_20": 3717389277402170991
+      "Bilhete Vermelho com \xCDcone e Data_21": -8861094456048694342
+      "Bilhete Vermelho com \xCDcone e Data_22": 4370606621043594683
+      "Bilhete Vermelho com \xCDcone e Data_23": -6632544188258032480
+      "Bilhete Vermelho com \xCDcone e Data_24": -6982721225599285061
+      "Bilhete Vermelho com \xCDcone e Data_25": -3046893597882415458
+      "Bilhete Vermelho com \xCDcone e Data_26": 6336782040713497445
+      "Bilhete Vermelho com \xCDcone e Data_27": 5429217667956260480
+      "Bilhete Vermelho com \xCDcone e Data_28": 5375509236666560627
+      "Bilhete Vermelho com \xCDcone e Data_3": -7973414502157423190
+      "Bilhete Vermelho com \xCDcone e Data_4": 38408016126796505
+      "Bilhete Vermelho com \xCDcone e Data_5": 1800983438564677745
+      "Bilhete Vermelho com \xCDcone e Data_6": -6623842042610249805
+      "Bilhete Vermelho com \xCDcone e Data_7": 7569885372854666445
+      "Bilhete Vermelho com \xCDcone e Data_8": 4046167393598670873
+      "Bilhete Vermelho com \xCDcone e Data_9": 2286441972816379060
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

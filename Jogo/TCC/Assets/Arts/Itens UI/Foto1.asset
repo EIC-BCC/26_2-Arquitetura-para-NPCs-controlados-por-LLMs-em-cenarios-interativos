@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 49f619f02a0da0041bd3341dec452e27, type: 3}
+  m_Name: Foto1
+  m_EditorClassIdentifier: Assembly-CSharp::InspectableItemData
+  itemId: foto_bruno_ana
+  itemName: Foto 1
+  frontImage: {fileID: -1651281215281140771, guid: 1791a15d70d62a949854dfa2fe60188a, type: 3}
+  frontText: 'Eu & Ana
+
+    02-05-22'
+  backImage: {fileID: 0}
+  backText: 

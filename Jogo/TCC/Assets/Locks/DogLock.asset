@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65820d58de686204d9121718d6becf8c, type: 3}
+  m_Name: DogLock
+  m_EditorClassIdentifier: Assembly-CSharp::PasswordLockData
+  lockId: Cadeado_Cachorro
+  lockName: Cadeado Cachorro
+  lockImage: {fileID: -4790081270464175328, guid: 2e1e0879323e23a4d82c0dc8d758f1d8, type: 3}
+  digitCount: 4
+  correctPassword: 1509
+  incorrectMessage: Senha incorreta
+  successMessage: Cadeado desbloqueado!

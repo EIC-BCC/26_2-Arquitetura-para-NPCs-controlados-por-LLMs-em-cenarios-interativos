@@ -1,0 +1,1326 @@
+fileFormatVersion: 2
+guid: ae417b92f157fdc4ba538fbab0b7fb24
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6824842765263596144
+    second: Bilhete de Senha do Computador_0
+  - first:
+      213: 7240543049033381883
+    second: Bilhete de Senha do Computador_1
+  - first:
+      213: 3684562189174755561
+    second: Bilhete de Senha do Computador_2
+  - first:
+      213: 7387365433138896029
+    second: Bilhete de Senha do Computador_3
+  - first:
+      213: -5149525450701932005
+    second: Bilhete de Senha do Computador_4
+  - first:
+      213: -1192571422421112807
+    second: Bilhete de Senha do Computador_5
+  - first:
+      213: 8838595889253344835
+    second: Bilhete de Senha do Computador_6
+  - first:
+      213: -7812073124451312087
+    second: Bilhete de Senha do Computador_7
+  - first:
+      213: 3067475288453060597
+    second: Bilhete de Senha do Computador_8
+  - first:
+      213: 3298661783633332369
+    second: Bilhete de Senha do Computador_9
+  - first:
+      213: 6211411701008085279
+    second: Bilhete de Senha do Computador_10
+  - first:
+      213: -3142697640554673189
+    second: Bilhete de Senha do Computador_11
+  - first:
+      213: -7847617423587704454
+    second: Bilhete de Senha do Computador_12
+  - first:
+      213: -4539242205117055995
+    second: Bilhete de Senha do Computador_13
+  - first:
+      213: -6474747039212088494
+    second: Bilhete de Senha do Computador_14
+  - first:
+      213: 7629012371046211243
+    second: Bilhete de Senha do Computador_15
+  - first:
+      213: 1523615375662599055
+    second: Bilhete de Senha do Computador_16
+  - first:
+      213: -7235454219066600724
+    second: Bilhete de Senha do Computador_17
+  - first:
+      213: -5957903274738264151
+    second: Bilhete de Senha do Computador_18
+  - first:
+      213: -5785927098148711244
+    second: Bilhete de Senha do Computador_19
+  - first:
+      213: -6080611146373410246
+    second: Bilhete de Senha do Computador_20
+  - first:
+      213: -731444751893001935
+    second: Bilhete de Senha do Computador_21
+  - first:
+      213: -2170269585077472655
+    second: Bilhete de Senha do Computador_22
+  - first:
+      213: -1249469151736271326
+    second: Bilhete de Senha do Computador_23
+  - first:
+      213: 3154928327089221595
+    second: Bilhete de Senha do Computador_24
+  - first:
+      213: 8786728738855908453
+    second: Bilhete de Senha do Computador_25
+  - first:
+      213: -6170944172423018539
+    second: Bilhete de Senha do Computador_26
+  - first:
+      213: -5199701035359807452
+    second: Bilhete de Senha do Computador_27
+  - first:
+      213: 1724181584271545890
+    second: Bilhete de Senha do Computador_28
+  - first:
+      213: -6457102242954686777
+    second: Bilhete de Senha do Computador_29
+  - first:
+      213: 8447280208581422777
+    second: Bilhete de Senha do Computador_30
+  - first:
+      213: 2967369221336682580
+    second: Bilhete de Senha do Computador_31
+  - first:
+      213: 2508454599938466238
+    second: Bilhete de Senha do Computador_32
+  - first:
+      213: 2531393083117359951
+    second: Bilhete de Senha do Computador_33
+  - first:
+      213: -5755294816121749085
+    second: Bilhete de Senha do Computador_34
+  - first:
+      213: 8158552674830140198
+    second: Bilhete de Senha do Computador_35
+  - first:
+      213: 4839144579660008494
+    second: Bilhete de Senha do Computador_36
+  - first:
+      213: -5954155712178070593
+    second: Bilhete de Senha do Computador_37
+  - first:
+      213: 2659009359660042770
+    second: Bilhete de Senha do Computador_38
+  - first:
+      213: -3193612974225912903
+    second: Bilhete de Senha do Computador_39
+  - first:
+      213: -6424263836259206701
+    second: Bilhete de Senha do Computador_40
+  - first:
+      213: -4532747736234234337
+    second: Bilhete de Senha do Computador_41
+  - first:
+      213: 7082109475794392117
+    second: Bilhete de Senha do Computador_42
+  - first:
+      213: -3319182436714033423
+    second: Bilhete de Senha do Computador_43
+  - first:
+      213: 5297314393715930737
+    second: Bilhete de Senha do Computador_44
+  - first:
+      213: -6160303676469418776
+    second: Bilhete de Senha do Computador_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1352
+        height: 1102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a6e6fd556b6be50800000000000000
+      internalID: 6824842765263596144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_1
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 1071
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7fe828a839b7460800000000000000
+      internalID: 7240543049033381883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_2
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1063
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e0d8961ac1322330800000000000000
+      internalID: 3684562189174755561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_3
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 1055
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c5e34b8b1358660800000000000000
+      internalID: 7387365433138896029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_4
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 870
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1af31dc2e53988b0800000000000000
+      internalID: -5149525450701932005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_5
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 837
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918ae4d1c92237fe0800000000000000
+      internalID: -1192571422421112807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_6
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 672
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3466c24e12009aa70800000000000000
+      internalID: 8838595889253344835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_7
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 672
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e14b922e0f59390800000000000000
+      internalID: -7812073124451312087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_8
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 618
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7988dc58cd19a20800000000000000
+      internalID: 3067475288453060597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_9
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 567
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1980f974a6337cd20800000000000000
+      internalID: 3298661783633332369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 526
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11ba48580e533650800000000000000
+      internalID: 6211411701008085279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_11
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 532
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdbc74a8525e264d0800000000000000
+      internalID: -3142697640554673189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_12
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 463
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7183ed1889a71390800000000000000
+      internalID: -7847617423587704454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_13
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 395
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c798ea34f5101c0800000000000000
+      internalID: -4539242205117055995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 174
+        width: 5
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253504d5fd31526a0800000000000000
+      internalID: -6474747039212088494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_15
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 185
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae154bc452bfd960800000000000000
+      internalID: 7629012371046211243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_16
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 68
+        width: 139
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b41b89c18f42510800000000000000
+      internalID: 1523615375662599055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_17
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 72
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce21feb09b0869b90800000000000000
+      internalID: -7235454219066600724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_18
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 78
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7d617b986415da0800000000000000
+      internalID: -5957903274738264151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_19
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 80
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b41a8a95f144bfa0800000000000000
+      internalID: -5785927098148711244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_20
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 84
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32d12bf0645d9ba0800000000000000
+      internalID: -6080611146373410246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_21
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 17
+        width: 68
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139089e9fd269d5f0800000000000000
+      internalID: -731444751893001935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_22
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 64
+        width: 25
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1727f9a9f47a1e1e0800000000000000
+      internalID: -2170269585077472655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_23
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 91
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e63fc2d6ef8aee0800000000000000
+      internalID: -1249469151736271326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_24
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 88
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf68f3199e88cb20800000000000000
+      internalID: 3154928327089221595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_25
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 66
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 564f831eb3bb0f970800000000000000
+      internalID: 8786728738855908453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_26
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 75
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d785f168f66c5aa0800000000000000
+      internalID: -6170944172423018539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_27
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 70
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428d5212573f6d7b0800000000000000
+      internalID: -5199701035359807452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_28
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 60
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22696ca04068de710800000000000000
+      internalID: 1724181584271545890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_29
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 56
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cece42a8b3c366a0800000000000000
+      internalID: -6457102242954686777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_30
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 66
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9beeea61894ca3570800000000000000
+      internalID: 8447280208581422777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_31
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 31
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4505333c5963e2920800000000000000
+      internalID: 2967369221336682580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_32
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 50
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1e6841b22dfc220800000000000000
+      internalID: 2508454599938466238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_33
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 29
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f435712e890512320800000000000000
+      internalID: 2531393083117359951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_34
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 23
+        width: 63
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a18a6b8bd51120b0800000000000000
+      internalID: -5755294816121749085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_35
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 13
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62340909e60093170800000000000000
+      internalID: 8158552674830140198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_36
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 50
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c44673b58182340800000000000000
+      internalID: 4839144579660008494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_37
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 25
+        width: 35
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb534e1de69e5da0800000000000000
+      internalID: -5954155712178070593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_38
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 39
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ac9f0bce2b6e420800000000000000
+      internalID: 2659009359660042770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_39
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 46
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb8f21abe10ea3d0800000000000000
+      internalID: -3193612974225912903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_40
+      rect:
+        serializedVersion: 2
+        x: 1243
+        y: 50
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9b160041e68d6a0800000000000000
+      internalID: -6424263836259206701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_41
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 29
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e6d4d03f17811c0800000000000000
+      internalID: -4532747736234234337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_42
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 13
+        width: 50
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534172dab05b84260800000000000000
+      internalID: 7082109475794392117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_43
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 0
+        width: 65
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fec1fad825efe1d0800000000000000
+      internalID: -3319182436714033423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_44
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 29
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176700def57d38940800000000000000
+      internalID: 5297314393715930737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete de Senha do Computador_45
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 29
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4e187e174328aa0800000000000000
+      internalID: -6160303676469418776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bilhete de Senha do Computador_0: 6824842765263596144
+      Bilhete de Senha do Computador_1: 7240543049033381883
+      Bilhete de Senha do Computador_10: 6211411701008085279
+      Bilhete de Senha do Computador_11: -3142697640554673189
+      Bilhete de Senha do Computador_12: -7847617423587704454
+      Bilhete de Senha do Computador_13: -4539242205117055995
+      Bilhete de Senha do Computador_14: -6474747039212088494
+      Bilhete de Senha do Computador_15: 7629012371046211243
+      Bilhete de Senha do Computador_16: 1523615375662599055
+      Bilhete de Senha do Computador_17: -7235454219066600724
+      Bilhete de Senha do Computador_18: -5957903274738264151
+      Bilhete de Senha do Computador_19: -5785927098148711244
+      Bilhete de Senha do Computador_2: 3684562189174755561
+      Bilhete de Senha do Computador_20: -6080611146373410246
+      Bilhete de Senha do Computador_21: -731444751893001935
+      Bilhete de Senha do Computador_22: -2170269585077472655
+      Bilhete de Senha do Computador_23: -1249469151736271326
+      Bilhete de Senha do Computador_24: 3154928327089221595
+      Bilhete de Senha do Computador_25: 8786728738855908453
+      Bilhete de Senha do Computador_26: -6170944172423018539
+      Bilhete de Senha do Computador_27: -5199701035359807452
+      Bilhete de Senha do Computador_28: 1724181584271545890
+      Bilhete de Senha do Computador_29: -6457102242954686777
+      Bilhete de Senha do Computador_3: 7387365433138896029
+      Bilhete de Senha do Computador_30: 8447280208581422777
+      Bilhete de Senha do Computador_31: 2967369221336682580
+      Bilhete de Senha do Computador_32: 2508454599938466238
+      Bilhete de Senha do Computador_33: 2531393083117359951
+      Bilhete de Senha do Computador_34: -5755294816121749085
+      Bilhete de Senha do Computador_35: 8158552674830140198
+      Bilhete de Senha do Computador_36: 4839144579660008494
+      Bilhete de Senha do Computador_37: -5954155712178070593
+      Bilhete de Senha do Computador_38: 2659009359660042770
+      Bilhete de Senha do Computador_39: -3193612974225912903
+      Bilhete de Senha do Computador_4: -5149525450701932005
+      Bilhete de Senha do Computador_40: -6424263836259206701
+      Bilhete de Senha do Computador_41: -4532747736234234337
+      Bilhete de Senha do Computador_42: 7082109475794392117
+      Bilhete de Senha do Computador_43: -3319182436714033423
+      Bilhete de Senha do Computador_44: 5297314393715930737
+      Bilhete de Senha do Computador_45: -6160303676469418776
+      Bilhete de Senha do Computador_5: -1192571422421112807
+      Bilhete de Senha do Computador_6: 8838595889253344835
+      Bilhete de Senha do Computador_7: -7812073124451312087
+      Bilhete de Senha do Computador_8: 3067475288453060597
+      Bilhete de Senha do Computador_9: 3298661783633332369
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

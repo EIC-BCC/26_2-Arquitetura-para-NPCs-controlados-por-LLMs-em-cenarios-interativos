@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 49f619f02a0da0041bd3341dec452e27, type: 3}
+  m_Name: "Nota_Vermelho_Baixo_Arm\xE1rio"
+  m_EditorClassIdentifier: Assembly-CSharp::InspectableItemData
+  itemId: bilhete_vermelho_baixo_armario
+  itemName: "Bilhete Vermelho Baixo Arm\xE1rio"
+  frontImage: {fileID: 6104364752537188246, guid: 10cb979cd30bed7489998a67a9ae14ea, type: 3}
+  frontText: Detalhes
+  backImage: {fileID: -4655620361372952432, guid: 542948b614efc5a4f8e0117aa2825e90, type: 3}
+  backText: "Mais detalhes mais f\xE1cil de saber detalhes"

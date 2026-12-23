@@ -1,0 +1,1378 @@
+fileFormatVersion: 2
+guid: ae8977e03b8e3a0479074bced5de5f73
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1364732003588474040
+    second: Bilhete Azul_ Senha na Foto_0
+  - first:
+      213: 3594913728597237466
+    second: Bilhete Azul_ Senha na Foto_1
+  - first:
+      213: 6918443737640010426
+    second: Bilhete Azul_ Senha na Foto_2
+  - first:
+      213: -6223832865045415100
+    second: Bilhete Azul_ Senha na Foto_3
+  - first:
+      213: -2767377035993771515
+    second: Bilhete Azul_ Senha na Foto_4
+  - first:
+      213: 2491088239239903586
+    second: Bilhete Azul_ Senha na Foto_5
+  - first:
+      213: -4988974219547493318
+    second: Bilhete Azul_ Senha na Foto_6
+  - first:
+      213: -7588385002042724122
+    second: Bilhete Azul_ Senha na Foto_7
+  - first:
+      213: -6625448436471515147
+    second: Bilhete Azul_ Senha na Foto_8
+  - first:
+      213: -397429038638075429
+    second: Bilhete Azul_ Senha na Foto_9
+  - first:
+      213: -6270878414133448540
+    second: Bilhete Azul_ Senha na Foto_10
+  - first:
+      213: 6531538795569502074
+    second: Bilhete Azul_ Senha na Foto_11
+  - first:
+      213: -4437935211106219581
+    second: Bilhete Azul_ Senha na Foto_12
+  - first:
+      213: -7369298999896805250
+    second: Bilhete Azul_ Senha na Foto_13
+  - first:
+      213: -8046129485692153202
+    second: Bilhete Azul_ Senha na Foto_14
+  - first:
+      213: -3950083155919061288
+    second: Bilhete Azul_ Senha na Foto_15
+  - first:
+      213: -8853919338741605651
+    second: Bilhete Azul_ Senha na Foto_16
+  - first:
+      213: -1269687673980401906
+    second: Bilhete Azul_ Senha na Foto_17
+  - first:
+      213: 3431839979633727235
+    second: Bilhete Azul_ Senha na Foto_18
+  - first:
+      213: -315782138941840481
+    second: Bilhete Azul_ Senha na Foto_19
+  - first:
+      213: 4329335967000697187
+    second: Bilhete Azul_ Senha na Foto_20
+  - first:
+      213: -4154705146305197633
+    second: Bilhete Azul_ Senha na Foto_21
+  - first:
+      213: 7282195112541053992
+    second: Bilhete Azul_ Senha na Foto_22
+  - first:
+      213: -1670398016266003435
+    second: Bilhete Azul_ Senha na Foto_23
+  - first:
+      213: -430346433937489367
+    second: Bilhete Azul_ Senha na Foto_24
+  - first:
+      213: 4658892558907024055
+    second: Bilhete Azul_ Senha na Foto_25
+  - first:
+      213: -4244540592687591917
+    second: Bilhete Azul_ Senha na Foto_26
+  - first:
+      213: -559184027734203368
+    second: Bilhete Azul_ Senha na Foto_27
+  - first:
+      213: -945423451216050867
+    second: Bilhete Azul_ Senha na Foto_28
+  - first:
+      213: -7426496027191154602
+    second: Bilhete Azul_ Senha na Foto_29
+  - first:
+      213: 4732564878316676601
+    second: Bilhete Azul_ Senha na Foto_30
+  - first:
+      213: -3386323680107854863
+    second: Bilhete Azul_ Senha na Foto_31
+  - first:
+      213: -6839493395105490410
+    second: Bilhete Azul_ Senha na Foto_32
+  - first:
+      213: -1529365178506205178
+    second: Bilhete Azul_ Senha na Foto_33
+  - first:
+      213: 862265963478427474
+    second: Bilhete Azul_ Senha na Foto_34
+  - first:
+      213: 2452186383580393034
+    second: Bilhete Azul_ Senha na Foto_35
+  - first:
+      213: 4648469878777416401
+    second: Bilhete Azul_ Senha na Foto_36
+  - first:
+      213: -187642617429912530
+    second: Bilhete Azul_ Senha na Foto_37
+  - first:
+      213: 8559262598425433366
+    second: Bilhete Azul_ Senha na Foto_38
+  - first:
+      213: 5780377522146164495
+    second: Bilhete Azul_ Senha na Foto_39
+  - first:
+      213: 2986782549981369296
+    second: Bilhete Azul_ Senha na Foto_40
+  - first:
+      213: 3047612103337123486
+    second: Bilhete Azul_ Senha na Foto_41
+  - first:
+      213: 6329806838248905521
+    second: Bilhete Azul_ Senha na Foto_42
+  - first:
+      213: -7951121741105056105
+    second: Bilhete Azul_ Senha na Foto_43
+  - first:
+      213: -8032460494080885341
+    second: Bilhete Azul_ Senha na Foto_44
+  - first:
+      213: -4962449391839394122
+    second: Bilhete Azul_ Senha na Foto_45
+  - first:
+      213: 7078444921786163119
+    second: Bilhete Azul_ Senha na Foto_46
+  - first:
+      213: -944423351036820893
+    second: Bilhete Azul_ Senha na Foto_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1303
+        height: 1198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b7080397f7f0de0800000000000000
+      internalID: -1364732003588474040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_1
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 1194
+        width: 13
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade963f4df2b3e130800000000000000
+      internalID: 3594913728597237466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_2
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1187
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab20f848cef330060800000000000000
+      internalID: 6918443737640010426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_3
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1126
+        width: 297
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44bf0990cf080a9a0800000000000000
+      internalID: -6223832865045415100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_4
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 1194
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502940a7f3d4899d0800000000000000
+      internalID: -2767377035993771515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_5
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 1192
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2693c042e8f129220800000000000000
+      internalID: 2491088239239903586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_6
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 1180
+        width: 41
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c3a4a416a93cab0800000000000000
+      internalID: -4988974219547493318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_7
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 1186
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0775eab04a0b690800000000000000
+      internalID: -7588385002042724122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_8
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 1159
+        width: 69
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7b27a00cdad04a0800000000000000
+      internalID: -6625448436471515147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_9
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1149
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd17d80256c0c7af0800000000000000
+      internalID: -397429038638075429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_10
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 1155
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a039ef8e4d59f8a0800000000000000
+      internalID: -6270878414133448540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_11
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1168
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a775a92ddefa4aa50800000000000000
+      internalID: 6531538795569502074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_12
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 1166
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9c0dd40794962c0800000000000000
+      internalID: -4437935211106219581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_13
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 1149
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7072839a9dfab990800000000000000
+      internalID: -7369298999896805250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1038
+        width: 31
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82d58cecd7665090800000000000000
+      internalID: -8046129485692153202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_15
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1105
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8deb0325c4c7e29c0800000000000000
+      internalID: -3950083155919061288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_16
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 1091
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea5850854f802580800000000000000
+      internalID: -8853919338741605651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_17
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 941
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07c4b0a9c9216ee0800000000000000
+      internalID: -1269687673980401906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 850
+        width: 31
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3075d00674850af20800000000000000
+      internalID: 3431839979633727235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 827
+        width: 5
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9365f551dd1e9bf0800000000000000
+      internalID: -315782138941840481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 764
+        width: 5
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369166acf14e41c30800000000000000
+      internalID: 4329335967000697187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 633
+        width: 5
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9cdf79ea58756c0800000000000000
+      internalID: -4154705146305197633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_22
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 668
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82468144fdd8f0560800000000000000
+      internalID: 7282195112541053992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_23
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 459
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c92f6badd81d8e0800000000000000
+      internalID: -1670398016266003435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_24
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 436
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 922cccac23a170af0800000000000000
+      internalID: -430346433937489367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_25
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 374
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b22d543916b7a040800000000000000
+      internalID: 4658892558907024055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_26
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 381
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e412ac1dc5815c0800000000000000
+      internalID: -4244540592687591917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_27
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 331
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 814a4d6e6116d38f0800000000000000
+      internalID: -559184027734203368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_28
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 299
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4581f3516e21e2f0800000000000000
+      internalID: -945423451216050867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_29
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 293
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658eb65e539cfe890800000000000000
+      internalID: -7426496027191154602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 252
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f52e80cea27da140800000000000000
+      internalID: 4732564878316676601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_31
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 276
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f38da0fd8c5101d0800000000000000
+      internalID: -3386323680107854863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 111
+        width: 17
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a5b1d8efc3511a0800000000000000
+      internalID: -6839493395105490410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_33
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 213
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608294b197a96cae0800000000000000
+      internalID: -1529365178506205178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_34
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 80
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257aa07435267fb00800000000000000
+      internalID: 862265963478427474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_35
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 88
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4eeb5c068ae70220800000000000000
+      internalID: 2452186383580393034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_36
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 89
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da81a1e9bea28040800000000000000
+      internalID: 4648469878777416401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_37
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 36
+        width: 29
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e249d5b980c556df0800000000000000
+      internalID: -187642617429912530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_38
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 11
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6155f6efbfb98c670800000000000000
+      internalID: 8559262598425433366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_39
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 9
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0fbc2b0bb6083050800000000000000
+      internalID: 5780377522146164495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_40
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 7
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d399f097ee237920800000000000000
+      internalID: 2986782549981369296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_41
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 9
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e1790af0b4b4a20800000000000000
+      internalID: 3047612103337123486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_42
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 0
+        width: 169
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b1aaa58cdf7d750800000000000000
+      internalID: 6329806838248905521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_43
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 9
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7963c8f37e0f7a190800000000000000
+      internalID: -7951121741105056105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_44
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 11
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad33f90db7f68090800000000000000
+      internalID: -8032460494080885341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_45
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 0
+        width: 68
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b64f8ff196d12bb0800000000000000
+      internalID: -4962449391839394122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_46
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 0
+        width: 25
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf5b353720bb3260800000000000000
+      internalID: 7078444921786163119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bilhete Azul_ Senha na Foto_47
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 0
+        width: 42
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362cddb47fbb4e2f0800000000000000
+      internalID: -944423351036820893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bilhete Azul_ Senha na Foto_0: -1364732003588474040
+      Bilhete Azul_ Senha na Foto_1: 3594913728597237466
+      Bilhete Azul_ Senha na Foto_10: -6270878414133448540
+      Bilhete Azul_ Senha na Foto_11: 6531538795569502074
+      Bilhete Azul_ Senha na Foto_12: -4437935211106219581
+      Bilhete Azul_ Senha na Foto_13: -7369298999896805250
+      Bilhete Azul_ Senha na Foto_14: -8046129485692153202
+      Bilhete Azul_ Senha na Foto_15: -3950083155919061288
+      Bilhete Azul_ Senha na Foto_16: -8853919338741605651
+      Bilhete Azul_ Senha na Foto_17: -1269687673980401906
+      Bilhete Azul_ Senha na Foto_18: 3431839979633727235
+      Bilhete Azul_ Senha na Foto_19: -315782138941840481
+      Bilhete Azul_ Senha na Foto_2: 6918443737640010426
+      Bilhete Azul_ Senha na Foto_20: 4329335967000697187
+      Bilhete Azul_ Senha na Foto_21: -4154705146305197633
+      Bilhete Azul_ Senha na Foto_22: 7282195112541053992
+      Bilhete Azul_ Senha na Foto_23: -1670398016266003435
+      Bilhete Azul_ Senha na Foto_24: -430346433937489367
+      Bilhete Azul_ Senha na Foto_25: 4658892558907024055
+      Bilhete Azul_ Senha na Foto_26: -4244540592687591917
+      Bilhete Azul_ Senha na Foto_27: -559184027734203368
+      Bilhete Azul_ Senha na Foto_28: -945423451216050867
+      Bilhete Azul_ Senha na Foto_29: -7426496027191154602
+      Bilhete Azul_ Senha na Foto_3: -6223832865045415100
+      Bilhete Azul_ Senha na Foto_30: 4732564878316676601
+      Bilhete Azul_ Senha na Foto_31: -3386323680107854863
+      Bilhete Azul_ Senha na Foto_32: -6839493395105490410
+      Bilhete Azul_ Senha na Foto_33: -1529365178506205178
+      Bilhete Azul_ Senha na Foto_34: 862265963478427474
+      Bilhete Azul_ Senha na Foto_35: 2452186383580393034
+      Bilhete Azul_ Senha na Foto_36: 4648469878777416401
+      Bilhete Azul_ Senha na Foto_37: -187642617429912530
+      Bilhete Azul_ Senha na Foto_38: 8559262598425433366
+      Bilhete Azul_ Senha na Foto_39: 5780377522146164495
+      Bilhete Azul_ Senha na Foto_4: -2767377035993771515
+      Bilhete Azul_ Senha na Foto_40: 2986782549981369296
+      Bilhete Azul_ Senha na Foto_41: 3047612103337123486
+      Bilhete Azul_ Senha na Foto_42: 6329806838248905521
+      Bilhete Azul_ Senha na Foto_43: -7951121741105056105
+      Bilhete Azul_ Senha na Foto_44: -8032460494080885341
+      Bilhete Azul_ Senha na Foto_45: -4962449391839394122
+      Bilhete Azul_ Senha na Foto_46: 7078444921786163119
+      Bilhete Azul_ Senha na Foto_47: -944423351036820893
+      Bilhete Azul_ Senha na Foto_5: 2491088239239903586
+      Bilhete Azul_ Senha na Foto_6: -4988974219547493318
+      Bilhete Azul_ Senha na Foto_7: -7588385002042724122
+      Bilhete Azul_ Senha na Foto_8: -6625448436471515147
+      Bilhete Azul_ Senha na Foto_9: -397429038638075429
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

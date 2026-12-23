@@ -1,0 +1,572 @@
+fileFormatVersion: 2
+guid: e42288b207320cd448b6a81e6d3a9363
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4702005466547422022
+    second: "Mans\xE3o Azul sob a Luz Lunar_0"
+  - first:
+      213: 3890426412824812771
+    second: "Mans\xE3o Azul sob a Luz Lunar_1"
+  - first:
+      213: 2233515385021302709
+    second: "Mans\xE3o Azul sob a Luz Lunar_2"
+  - first:
+      213: 3610705790777220300
+    second: "Mans\xE3o Azul sob a Luz Lunar_3"
+  - first:
+      213: 6692521063568461901
+    second: "Mans\xE3o Azul sob a Luz Lunar_4"
+  - first:
+      213: -6627212318372897308
+    second: "Mans\xE3o Azul sob a Luz Lunar_5"
+  - first:
+      213: -7048825988976955096
+    second: "Mans\xE3o Azul sob a Luz Lunar_6"
+  - first:
+      213: -4638512762689460638
+    second: "Mans\xE3o Azul sob a Luz Lunar_7"
+  - first:
+      213: -6537392736649964223
+    second: "Mans\xE3o Azul sob a Luz Lunar_8"
+  - first:
+      213: 6600266486192832981
+    second: "Mans\xE3o Azul sob a Luz Lunar_9"
+  - first:
+      213: -1258309727545926454
+    second: "Mans\xE3o Azul sob a Luz Lunar_10"
+  - first:
+      213: 687784341999003428
+    second: "Mans\xE3o Azul sob a Luz Lunar_11"
+  - first:
+      213: -8677318417088106909
+    second: "Mans\xE3o Azul sob a Luz Lunar_12"
+  - first:
+      213: -117120699822958206
+    second: "Mans\xE3o Azul sob a Luz Lunar_13"
+  - first:
+      213: -8151744928740170274
+    second: "Mans\xE3o Azul sob a Luz Lunar_14"
+  - first:
+      213: 8664731743049258413
+    second: "Mans\xE3o Azul sob a Luz Lunar_15"
+  - first:
+      213: -4170951172389113043
+    second: "Mans\xE3o Azul sob a Luz Lunar_16"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Mans\xE3o Azul sob a Luz Lunar_0"
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 679
+        width: 66
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643018d3f01e04140800000000000000
+      internalID: 4702005466547422022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mans\xE3o Azul sob a Luz Lunar_1"
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 640
+        width: 136
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec5839c5329df530800000000000000
+      internalID: 3890426412824812771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mans\xE3o Azul sob a Luz Lunar_2"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2172
+        height: 676
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b78094b86a0ffe10800000000000000
+      internalID: 2233515385021302709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mans\xE3o Azul sob a Luz Lunar_3"
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 79
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cccd8bf49cdcb1230800000000000000
+      internalID: 3610705790777220300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mans\xE3o Azul sob a Luz Lunar_4"
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 31
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4051d5e27c90ec50800000000000000
+      internalID: 6692521063568461901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mans\xE3o Azul sob a Luz Lunar_5"
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 39
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed5a4842896704a0800000000000000
+      internalID: -6627212318372897308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mans\xE3o Azul sob a Luz Lunar_6"
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 31
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821bc7bfb1a8d2e90800000000000000
+      internalID: -7048825988976955096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mans\xE3o Azul sob a Luz Lunar_7"
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 37
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26667cdd731b0afb0800000000000000
+      internalID: -4638512762689460638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mans\xE3o Azul sob a Luz Lunar_8"
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 32
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14592ce41f38645a0800000000000000
+      internalID: -6537392736649964223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mans\xE3o Azul sob a Luz Lunar_9"
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 30
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d18074466bd89b50800000000000000
+      internalID: 6600266486192832981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mans\xE3o Azul sob a Luz Lunar_10"
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 23
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: accd43838f5998ee0800000000000000
+      internalID: -1258309727545926454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mans\xE3o Azul sob a Luz Lunar_11"
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 31
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4272dea07308b8900800000000000000
+      internalID: 687784341999003428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mans\xE3o Azul sob a Luz Lunar_12"
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 71
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e2282cfd8f39780800000000000000
+      internalID: -8677318417088106909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mans\xE3o Azul sob a Luz Lunar_13"
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 23
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28915331857ef5ef0800000000000000
+      internalID: -117120699822958206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mans\xE3o Azul sob a Luz Lunar_14"
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 13
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed5a9d65d2f2fde80800000000000000
+      internalID: -8151744928740170274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mans\xE3o Azul sob a Luz Lunar_15"
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 29
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da59082dc9f4f3870800000000000000
+      internalID: 8664731743049258413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mans\xE3o Azul sob a Luz Lunar_16"
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 55
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d237f32e10ecd16c0800000000000000
+      internalID: -4170951172389113043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Mans\xE3o Azul sob a Luz Lunar_0": 4702005466547422022
+      "Mans\xE3o Azul sob a Luz Lunar_1": 3890426412824812771
+      "Mans\xE3o Azul sob a Luz Lunar_10": -1258309727545926454
+      "Mans\xE3o Azul sob a Luz Lunar_11": 687784341999003428
+      "Mans\xE3o Azul sob a Luz Lunar_12": -8677318417088106909
+      "Mans\xE3o Azul sob a Luz Lunar_13": -117120699822958206
+      "Mans\xE3o Azul sob a Luz Lunar_14": -8151744928740170274
+      "Mans\xE3o Azul sob a Luz Lunar_15": 8664731743049258413
+      "Mans\xE3o Azul sob a Luz Lunar_16": -4170951172389113043
+      "Mans\xE3o Azul sob a Luz Lunar_2": 2233515385021302709
+      "Mans\xE3o Azul sob a Luz Lunar_3": 3610705790777220300
+      "Mans\xE3o Azul sob a Luz Lunar_4": 6692521063568461901
+      "Mans\xE3o Azul sob a Luz Lunar_5": -6627212318372897308
+      "Mans\xE3o Azul sob a Luz Lunar_6": -7048825988976955096
+      "Mans\xE3o Azul sob a Luz Lunar_7": -4638512762689460638
+      "Mans\xE3o Azul sob a Luz Lunar_8": -6537392736649964223
+      "Mans\xE3o Azul sob a Luz Lunar_9": 6600266486192832981
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1482 @@
+fileFormatVersion: 2
+guid: 5642277b2c0ad76499fc38d9eb7bbcb5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4911131154100253388
+    second: "\xCDcone de Porta Aberta em Branco_0"
+  - first:
+      213: -1635607166160224632
+    second: "\xCDcone de Porta Aberta em Branco_1"
+  - first:
+      213: -338986665200287305
+    second: "\xCDcone de Porta Aberta em Branco_2"
+  - first:
+      213: 4045149881184488469
+    second: "\xCDcone de Porta Aberta em Branco_3"
+  - first:
+      213: 896759266238468792
+    second: "\xCDcone de Porta Aberta em Branco_4"
+  - first:
+      213: -1488698735297831608
+    second: "\xCDcone de Porta Aberta em Branco_5"
+  - first:
+      213: -4019252029030163647
+    second: "\xCDcone de Porta Aberta em Branco_6"
+  - first:
+      213: 3412998689267132225
+    second: "\xCDcone de Porta Aberta em Branco_7"
+  - first:
+      213: 5599684759307230794
+    second: "\xCDcone de Porta Aberta em Branco_8"
+  - first:
+      213: -1157893025891725019
+    second: "\xCDcone de Porta Aberta em Branco_9"
+  - first:
+      213: -3405460963318681626
+    second: "\xCDcone de Porta Aberta em Branco_10"
+  - first:
+      213: -9003429619793229038
+    second: "\xCDcone de Porta Aberta em Branco_11"
+  - first:
+      213: -5373283864855071295
+    second: "\xCDcone de Porta Aberta em Branco_12"
+  - first:
+      213: -3634079309108812716
+    second: "\xCDcone de Porta Aberta em Branco_13"
+  - first:
+      213: 2419876531247605658
+    second: "\xCDcone de Porta Aberta em Branco_14"
+  - first:
+      213: 1941986418344950230
+    second: "\xCDcone de Porta Aberta em Branco_15"
+  - first:
+      213: 3816313573095926483
+    second: "\xCDcone de Porta Aberta em Branco_16"
+  - first:
+      213: 1454522143256062951
+    second: "\xCDcone de Porta Aberta em Branco_17"
+  - first:
+      213: 6320530843754241306
+    second: "\xCDcone de Porta Aberta em Branco_18"
+  - first:
+      213: 475339832093322936
+    second: "\xCDcone de Porta Aberta em Branco_19"
+  - first:
+      213: 8888071350882825142
+    second: "\xCDcone de Porta Aberta em Branco_20"
+  - first:
+      213: -2658087343234403973
+    second: "\xCDcone de Porta Aberta em Branco_21"
+  - first:
+      213: 918438833581121745
+    second: "\xCDcone de Porta Aberta em Branco_22"
+  - first:
+      213: 576729278304370262
+    second: "\xCDcone de Porta Aberta em Branco_23"
+  - first:
+      213: -2080952137578673512
+    second: "\xCDcone de Porta Aberta em Branco_24"
+  - first:
+      213: -1325933985850107277
+    second: "\xCDcone de Porta Aberta em Branco_25"
+  - first:
+      213: -4264654422096692315
+    second: "\xCDcone de Porta Aberta em Branco_26"
+  - first:
+      213: -4339454190180771432
+    second: "\xCDcone de Porta Aberta em Branco_27"
+  - first:
+      213: 8498494295337082317
+    second: "\xCDcone de Porta Aberta em Branco_28"
+  - first:
+      213: -3420384221803718339
+    second: "\xCDcone de Porta Aberta em Branco_29"
+  - first:
+      213: 8585546975178455445
+    second: "\xCDcone de Porta Aberta em Branco_30"
+  - first:
+      213: 7032033583553410937
+    second: "\xCDcone de Porta Aberta em Branco_31"
+  - first:
+      213: 745106486279892023
+    second: "\xCDcone de Porta Aberta em Branco_32"
+  - first:
+      213: 1295231055710851698
+    second: "\xCDcone de Porta Aberta em Branco_33"
+  - first:
+      213: -3765861095482549322
+    second: "\xCDcone de Porta Aberta em Branco_34"
+  - first:
+      213: -3393234087929866972
+    second: "\xCDcone de Porta Aberta em Branco_35"
+  - first:
+      213: -4336838962993372953
+    second: "\xCDcone de Porta Aberta em Branco_36"
+  - first:
+      213: 8781833515015950296
+    second: "\xCDcone de Porta Aberta em Branco_37"
+  - first:
+      213: 8385903013180683302
+    second: "\xCDcone de Porta Aberta em Branco_38"
+  - first:
+      213: 931663290974813346
+    second: "\xCDcone de Porta Aberta em Branco_39"
+  - first:
+      213: 5561288838186507542
+    second: "\xCDcone de Porta Aberta em Branco_40"
+  - first:
+      213: 4287327695384906287
+    second: "\xCDcone de Porta Aberta em Branco_41"
+  - first:
+      213: -9194737750932297428
+    second: "\xCDcone de Porta Aberta em Branco_42"
+  - first:
+      213: -1426327786149562206
+    second: "\xCDcone de Porta Aberta em Branco_43"
+  - first:
+      213: 8851277611570502170
+    second: "\xCDcone de Porta Aberta em Branco_44"
+  - first:
+      213: -3214498606563364626
+    second: "\xCDcone de Porta Aberta em Branco_45"
+  - first:
+      213: 7232713732123575009
+    second: "\xCDcone de Porta Aberta em Branco_46"
+  - first:
+      213: 2908466179834635466
+    second: "\xCDcone de Porta Aberta em Branco_47"
+  - first:
+      213: 2459863262438947553
+    second: "\xCDcone de Porta Aberta em Branco_48"
+  - first:
+      213: -700021952832816824
+    second: "\xCDcone de Porta Aberta em Branco_49"
+  - first:
+      213: -2931317649496804383
+    second: "\xCDcone de Porta Aberta em Branco_50"
+  - first:
+      213: -5384217717378293201
+    second: "\xCDcone de Porta Aberta em Branco_51"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_0"
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 962
+        width: 67
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2ff7da3c7d72440800000000000000
+      internalID: 4911131154100253388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_1"
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 972
+        width: 125
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ebfecb2f72d49e0800000000000000
+      internalID: -1635607166160224632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_2"
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 953
+        width: 105
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b1842d8c6dab4bf0800000000000000
+      internalID: -338986665200287305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_3"
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1017
+        width: 55
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c07338262432830800000000000000
+      internalID: 4045149881184488469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_4"
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 991
+        width: 49
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b21f292dcde17c00800000000000000
+      internalID: 896759266238468792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_5"
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 936
+        width: 107
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ddff04364175be0800000000000000
+      internalID: -1488698735297831608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_6"
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 978
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b93e2139fb838c0800000000000000
+      internalID: -4019252029030163647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_7"
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 952
+        width: 39
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14724ac99386d5f20800000000000000
+      internalID: 3412998689267132225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_8"
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 994
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e1da4ce9316bd40800000000000000
+      internalID: 5599684759307230794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_9"
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 980
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52152df7d665eefe0800000000000000
+      internalID: -1157893025891725019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_10"
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 972
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef2ee8fb4f5db0d0800000000000000
+      internalID: -3405460963318681626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_11"
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 957
+        width: 35
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b8ef786746d0380800000000000000
+      internalID: -9003429619793229038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_12"
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 905
+        width: 63
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5b9f53bc24e65b0800000000000000
+      internalID: -5373283864855071295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_13"
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 942
+        width: 47
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454e8fe5f18219dc0800000000000000
+      internalID: -3634079309108812716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_14"
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 980
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a97615552e0259120800000000000000
+      internalID: 2419876531247605658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_15"
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 978
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d97510cb5253fa10800000000000000
+      internalID: 1941986418344950230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_16"
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 969
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da62eb99f446f430800000000000000
+      internalID: 3816313573095926483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_17"
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 960
+        width: 13
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eba7b2de208f2410800000000000000
+      internalID: 1454522143256062951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_18"
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 941
+        width: 67
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d1fd5905907b750800000000000000
+      internalID: 6320530843754241306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_19"
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 941
+        width: 37
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be248f0f0fb89600800000000000000
+      internalID: 475339832093322936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_20"
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 962
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b372b77dc5c85b70800000000000000
+      internalID: 8888071350882825142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_21"
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 972
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b713d8cf4a39c1bd0800000000000000
+      internalID: -2658087343234403973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_22"
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 958
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d0e687c043febc00800000000000000
+      internalID: 918438833581121745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_23"
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 950
+        width: 33
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e36e41934f00800800000000000000
+      internalID: 576729278304370262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_24"
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 962
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a88056e09fe13e0800000000000000
+      internalID: -2080952137578673512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_25"
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 0
+        width: 1307
+        height: 955
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a59c1a016599de0800000000000000
+      internalID: -1325933985850107277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_26"
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 932
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5abb021f567e0d4c0800000000000000
+      internalID: -4264654422096692315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_27"
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 941
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899d13bc76927c3c0800000000000000
+      internalID: -4339454190180771432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_28"
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 926
+        width: 42
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd104fd887b0f570800000000000000
+      internalID: 8498494295337082317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_29"
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 744
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39d9081caa5880d0800000000000000
+      internalID: -3420384221803718339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_30"
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 750
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599f0f95c7df52770800000000000000
+      internalID: 8585546975178455445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_31"
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 709
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9777154794dc69160800000000000000
+      internalID: 7032033583553410937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_32"
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 665
+        width: 38
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c6d8ac666275a00800000000000000
+      internalID: 745106486279892023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_33"
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 448
+        width: 23
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27213b168c599f110800000000000000
+      internalID: 1295231055710851698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_34"
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 410
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb9c4a3949fcbbc0800000000000000
+      internalID: -3765861095482549322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_35"
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 410
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 425913d339fc8e0d0800000000000000
+      internalID: -3393234087929866972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_36"
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 388
+        width: 25
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0e4b2d0f370d3c0800000000000000
+      internalID: -4336838962993372953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_37"
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 373
+        width: 16
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df4523cd075fd970800000000000000
+      internalID: 8781833515015950296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_38"
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 354
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624338d2c56b06470800000000000000
+      internalID: 8385903013180683302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_39"
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 339
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac33d4b3deedec00800000000000000
+      internalID: 931663290974813346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_40"
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 290
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61d937dbbbaad2d40800000000000000
+      internalID: 5561288838186507542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_41"
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 166
+        width: 41
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a8c1fd2d5af7b30800000000000000
+      internalID: 4287327695384906287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_42"
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 204
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c296ec83bbab56080800000000000000
+      internalID: -9194737750932297428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_43"
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 120
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a8394d7f6aa43ce0800000000000000
+      internalID: -1426327786149562206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_44"
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 109
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a1706771e06da70800000000000000
+      internalID: 8851277611570502170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_45"
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 99
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee07dc86c8ec363d0800000000000000
+      internalID: -3214498606563364626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_46"
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 86
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2c05d91d2cf5460800000000000000
+      internalID: 7232713732123575009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_47"
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 68
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac4e742b492fc5820800000000000000
+      internalID: 2908466179834635466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_48"
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 70
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eaf4b1ba90332220800000000000000
+      internalID: 2459863262438947553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_49"
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 39
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849bc662eb50946f0800000000000000
+      internalID: -700021952832816824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_50"
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 29
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3f8e9e02ed157d0800000000000000
+      internalID: -2931317649496804383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xCDcone de Porta Aberta em Branco_51"
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 0
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f226d4a438a6745b0800000000000000
+      internalID: -5384217717378293201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "\xCDcone de Porta Aberta em Branco_0": 4911131154100253388
+      "\xCDcone de Porta Aberta em Branco_1": -1635607166160224632
+      "\xCDcone de Porta Aberta em Branco_10": -3405460963318681626
+      "\xCDcone de Porta Aberta em Branco_11": -9003429619793229038
+      "\xCDcone de Porta Aberta em Branco_12": -5373283864855071295
+      "\xCDcone de Porta Aberta em Branco_13": -3634079309108812716
+      "\xCDcone de Porta Aberta em Branco_14": 2419876531247605658
+      "\xCDcone de Porta Aberta em Branco_15": 1941986418344950230
+      "\xCDcone de Porta Aberta em Branco_16": 3816313573095926483
+      "\xCDcone de Porta Aberta em Branco_17": 1454522143256062951
+      "\xCDcone de Porta Aberta em Branco_18": 6320530843754241306
+      "\xCDcone de Porta Aberta em Branco_19": 475339832093322936
+      "\xCDcone de Porta Aberta em Branco_2": -338986665200287305
+      "\xCDcone de Porta Aberta em Branco_20": 8888071350882825142
+      "\xCDcone de Porta Aberta em Branco_21": -2658087343234403973
+      "\xCDcone de Porta Aberta em Branco_22": 918438833581121745
+      "\xCDcone de Porta Aberta em Branco_23": 576729278304370262
+      "\xCDcone de Porta Aberta em Branco_24": -2080952137578673512
+      "\xCDcone de Porta Aberta em Branco_25": -1325933985850107277
+      "\xCDcone de Porta Aberta em Branco_26": -4264654422096692315
+      "\xCDcone de Porta Aberta em Branco_27": -4339454190180771432
+      "\xCDcone de Porta Aberta em Branco_28": 8498494295337082317
+      "\xCDcone de Porta Aberta em Branco_29": -3420384221803718339
+      "\xCDcone de Porta Aberta em Branco_3": 4045149881184488469
+      "\xCDcone de Porta Aberta em Branco_30": 8585546975178455445
+      "\xCDcone de Porta Aberta em Branco_31": 7032033583553410937
+      "\xCDcone de Porta Aberta em Branco_32": 745106486279892023
+      "\xCDcone de Porta Aberta em Branco_33": 1295231055710851698
+      "\xCDcone de Porta Aberta em Branco_34": -3765861095482549322
+      "\xCDcone de Porta Aberta em Branco_35": -3393234087929866972
+      "\xCDcone de Porta Aberta em Branco_36": -4336838962993372953
+      "\xCDcone de Porta Aberta em Branco_37": 8781833515015950296
+      "\xCDcone de Porta Aberta em Branco_38": 8385903013180683302
+      "\xCDcone de Porta Aberta em Branco_39": 931663290974813346
+      "\xCDcone de Porta Aberta em Branco_4": 896759266238468792
+      "\xCDcone de Porta Aberta em Branco_40": 5561288838186507542
+      "\xCDcone de Porta Aberta em Branco_41": 4287327695384906287
+      "\xCDcone de Porta Aberta em Branco_42": -9194737750932297428
+      "\xCDcone de Porta Aberta em Branco_43": -1426327786149562206
+      "\xCDcone de Porta Aberta em Branco_44": 8851277611570502170
+      "\xCDcone de Porta Aberta em Branco_45": -3214498606563364626
+      "\xCDcone de Porta Aberta em Branco_46": 7232713732123575009
+      "\xCDcone de Porta Aberta em Branco_47": 2908466179834635466
+      "\xCDcone de Porta Aberta em Branco_48": 2459863262438947553
+      "\xCDcone de Porta Aberta em Branco_49": -700021952832816824
+      "\xCDcone de Porta Aberta em Branco_5": -1488698735297831608
+      "\xCDcone de Porta Aberta em Branco_50": -2931317649496804383
+      "\xCDcone de Porta Aberta em Branco_51": -5384217717378293201
+      "\xCDcone de Porta Aberta em Branco_6": -4019252029030163647
+      "\xCDcone de Porta Aberta em Branco_7": 3412998689267132225
+      "\xCDcone de Porta Aberta em Branco_8": 5599684759307230794
+      "\xCDcone de Porta Aberta em Branco_9": -1157893025891725019
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 49f619f02a0da0041bd3341dec452e27, type: 3}
+  m_Name: nota1
+  m_EditorClassIdentifier: Assembly-CSharp::InspectableItemData
+  itemId: nota_gavetinha
+  itemName: Nota 1
+  frontImage: {fileID: -4643352894848843801, guid: f54fa316364e6da47b215e23c3107a3e, type: 3}
+  frontText: "Posi\xE7\xE3o"
+  backImage: {fileID: -6520784060787785493, guid: 79aa4ca083045824fb98aa667aa7066c, type: 3}
+  backText: 'CC - 6
+
+    "(hg)oolmkkimn"'

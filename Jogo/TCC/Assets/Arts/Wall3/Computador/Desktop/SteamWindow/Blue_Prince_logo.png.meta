@@ -1,0 +1,3770 @@
+fileFormatVersion: 2
+guid: fdd72086ce162dd4db6b6821b7c188e3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1147505009083586104
+    second: Blue_Prince_logo_0
+  - first:
+      213: -5404804419000834475
+    second: Blue_Prince_logo_1
+  - first:
+      213: -9201118692134029223
+    second: Blue_Prince_logo_2
+  - first:
+      213: -942855859848201245
+    second: Blue_Prince_logo_3
+  - first:
+      213: -5987678967670905133
+    second: Blue_Prince_logo_4
+  - first:
+      213: -6111046841758172939
+    second: Blue_Prince_logo_5
+  - first:
+      213: 6026816644059252773
+    second: Blue_Prince_logo_6
+  - first:
+      213: 8209790434645764362
+    second: Blue_Prince_logo_7
+  - first:
+      213: -1833473267428209313
+    second: Blue_Prince_logo_8
+  - first:
+      213: 6704745613406755644
+    second: Blue_Prince_logo_9
+  - first:
+      213: -7963787907788612400
+    second: Blue_Prince_logo_10
+  - first:
+      213: 1193817033170200466
+    second: Blue_Prince_logo_11
+  - first:
+      213: -2197061180127281889
+    second: Blue_Prince_logo_12
+  - first:
+      213: 6705025858286150701
+    second: Blue_Prince_logo_13
+  - first:
+      213: 4248283582391040397
+    second: Blue_Prince_logo_14
+  - first:
+      213: -2114259893042138828
+    second: Blue_Prince_logo_15
+  - first:
+      213: 8865580341280752820
+    second: Blue_Prince_logo_16
+  - first:
+      213: -6136012057466152692
+    second: Blue_Prince_logo_17
+  - first:
+      213: -8714651918934078915
+    second: Blue_Prince_logo_18
+  - first:
+      213: -2956468418312316578
+    second: Blue_Prince_logo_19
+  - first:
+      213: -6545492038261175718
+    second: Blue_Prince_logo_20
+  - first:
+      213: -7337253980799494282
+    second: Blue_Prince_logo_21
+  - first:
+      213: 3821220381917593576
+    second: Blue_Prince_logo_22
+  - first:
+      213: -3304901038985711157
+    second: Blue_Prince_logo_23
+  - first:
+      213: 5302510334003656959
+    second: Blue_Prince_logo_24
+  - first:
+      213: 7486224692219785504
+    second: Blue_Prince_logo_25
+  - first:
+      213: -4749407699847881134
+    second: Blue_Prince_logo_26
+  - first:
+      213: 427929581704099704
+    second: Blue_Prince_logo_27
+  - first:
+      213: 7949653803260634820
+    second: Blue_Prince_logo_28
+  - first:
+      213: 1027593285988480728
+    second: Blue_Prince_logo_29
+  - first:
+      213: -1150434482712904489
+    second: Blue_Prince_logo_30
+  - first:
+      213: -2934340566835601473
+    second: Blue_Prince_logo_31
+  - first:
+      213: 7262432955987308327
+    second: Blue_Prince_logo_32
+  - first:
+      213: -3345376390892227254
+    second: Blue_Prince_logo_33
+  - first:
+      213: -8962837366907133565
+    second: Blue_Prince_logo_34
+  - first:
+      213: 2633006054585624970
+    second: Blue_Prince_logo_35
+  - first:
+      213: 6044981432437288881
+    second: Blue_Prince_logo_36
+  - first:
+      213: -8522262024924646542
+    second: Blue_Prince_logo_37
+  - first:
+      213: 3432970505546100878
+    second: Blue_Prince_logo_38
+  - first:
+      213: 2609287257403228863
+    second: Blue_Prince_logo_39
+  - first:
+      213: 3775366327695215514
+    second: Blue_Prince_logo_40
+  - first:
+      213: -4842203792045682851
+    second: Blue_Prince_logo_41
+  - first:
+      213: 2332859118688721220
+    second: Blue_Prince_logo_42
+  - first:
+      213: -1233493082427348763
+    second: Blue_Prince_logo_43
+  - first:
+      213: -1157087241193682845
+    second: Blue_Prince_logo_44
+  - first:
+      213: 7568810246882260623
+    second: Blue_Prince_logo_45
+  - first:
+      213: 8643815395294749125
+    second: Blue_Prince_logo_46
+  - first:
+      213: 7935024382451516465
+    second: Blue_Prince_logo_47
+  - first:
+      213: -8611110156074548876
+    second: Blue_Prince_logo_48
+  - first:
+      213: -395824655354838783
+    second: Blue_Prince_logo_49
+  - first:
+      213: -674317740731886449
+    second: Blue_Prince_logo_50
+  - first:
+      213: -3134014978962151948
+    second: Blue_Prince_logo_51
+  - first:
+      213: 7599999940383502154
+    second: Blue_Prince_logo_52
+  - first:
+      213: 6309545148276356181
+    second: Blue_Prince_logo_53
+  - first:
+      213: 3074824734652460801
+    second: Blue_Prince_logo_54
+  - first:
+      213: -2443500365223195695
+    second: Blue_Prince_logo_55
+  - first:
+      213: 1523123499944606212
+    second: Blue_Prince_logo_56
+  - first:
+      213: -7498764056999458078
+    second: Blue_Prince_logo_57
+  - first:
+      213: -3591261886069414717
+    second: Blue_Prince_logo_58
+  - first:
+      213: 3265195724950092531
+    second: Blue_Prince_logo_59
+  - first:
+      213: 437981392946392828
+    second: Blue_Prince_logo_60
+  - first:
+      213: 2353390619147263651
+    second: Blue_Prince_logo_61
+  - first:
+      213: 1449950010777625395
+    second: Blue_Prince_logo_62
+  - first:
+      213: -7353136709020395575
+    second: Blue_Prince_logo_63
+  - first:
+      213: 775361937716199585
+    second: Blue_Prince_logo_64
+  - first:
+      213: -1273732071061676683
+    second: Blue_Prince_logo_65
+  - first:
+      213: 6078325612757380563
+    second: Blue_Prince_logo_66
+  - first:
+      213: 6151942239818463713
+    second: Blue_Prince_logo_67
+  - first:
+      213: 9156504866687460455
+    second: Blue_Prince_logo_68
+  - first:
+      213: -4283876063648980629
+    second: Blue_Prince_logo_69
+  - first:
+      213: 1085696170414775327
+    second: Blue_Prince_logo_70
+  - first:
+      213: 8184107786616870890
+    second: Blue_Prince_logo_71
+  - first:
+      213: 5306619317597258865
+    second: Blue_Prince_logo_72
+  - first:
+      213: -9200211914588646274
+    second: Blue_Prince_logo_73
+  - first:
+      213: -2609279803250074732
+    second: Blue_Prince_logo_74
+  - first:
+      213: 3592141982164385018
+    second: Blue_Prince_logo_75
+  - first:
+      213: -2235362482170452190
+    second: Blue_Prince_logo_76
+  - first:
+      213: 5094909959220373974
+    second: Blue_Prince_logo_77
+  - first:
+      213: 5444261784966645905
+    second: Blue_Prince_logo_78
+  - first:
+      213: -794619011574098647
+    second: Blue_Prince_logo_79
+  - first:
+      213: 5707721278715185870
+    second: Blue_Prince_logo_80
+  - first:
+      213: 3197257217930386153
+    second: Blue_Prince_logo_81
+  - first:
+      213: 531519484854440232
+    second: Blue_Prince_logo_82
+  - first:
+      213: 8936181025366550375
+    second: Blue_Prince_logo_83
+  - first:
+      213: -5511351971429542426
+    second: Blue_Prince_logo_84
+  - first:
+      213: 5552701603100297168
+    second: Blue_Prince_logo_85
+  - first:
+      213: -7002384638248482246
+    second: Blue_Prince_logo_86
+  - first:
+      213: -6995259372552248956
+    second: Blue_Prince_logo_87
+  - first:
+      213: -5753282729954885618
+    second: Blue_Prince_logo_88
+  - first:
+      213: 3477174875387699494
+    second: Blue_Prince_logo_89
+  - first:
+      213: 4003270665164055676
+    second: Blue_Prince_logo_90
+  - first:
+      213: 8627199773955281510
+    second: Blue_Prince_logo_91
+  - first:
+      213: 4473232579847307086
+    second: Blue_Prince_logo_92
+  - first:
+      213: -4986066108018436181
+    second: Blue_Prince_logo_93
+  - first:
+      213: -2500758844219020553
+    second: Blue_Prince_logo_94
+  - first:
+      213: 491445004725426626
+    second: Blue_Prince_logo_95
+  - first:
+      213: -9209913513733247475
+    second: Blue_Prince_logo_96
+  - first:
+      213: 5390669789075524799
+    second: Blue_Prince_logo_97
+  - first:
+      213: -3897427801381745706
+    second: Blue_Prince_logo_98
+  - first:
+      213: 6923854546679612431
+    second: Blue_Prince_logo_99
+  - first:
+      213: -126632341318635602
+    second: Blue_Prince_logo_100
+  - first:
+      213: -9938273704703131
+    second: Blue_Prince_logo_101
+  - first:
+      213: 2686117576061116600
+    second: Blue_Prince_logo_102
+  - first:
+      213: -6521754463793325679
+    second: Blue_Prince_logo_103
+  - first:
+      213: 6612684421764279280
+    second: Blue_Prince_logo_104
+  - first:
+      213: -4151655216430715028
+    second: Blue_Prince_logo_105
+  - first:
+      213: 1267194930388126618
+    second: Blue_Prince_logo_106
+  - first:
+      213: 5200923701923774126
+    second: Blue_Prince_logo_107
+  - first:
+      213: 530835998852295628
+    second: Blue_Prince_logo_108
+  - first:
+      213: 2895952916510859577
+    second: Blue_Prince_logo_109
+  - first:
+      213: -2789368790963547852
+    second: Blue_Prince_logo_110
+  - first:
+      213: -2786934426283759138
+    second: Blue_Prince_logo_111
+  - first:
+      213: -3823589508616695202
+    second: Blue_Prince_logo_112
+  - first:
+      213: 6414673102842729897
+    second: Blue_Prince_logo_113
+  - first:
+      213: -6432328147854761054
+    second: Blue_Prince_logo_114
+  - first:
+      213: 3968576179806898337
+    second: Blue_Prince_logo_115
+  - first:
+      213: 7775445889942948149
+    second: Blue_Prince_logo_116
+  - first:
+      213: 5777710539045376005
+    second: Blue_Prince_logo_117
+  - first:
+      213: 3754596749163132886
+    second: Blue_Prince_logo_118
+  - first:
+      213: 2944261484926672495
+    second: Blue_Prince_logo_119
+  - first:
+      213: -5180427056135992577
+    second: Blue_Prince_logo_120
+  - first:
+      213: -312431198217440601
+    second: Blue_Prince_logo_121
+  - first:
+      213: 6465122813411341710
+    second: Blue_Prince_logo_122
+  - first:
+      213: -6184324620958869033
+    second: Blue_Prince_logo_123
+  - first:
+      213: -4378185209403544423
+    second: Blue_Prince_logo_124
+  - first:
+      213: 6242843691963745283
+    second: Blue_Prince_logo_125
+  - first:
+      213: 2979013150855036643
+    second: Blue_Prince_logo_126
+  - first:
+      213: -186785028258460552
+    second: Blue_Prince_logo_127
+  - first:
+      213: 1881894937501198720
+    second: Blue_Prince_logo_128
+  - first:
+      213: 6894695776642946053
+    second: Blue_Prince_logo_129
+  - first:
+      213: 710532906875004863
+    second: Blue_Prince_logo_130
+  - first:
+      213: 1945864780270821551
+    second: Blue_Prince_logo_131
+  - first:
+      213: -5906660431134730529
+    second: Blue_Prince_logo_132
+  - first:
+      213: -4577610913762262149
+    second: Blue_Prince_logo_133
+  - first:
+      213: -3871323875212936339
+    second: Blue_Prince_logo_134
+  - first:
+      213: 6695922421800334638
+    second: Blue_Prince_logo_135
+  - first:
+      213: 3264244605607215571
+    second: Blue_Prince_logo_136
+  - first:
+      213: -4770842857717411633
+    second: Blue_Prince_logo_137
+  - first:
+      213: -7638085042139717530
+    second: Blue_Prince_logo_138
+  - first:
+      213: -6301643764523786008
+    second: Blue_Prince_logo_139
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Blue_Prince_logo_0
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1223
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c96793264e3310f0800000000000000
+      internalID: -1147505009083586104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_1
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 1243
+        width: 32
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5566efc44074ef4b0800000000000000
+      internalID: -5404804419000834475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_2
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 1197
+        width: 57
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 958f4239c4f0f4080800000000000000
+      internalID: -9201118692134029223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_3
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 1205
+        width: 112
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb3a57479d4ae2f0800000000000000
+      internalID: -942855859848201245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_4
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 1240
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d6e5e6f3bd77eca0800000000000000
+      internalID: -5987678967670905133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_5
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1221
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f83b3f6643313ba0800000000000000
+      internalID: -6111046841758172939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_6
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 1207
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528409b6ecd83a350800000000000000
+      internalID: 6026816644059252773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_7
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 1189
+        width: 48
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09e57927e80fe170800000000000000
+      internalID: 8209790434645764362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_8
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 1227
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d44c507c13e86e0800000000000000
+      internalID: -1833473267428209313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_9
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 1203
+        width: 61
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3bd774bc9a0c0d50800000000000000
+      internalID: 6704745613406755644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_10
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 1181
+        width: 74
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc55b18711fa7190800000000000000
+      internalID: -7963787907788612400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_11
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 1195
+        width: 55
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 297abec344a419010800000000000000
+      internalID: 1193817033170200466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1156
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d76b84f787281e0800000000000000
+      internalID: -2197061180127281889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_13
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1221
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2464fc4e790d0d50800000000000000
+      internalID: 6705025858286150701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_14
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1197
+        width: 50
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89ba89e86fe4fa30800000000000000
+      internalID: 4248283582391040397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_15
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 1215
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4313e5044d3a8a2e0800000000000000
+      internalID: -2114259893042138828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_16
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1221
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4c9b9395ed80b70800000000000000
+      internalID: 8865580341280752820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_17
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 1221
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0957313b8188daa0800000000000000
+      internalID: -6136012057466152692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_18
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1226
+        width: 43
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a02ce70465f0780800000000000000
+      internalID: -8714651918934078915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_19
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 1189
+        width: 65
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5955d833a388f6d0800000000000000
+      internalID: -2956468418312316578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_20
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 1215
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a8b43bbadb925a0800000000000000
+      internalID: -6545492038261175718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_21
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 1211
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67710aff066dc2a90800000000000000
+      internalID: -7337253980799494282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_22
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 1134
+        width: 52
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef3ea011b3b70530800000000000000
+      internalID: 3821220381917593576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_23
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 1211
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc1ff61e302a222d0800000000000000
+      internalID: -3304901038985711157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_24
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1156
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff8302c0e0d469940800000000000000
+      internalID: 5302510334003656959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_25
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1191
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021b480a1b964e760800000000000000
+      internalID: 7486224692219785504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_26
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1191
+        width: 35
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25edf054cd6b61eb0800000000000000
+      internalID: -4749407699847881134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_27
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 1173
+        width: 51
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877ba52ffaf40f500800000000000000
+      internalID: 427929581704099704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_28
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 1117
+        width: 20
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c6eea6d308d25e60800000000000000
+      internalID: 7949653803260634820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_29
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1162
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d67be036aeb24e00800000000000000
+      internalID: 1027593285988480728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_30
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 0
+        width: 1039
+        height: 1174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc7988eee5d800f0800000000000000
+      internalID: -1150434482712904489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_31
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 1144
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfdebf1dc02747d0800000000000000
+      internalID: -2934340566835601473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_32
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1157
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72fa6b2ab4859c460800000000000000
+      internalID: 7262432955987308327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_33
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 1140
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a45f3e4a5e5d291d0800000000000000
+      internalID: -3345376390892227254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_34
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 1162
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38127e5e6ea9d9380800000000000000
+      internalID: -8962837366907133565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_35
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 1162
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89670f6e015a8420800000000000000
+      internalID: 2633006054585624970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_36
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 1146
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bfa14ac59614e350800000000000000
+      internalID: 6044981432437288881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_37
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 1092
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273b09957d7dab980800000000000000
+      internalID: -8522262024924646542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_38
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 1056
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80f7737c7c54af20800000000000000
+      internalID: 3432970505546100878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_39
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 1062
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2097e9fec063420800000000000000
+      internalID: 2609287257403228863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_40
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 1044
+        width: 73
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b8e3b1cabc46430800000000000000
+      internalID: 3775366327695215514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_41
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1020
+        width: 61
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f41156e490dccb0800000000000000
+      internalID: -4842203792045682851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_42
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 1043
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 449d878220bff5020800000000000000
+      internalID: 2332859118688721220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_43
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 1028
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e8240da390c1eee0800000000000000
+      internalID: -1233493082427348763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1014
+        width: 6
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368838ed84331ffe0800000000000000
+      internalID: -1157087241193682845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_45
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 1010
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86f0c971d0d90960800000000000000
+      internalID: 7568810246882260623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_46
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 930
+        width: 49
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1a89c1e4005f770800000000000000
+      internalID: 8643815395294749125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_47
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 547
+        width: 6
+        height: 442
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134061062aede1e60800000000000000
+      internalID: 7935024382451516465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_48
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 980
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4710b69cfe03f7880800000000000000
+      internalID: -8611110156074548876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 891
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 101cb38b29fb18af0800000000000000
+      internalID: -395824655354838783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 495
+        width: 49
+        height: 383
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f849ee5669754a6f0800000000000000
+      internalID: -674317740731886449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 797
+        width: 5
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f5253a3bfdb184d0800000000000000
+      internalID: -3134014978962151948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_52
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 948
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f6c83edaf987960800000000000000
+      internalID: 7599999940383502154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_53
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 755
+        width: 59
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5543d4902e1009750800000000000000
+      internalID: 6309545148276356181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 472
+        width: 7
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f6b871ec8fbaa20800000000000000
+      internalID: 3074824734652460801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_55
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 294
+        width: 33
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db85523d51f61ed0800000000000000
+      internalID: -2443500365223195695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_56
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 391
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a7f3bd0c8332510800000000000000
+      internalID: 1523123499944606212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_57
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 375
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea841002d90fe790800000000000000
+      internalID: -7498764056999458078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_58
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 440
+        width: 39
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4ee698756492ec0800000000000000
+      internalID: -3591261886069414717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_59
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 407
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa36cb463e405d20800000000000000
+      internalID: 3265195724950092531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_60
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 489
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfeecc0a1c5041600800000000000000
+      internalID: 437981392946392828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_61
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 409
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae5200ac4ce8a020800000000000000
+      internalID: 2353390619147263651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_62
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 503
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33369764ad14f1410800000000000000
+      internalID: 1449950010777625395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_63
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 262
+        width: 6
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c754f92f1964f990800000000000000
+      internalID: -7353136709020395575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_64
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 361
+        width: 63
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0cee50393a2ca00800000000000000
+      internalID: 775361937716199585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_65
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 278
+        width: 5
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d985d0e6bc25ee0800000000000000
+      internalID: -1273732071061676683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_66
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 310
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ddef81c0fc8a5450800000000000000
+      internalID: 6078325612757380563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_67
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 296
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9b91b6fd6106550800000000000000
+      internalID: 6151942239818463713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_68
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 85
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764aa0bb9a0721f70800000000000000
+      internalID: 9156504866687460455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_69
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 239
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b616764ca6d9c84c0800000000000000
+      internalID: -4283876063648980629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_70
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 240
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c139b2aea211f00800000000000000
+      internalID: 1085696170414775327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_71
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 217
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae79ec0bbaac39170800000000000000
+      internalID: 8184107786616870890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_72
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 210
+        width: 10
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1744c975726e4a940800000000000000
+      internalID: 5306619317597258865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_73
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 196
+        width: 48
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7490ac2208425080800000000000000
+      internalID: -9200211914588646274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_74
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 199
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b9dafe7d9f9cbd0800000000000000
+      internalID: -2609279803250074732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_75
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 124
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afcfcadc91ad9d130800000000000000
+      internalID: 3592141982164385018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_76
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 142
+        width: 28
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227aef97aa56af0e0800000000000000
+      internalID: -2235362482170452190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_77
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 142
+        width: 42
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d92ee92d91c4b640800000000000000
+      internalID: 5094909959220373974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_78
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 47
+        width: 5
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 198cb2d9f37ed8b40800000000000000
+      internalID: 5444261784966645905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_79
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 38
+        width: 63
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9259a531832f8f4f0800000000000000
+      internalID: -794619011574098647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_80
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 81
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecac1ce1346e53f40800000000000000
+      internalID: 5707721278715185870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_81
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 101
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea5b4aff70fe5c20800000000000000
+      internalID: 3197257217930386153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_82
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 103
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82192f5c726506700800000000000000
+      internalID: 531519484854440232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_83
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 93
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7672f81fb41b30c70800000000000000
+      internalID: 8936181025366550375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_84
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 79
+        width: 40
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e51bc6159eb383b0800000000000000
+      internalID: -5511351971429542426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_85
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 97
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7098440b82f0d40800000000000000
+      internalID: 5552701603100297168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_86
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 73
+        width: 63
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a0c80954882de90800000000000000
+      internalID: -7002384638248482246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_87
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 101
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4812d43c9a8dbee90800000000000000
+      internalID: -6995259372552248956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_88
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 107
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0046acd6db3820b0800000000000000
+      internalID: -5753282729954885618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_89
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 77
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621a5655028614030800000000000000
+      internalID: 3477174875387699494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_90
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 78
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7468d0b5797e8730800000000000000
+      internalID: 4003270665164055676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_91
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 77
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6625fec4c78f9b770800000000000000
+      internalID: 8627199773955281510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_92
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 87
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4fb087c45d141e30800000000000000
+      internalID: 4473232579847307086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_93
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 83
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba752f4ca4fedcab0800000000000000
+      internalID: -4986066108018436181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_94
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 81
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7faa86da4158b4dd0800000000000000
+      internalID: -2500758844219020553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_95
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 79
+        width: 41
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c99c45c0a6f1d600800000000000000
+      internalID: 491445004725426626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_96
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 70
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e2cd99470df2080800000000000000
+      internalID: -9209913513733247475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_97
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 83
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbcc647bc918fca40800000000000000
+      internalID: 5390669789075524799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_98
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 81
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dbc8e8601e89e9c0800000000000000
+      internalID: -3897427801381745706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_99
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 85
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04cf4ba609761060800000000000000
+      internalID: 6923854546679612431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_100
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 81
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaf60a67e8c1e3ef0800000000000000
+      internalID: -126632341318635602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_101
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 74
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b86265131bcdff0800000000000000
+      internalID: -9938273704703131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_102
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 86
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b06e0a24b1074520800000000000000
+      internalID: 2686117576061116600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_103
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 87
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199d7417ed21e75a0800000000000000
+      internalID: -6521754463793325679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_104
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 79
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbe4033279f4cb50800000000000000
+      internalID: 6612684421764279280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_105
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 79
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6fefbab39b5266c0800000000000000
+      internalID: -4151655216430715028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_106
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 69
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9bc5f6431bf59110800000000000000
+      internalID: 1267194930388126618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_107
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 65
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae731d1d846d2840800000000000000
+      internalID: 5200923701923774126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_108
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 63
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccba4994788ed5700800000000000000
+      internalID: 530835998852295628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_109
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 67
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 931e2ea85dd703820800000000000000
+      internalID: 2895952916510859577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_110
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 41
+        width: 55
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4319e030ddb2a49d0800000000000000
+      internalID: -2789368790963547852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_111
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 35
+        width: 48
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9ac05b7e1d259d0800000000000000
+      internalID: -2786934426283759138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_112
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 31
+        width: 51
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e52ddf3a991efeac0800000000000000
+      internalID: -3823589508616695202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_113
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 31
+        width: 143
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5913d533f750950800000000000000
+      internalID: 6414673102842729897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_114
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 51
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3ee5421a7cbb6a0800000000000000
+      internalID: -6432328147854761054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_115
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 59
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a887755207331730800000000000000
+      internalID: 3968576179806898337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_116
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 20
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 539025047dee7eb60800000000000000
+      internalID: 7775445889942948149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_117
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 38
+        width: 51
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50094d6af1d8e2050800000000000000
+      internalID: 5777710539045376005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_118
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 49
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d774b4c9d10b1430800000000000000
+      internalID: 3754596749163132886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_119
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 47
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e1bee983e1cd820800000000000000
+      internalID: 2944261484926672495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_120
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 49
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa013e1a0d6b18b0800000000000000
+      internalID: -5180427056135992577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_121
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 39
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2ff750b750aabf0800000000000000
+      internalID: -312431198217440601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_122
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 37
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8538a2f1fab8b950800000000000000
+      internalID: 6465122813411341710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_123
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 49
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d95b00f58ddc2aa0800000000000000
+      internalID: -6184324620958869033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_124
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 21
+        width: 54
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ce1a8afbf8d33c0800000000000000
+      internalID: -4378185209403544423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_125
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 29
+        width: 47
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30489c7034903a650800000000000000
+      internalID: 6242843691963745283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_126
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 53
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee7eed5da4975920800000000000000
+      internalID: 2979013150855036643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_127
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 23
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87c0b45a108686df0800000000000000
+      internalID: -186785028258460552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_128
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 7
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0896d569975dd1a10800000000000000
+      internalID: 1881894937501198720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_129
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 39
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50450397741eeaf50800000000000000
+      internalID: 6894695776642946053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_130
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 33
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7a28b0ae15cd900800000000000000
+      internalID: 710532906875004863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_131
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 37
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa06cf045b9110b10800000000000000
+      internalID: 1945864780270821551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_132
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 31
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6db59f1a3570ea0800000000000000
+      internalID: -5906660431134730529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_133
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 33
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73cf3d802f0970c0800000000000000
+      internalID: -4577610913762262149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_134
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 27
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6bb177527b464ac0800000000000000
+      internalID: -3871323875212936339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_135
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 0
+        width: 102
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e257bf257f1bcec50800000000000000
+      internalID: 6695922421800334638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_136
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 12
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d104319c2dec4d20800000000000000
+      internalID: 3264244605607215571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_137
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 0
+        width: 80
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc05b8aa2bf8acdb0800000000000000
+      internalID: -4770842857717411633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_138
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 43
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660a90b5f12100690800000000000000
+      internalID: -7638085042139717530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Prince_logo_139
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 0
+        width: 35
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0218a32601c88a0800000000000000
+      internalID: -6301643764523786008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Blue_Prince_logo_0: -1147505009083586104
+      Blue_Prince_logo_1: -5404804419000834475
+      Blue_Prince_logo_10: -7963787907788612400
+      Blue_Prince_logo_100: -126632341318635602
+      Blue_Prince_logo_101: -9938273704703131
+      Blue_Prince_logo_102: 2686117576061116600
+      Blue_Prince_logo_103: -6521754463793325679
+      Blue_Prince_logo_104: 6612684421764279280
+      Blue_Prince_logo_105: -4151655216430715028
+      Blue_Prince_logo_106: 1267194930388126618
+      Blue_Prince_logo_107: 5200923701923774126
+      Blue_Prince_logo_108: 530835998852295628
+      Blue_Prince_logo_109: 2895952916510859577
+      Blue_Prince_logo_11: 1193817033170200466
+      Blue_Prince_logo_110: -2789368790963547852
+      Blue_Prince_logo_111: -2786934426283759138
+      Blue_Prince_logo_112: -3823589508616695202
+      Blue_Prince_logo_113: 6414673102842729897
+      Blue_Prince_logo_114: -6432328147854761054
+      Blue_Prince_logo_115: 3968576179806898337
+      Blue_Prince_logo_116: 7775445889942948149
+      Blue_Prince_logo_117: 5777710539045376005
+      Blue_Prince_logo_118: 3754596749163132886
+      Blue_Prince_logo_119: 2944261484926672495
+      Blue_Prince_logo_12: -2197061180127281889
+      Blue_Prince_logo_120: -5180427056135992577
+      Blue_Prince_logo_121: -312431198217440601
+      Blue_Prince_logo_122: 6465122813411341710
+      Blue_Prince_logo_123: -6184324620958869033
+      Blue_Prince_logo_124: -4378185209403544423
+      Blue_Prince_logo_125: 6242843691963745283
+      Blue_Prince_logo_126: 2979013150855036643
+      Blue_Prince_logo_127: -186785028258460552
+      Blue_Prince_logo_128: 1881894937501198720
+      Blue_Prince_logo_129: 6894695776642946053
+      Blue_Prince_logo_13: 6705025858286150701
+      Blue_Prince_logo_130: 710532906875004863
+      Blue_Prince_logo_131: 1945864780270821551
+      Blue_Prince_logo_132: -5906660431134730529
+      Blue_Prince_logo_133: -4577610913762262149
+      Blue_Prince_logo_134: -3871323875212936339
+      Blue_Prince_logo_135: 6695922421800334638
+      Blue_Prince_logo_136: 3264244605607215571
+      Blue_Prince_logo_137: -4770842857717411633
+      Blue_Prince_logo_138: -7638085042139717530
+      Blue_Prince_logo_139: -6301643764523786008
+      Blue_Prince_logo_14: 4248283582391040397
+      Blue_Prince_logo_15: -2114259893042138828
+      Blue_Prince_logo_16: 8865580341280752820
+      Blue_Prince_logo_17: -6136012057466152692
+      Blue_Prince_logo_18: -8714651918934078915
+      Blue_Prince_logo_19: -2956468418312316578
+      Blue_Prince_logo_2: -9201118692134029223
+      Blue_Prince_logo_20: -6545492038261175718
+      Blue_Prince_logo_21: -7337253980799494282
+      Blue_Prince_logo_22: 3821220381917593576
+      Blue_Prince_logo_23: -3304901038985711157
+      Blue_Prince_logo_24: 5302510334003656959
+      Blue_Prince_logo_25: 7486224692219785504
+      Blue_Prince_logo_26: -4749407699847881134
+      Blue_Prince_logo_27: 427929581704099704
+      Blue_Prince_logo_28: 7949653803260634820
+      Blue_Prince_logo_29: 1027593285988480728
+      Blue_Prince_logo_3: -942855859848201245
+      Blue_Prince_logo_30: -1150434482712904489
+      Blue_Prince_logo_31: -2934340566835601473
+      Blue_Prince_logo_32: 7262432955987308327
+      Blue_Prince_logo_33: -3345376390892227254
+      Blue_Prince_logo_34: -8962837366907133565
+      Blue_Prince_logo_35: 2633006054585624970
+      Blue_Prince_logo_36: 6044981432437288881
+      Blue_Prince_logo_37: -8522262024924646542
+      Blue_Prince_logo_38: 3432970505546100878
+      Blue_Prince_logo_39: 2609287257403228863
+      Blue_Prince_logo_4: -5987678967670905133
+      Blue_Prince_logo_40: 3775366327695215514
+      Blue_Prince_logo_41: -4842203792045682851
+      Blue_Prince_logo_42: 2332859118688721220
+      Blue_Prince_logo_43: -1233493082427348763
+      Blue_Prince_logo_44: -1157087241193682845
+      Blue_Prince_logo_45: 7568810246882260623
+      Blue_Prince_logo_46: 8643815395294749125
+      Blue_Prince_logo_47: 7935024382451516465
+      Blue_Prince_logo_48: -8611110156074548876
+      Blue_Prince_logo_49: -395824655354838783
+      Blue_Prince_logo_5: -6111046841758172939
+      Blue_Prince_logo_50: -674317740731886449
+      Blue_Prince_logo_51: -3134014978962151948
+      Blue_Prince_logo_52: 7599999940383502154
+      Blue_Prince_logo_53: 6309545148276356181
+      Blue_Prince_logo_54: 3074824734652460801
+      Blue_Prince_logo_55: -2443500365223195695
+      Blue_Prince_logo_56: 1523123499944606212
+      Blue_Prince_logo_57: -7498764056999458078
+      Blue_Prince_logo_58: -3591261886069414717
+      Blue_Prince_logo_59: 3265195724950092531
+      Blue_Prince_logo_6: 6026816644059252773
+      Blue_Prince_logo_60: 437981392946392828
+      Blue_Prince_logo_61: 2353390619147263651
+      Blue_Prince_logo_62: 1449950010777625395
+      Blue_Prince_logo_63: -7353136709020395575
+      Blue_Prince_logo_64: 775361937716199585
+      Blue_Prince_logo_65: -1273732071061676683
+      Blue_Prince_logo_66: 6078325612757380563
+      Blue_Prince_logo_67: 6151942239818463713
+      Blue_Prince_logo_68: 9156504866687460455
+      Blue_Prince_logo_69: -4283876063648980629
+      Blue_Prince_logo_7: 8209790434645764362
+      Blue_Prince_logo_70: 1085696170414775327
+      Blue_Prince_logo_71: 8184107786616870890
+      Blue_Prince_logo_72: 5306619317597258865
+      Blue_Prince_logo_73: -9200211914588646274
+      Blue_Prince_logo_74: -2609279803250074732
+      Blue_Prince_logo_75: 3592141982164385018
+      Blue_Prince_logo_76: -2235362482170452190
+      Blue_Prince_logo_77: 5094909959220373974
+      Blue_Prince_logo_78: 5444261784966645905
+      Blue_Prince_logo_79: -794619011574098647
+      Blue_Prince_logo_8: -1833473267428209313
+      Blue_Prince_logo_80: 5707721278715185870
+      Blue_Prince_logo_81: 3197257217930386153
+      Blue_Prince_logo_82: 531519484854440232
+      Blue_Prince_logo_83: 8936181025366550375
+      Blue_Prince_logo_84: -5511351971429542426
+      Blue_Prince_logo_85: 5552701603100297168
+      Blue_Prince_logo_86: -7002384638248482246
+      Blue_Prince_logo_87: -6995259372552248956
+      Blue_Prince_logo_88: -5753282729954885618
+      Blue_Prince_logo_89: 3477174875387699494
+      Blue_Prince_logo_9: 6704745613406755644
+      Blue_Prince_logo_90: 4003270665164055676
+      Blue_Prince_logo_91: 8627199773955281510
+      Blue_Prince_logo_92: 4473232579847307086
+      Blue_Prince_logo_93: -4986066108018436181
+      Blue_Prince_logo_94: -2500758844219020553
+      Blue_Prince_logo_95: 491445004725426626
+      Blue_Prince_logo_96: -9209913513733247475
+      Blue_Prince_logo_97: 5390669789075524799
+      Blue_Prince_logo_98: -3897427801381745706
+      Blue_Prince_logo_99: 6923854546679612431
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
